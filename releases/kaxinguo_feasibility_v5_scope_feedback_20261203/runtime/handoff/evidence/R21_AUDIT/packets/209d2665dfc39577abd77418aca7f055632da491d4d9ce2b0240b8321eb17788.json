@@ -1,0 +1,429 @@
+{
+  "test_id": "B09-05",
+  "original_instruction": "先去书房，再等一分钟，之后查人数",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_aa60107ee5da",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "先去书房，再等一分钟，之后查人数",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "先去书房，再等一分钟，之后查人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去书房，再等一分钟，之后查人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 10
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去书房，再等一分钟，之后查人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 60
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 60
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 60,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去书房，再等一分钟，之后查人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 60
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 60,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 10,
+        "completed_at_seconds": 70
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去书房，再等一分钟，之后查人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 60
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 60,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_aa60107ee5da",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "ValueError",
+        "message": "OBSERVATION_SAMPLE_TIME_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 3,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

@@ -1,0 +1,23 @@
+{
+  "protocol_version": "kaxinguo_feasibility_v5",
+  "task_id": "task_unified_example",
+  "context_revision": 2,
+  "decision": "CALL",
+  "skill": "OBSERVE",
+  "args": {
+    "scope": {
+      "view_id": "view_study_top_right_overview"
+    },
+    "query": {
+      "question": "红衣孩子在做什么？",
+      "answer_type": "LIST"
+    },
+    "subjects": [
+      {
+        "name": "child",
+        "ref": "红衣孩子",
+        "binding": "UNIQUE"
+      }
+    ]
+  }
+}

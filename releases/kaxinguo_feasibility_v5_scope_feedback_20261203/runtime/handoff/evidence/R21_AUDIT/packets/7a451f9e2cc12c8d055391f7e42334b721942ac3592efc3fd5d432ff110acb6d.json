@@ -1,0 +1,128 @@
+{
+  "test_id": "A01-05",
+  "original_instruction": "看看这里有几个人。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_88f27d80c6d2",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "看看这里有几个人。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "这里有没有人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "这里有没有人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "UnifiedObserveError",
+        "message": "CONTRACT_ERROR: ANSWER_TYPE_SEMANTICS_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

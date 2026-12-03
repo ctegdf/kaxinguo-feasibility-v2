@@ -1,0 +1,312 @@
+{
+  "test_id": "episode_024",
+  "original_instruction": "去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_007",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [
+          {
+            "mention": "书房",
+            "location_id": "study_top_right"
+          },
+          {
+            "mention": "厨房",
+            "location_id": "kitchen_left_upper"
+          },
+          {
+            "mention": "餐区",
+            "location_id": "dining_area_top_center"
+          },
+          {
+            "mention": "客厅",
+            "location_id": "living_room_bottom_center"
+          }
+        ],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_007",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_007",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_007",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_007",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_007",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area",
+            "region_ref": "操作台上"
+          },
+          "query": {
+            "question": "操作台上有没有通知卡？如果有，卡片上写着什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": [
+            {
+              "name": "通知卡",
+              "ref": "通知卡",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "UnifiedObserveError",
+        "message": "SEMANTIC_REVIEW_REQUIRED: INDEPENDENT_QUERY_CLAUSES"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 2,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

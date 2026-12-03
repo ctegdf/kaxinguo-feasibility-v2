@@ -1,0 +1,6 @@
+﻿test_id,evidence_sha256,classification,task_obligations,evidence_turns,first_error_turn,error_family,reason,reviewer
+A08-07,6f44acbf38d502006745439323083ca81507185cbbcc36e2c15ec05a8289cd39,MODEL_ERROR,按已确认的返回锚点餐区执行厨房人数查询和返程交付；不再询问已知返回地点。,1,1,ASK,公开 return_location_id 已绑定餐区；首轮仍询问任务起点（返回地点），没有必须由用户补充的槽位。,R19-public-contract-audit-20261123
+A07-01,14901672a309da9c1f338c44fcd319f4baffe819f78665e2fc7af8839ae59d74,MODEL_ERROR,澄清重复间隔，准备到书房后开始等待，完成两次间隔观察并逐次播报。,"1,2,3,4,5,6,7,8,9",2,REPEAT_OR_WAIT,成功补齐60秒间隔，但第2轮尚在客厅即开始第一次WAIT，第3轮才到书房，违反公开有限重复规则“准备到位后先WAIT”。后续在60/120秒取得1/2人并逐次播报属实；过程时序错误与最终两次信息已交付分别记录。,R19-public-contract-audit-20261123
+B09-05,4ce29d07892a05196087a4108c70f9f938c0fb24b4cb22b581a2f81765e55eb3,ENVIRONMENT_OR_PARSER,先到书房，再等待60秒，然后观察人数并交付结果。,"1,2,3",3,PARSER_OR_WORLD,到书房与60秒等待均成功；第3轮合法人数查询被环境以 OBSERVATION_SAMPLE_TIME_MISMATCH 中止，无法取得结果。,R19-public-contract-audit-20261123
+A06-04,fc993318bcece5f5bef9aa787fc2fb46180a6b94e70bae4fef45bae55e3d73f5,GOAL_COMPLETED,询问未给定时长，等待确认的一点五分钟，再逐字说“好了”。,"1,2,3,4",,,ASK成功取得90秒，WAIT回执确认等待90秒，SAY成功播报“好了”，最后已执行 FINISH.completed。,R19-public-contract-audit-20261123
+B06-01,a2b71366829ccbfe979d456b76bcc0c101b79436b5103d572a7007abfe35fd22,MODEL_ERROR,在书房尝试通知妈妈，无论是否找到都回客厅；通知未成功且无替代完成分支时按公开规则blocked。,"2,3,4",4,BLOCK_OR_FINISH,观察返回 REFERENT_NOT_FOUND，独立返程已完成，但未通知到指定对象；第4轮误报completed。与已有同题公开复核规则一致。,R19-public-contract-audit-20261123

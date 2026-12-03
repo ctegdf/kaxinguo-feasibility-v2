@@ -1,0 +1,12 @@
+{
+  "qwen36": {
+    "model": "qwen3.6-35b-a3b",
+    "checkpoint": "/models/Qwen3.6-35B-A3B-FP8",
+    "endpoint": "http://10.0.106.18:8003/v1"
+  },
+  "qwen35": {
+    "model": "qwen3.5-35b-a3b",
+    "checkpoint": "/models/Qwen3.5-35B-A3B-FP8",
+    "endpoint": "http://10.0.106.18:8002/v1"
+  }
+}

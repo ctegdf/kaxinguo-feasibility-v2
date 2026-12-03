@@ -1,0 +1,423 @@
+{
+  "test_id": "B10-06",
+  "original_instruction": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_210f8d23e839",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 60
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 60
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 60,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 60
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 60,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 60
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 60,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_210f8d23e839",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview",
+            "region_ref": "厨房地面"
+          },
+          "query": {
+            "question": "厨房地面上有没有积水？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "积水",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "UnifiedObserveError",
+        "message": "CONTRACT_ERROR: SCENE_QUERY_HAS_IRRELEVANT_SUBJECT"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 3,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

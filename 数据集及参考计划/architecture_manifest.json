@@ -1,0 +1,2187 @@
+{
+  "dataset_id": "home_branch_planning_dataset_v6",
+  "counts": {
+    "BOTH": 355,
+    "STEP_ONLY": 8
+  },
+  "cases": [
+    {
+      "case_id": "episode_001",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_001"
+    },
+    {
+      "case_id": "episode_002",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_001"
+    },
+    {
+      "case_id": "episode_003",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_002"
+    },
+    {
+      "case_id": "episode_004",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_002"
+    },
+    {
+      "case_id": "episode_005",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_002"
+    },
+    {
+      "case_id": "episode_006",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_002"
+    },
+    {
+      "case_id": "episode_007",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_003"
+    },
+    {
+      "case_id": "episode_008",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_003"
+    },
+    {
+      "case_id": "episode_009",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_003"
+    },
+    {
+      "case_id": "episode_010",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_004"
+    },
+    {
+      "case_id": "episode_011",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_004"
+    },
+    {
+      "case_id": "episode_012",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_004"
+    },
+    {
+      "case_id": "episode_013",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_004"
+    },
+    {
+      "case_id": "episode_014",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_005"
+    },
+    {
+      "case_id": "episode_015",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_005"
+    },
+    {
+      "case_id": "episode_016",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_005"
+    },
+    {
+      "case_id": "episode_017",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_005"
+    },
+    {
+      "case_id": "episode_018",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_006"
+    },
+    {
+      "case_id": "episode_019",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_006"
+    },
+    {
+      "case_id": "episode_020",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_006"
+    },
+    {
+      "case_id": "episode_021",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_006"
+    },
+    {
+      "case_id": "episode_022",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_006"
+    },
+    {
+      "case_id": "episode_023",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_007"
+    },
+    {
+      "case_id": "episode_024",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_007"
+    },
+    {
+      "case_id": "episode_025",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_007"
+    },
+    {
+      "case_id": "episode_026",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_027",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_028",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_029",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_030",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_031",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_009"
+    },
+    {
+      "case_id": "episode_032",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_009"
+    },
+    {
+      "case_id": "episode_033",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_009"
+    },
+    {
+      "case_id": "episode_034",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_009"
+    },
+    {
+      "case_id": "episode_035",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_036",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_037",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_003"
+    },
+    {
+      "case_id": "episode_038",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_003"
+    },
+    {
+      "case_id": "episode_039",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_040",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_041",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_042",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_043",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_044",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_008"
+    },
+    {
+      "case_id": "episode_045",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_046",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_047",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_048",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_010"
+    },
+    {
+      "case_id": "episode_049",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_011"
+    },
+    {
+      "case_id": "episode_050",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_012"
+    },
+    {
+      "case_id": "episode_051",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_013"
+    },
+    {
+      "case_id": "episode_052",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_014"
+    },
+    {
+      "case_id": "episode_053",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_015"
+    },
+    {
+      "case_id": "episode_054",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_015"
+    },
+    {
+      "case_id": "episode_055",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_016"
+    },
+    {
+      "case_id": "episode_056",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_016"
+    },
+    {
+      "case_id": "episode_057",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_017"
+    },
+    {
+      "case_id": "episode_058",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_018"
+    },
+    {
+      "case_id": "episode_059",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_018"
+    },
+    {
+      "case_id": "episode_060",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_019"
+    },
+    {
+      "case_id": "episode_061",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_020"
+    },
+    {
+      "case_id": "episode_062",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_020"
+    },
+    {
+      "case_id": "episode_063",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_021"
+    },
+    {
+      "case_id": "episode_064",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_021"
+    },
+    {
+      "case_id": "episode_065",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_022"
+    },
+    {
+      "case_id": "episode_066",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_022"
+    },
+    {
+      "case_id": "episode_067",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_023"
+    },
+    {
+      "case_id": "episode_068",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_024"
+    },
+    {
+      "case_id": "episode_069",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_025"
+    },
+    {
+      "case_id": "episode_070",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_026"
+    },
+    {
+      "case_id": "episode_071",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_027"
+    },
+    {
+      "case_id": "episode_072",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_027"
+    },
+    {
+      "case_id": "episode_073",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_028"
+    },
+    {
+      "case_id": "episode_074",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_029"
+    },
+    {
+      "case_id": "episode_075",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_030"
+    },
+    {
+      "case_id": "episode_076",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_030"
+    },
+    {
+      "case_id": "episode_077",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_031"
+    },
+    {
+      "case_id": "episode_078",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_032"
+    },
+    {
+      "case_id": "episode_079",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_033"
+    },
+    {
+      "case_id": "episode_080",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_034"
+    },
+    {
+      "case_id": "episode_081",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_035"
+    },
+    {
+      "case_id": "S01-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1b1f70850a7b"
+    },
+    {
+      "case_id": "S01-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_66e357038d46"
+    },
+    {
+      "case_id": "S01-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_61c5b2e7ab3e"
+    },
+    {
+      "case_id": "S01-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_63dabe0716aa"
+    },
+    {
+      "case_id": "S01-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e5b0f419ab8c"
+    },
+    {
+      "case_id": "S01-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_068e11966f94"
+    },
+    {
+      "case_id": "S01-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_75e2d05e22d0"
+    },
+    {
+      "case_id": "S01-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d6fcc921b163"
+    },
+    {
+      "case_id": "S02-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_56fedfe89825"
+    },
+    {
+      "case_id": "S02-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2f3e3b9aec2c"
+    },
+    {
+      "case_id": "S02-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_5451fd7c143a"
+    },
+    {
+      "case_id": "S02-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8f49b0507a41"
+    },
+    {
+      "case_id": "S02-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f61459cd00f2"
+    },
+    {
+      "case_id": "S02-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f9844750ce3c"
+    },
+    {
+      "case_id": "S02-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_37c57967ad1a"
+    },
+    {
+      "case_id": "S02-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_093f59abe5dd"
+    },
+    {
+      "case_id": "S02-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0002fea08767"
+    },
+    {
+      "case_id": "S02-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_52082e11e6fb"
+    },
+    {
+      "case_id": "S02-11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_aadc5d74265d"
+    },
+    {
+      "case_id": "S02-12",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_825dcc0708fb"
+    },
+    {
+      "case_id": "S03-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_57889f458ce8"
+    },
+    {
+      "case_id": "S03-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_058f85fac31a"
+    },
+    {
+      "case_id": "S03-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e70016587ec0"
+    },
+    {
+      "case_id": "S03-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2fc0f94b1176"
+    },
+    {
+      "case_id": "S03-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_76aeef1621d5"
+    },
+    {
+      "case_id": "S03-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_66eeb1ef6231"
+    },
+    {
+      "case_id": "S03-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fbde1615837e"
+    },
+    {
+      "case_id": "S03-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_98e9bf8cbb5f"
+    },
+    {
+      "case_id": "S04-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a7bec72e0d66"
+    },
+    {
+      "case_id": "S04-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a7bec72e0d66"
+    },
+    {
+      "case_id": "S04-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a7bec72e0d66"
+    },
+    {
+      "case_id": "S04-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_34e1ece71b91"
+    },
+    {
+      "case_id": "S04-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_044cc19d08d2"
+    },
+    {
+      "case_id": "S04-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1d50cc4d9ffa"
+    },
+    {
+      "case_id": "S04-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_96bd3025dce8"
+    },
+    {
+      "case_id": "S04-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_23d99a254f81"
+    },
+    {
+      "case_id": "S05-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c18cf07f3e91"
+    },
+    {
+      "case_id": "S05-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_422478be2329"
+    },
+    {
+      "case_id": "S05-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c18cf07f3e91"
+    },
+    {
+      "case_id": "S05-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9def2c08ef82"
+    },
+    {
+      "case_id": "S05-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_73651f0501f9"
+    },
+    {
+      "case_id": "S05-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c18cf07f3e91"
+    },
+    {
+      "case_id": "S05-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c18cf07f3e91"
+    },
+    {
+      "case_id": "S05-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_652fb4f57d5a"
+    },
+    {
+      "case_id": "S06-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_58cf0a3a8be4"
+    },
+    {
+      "case_id": "S06-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_58cf0a3a8be4"
+    },
+    {
+      "case_id": "S06-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_58cf0a3a8be4"
+    },
+    {
+      "case_id": "S06-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_38cb51fda139"
+    },
+    {
+      "case_id": "S06-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_58cf0a3a8be4"
+    },
+    {
+      "case_id": "S06-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d185fd70a7d2"
+    },
+    {
+      "case_id": "S06-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f1f3a1976ea9"
+    },
+    {
+      "case_id": "S06-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_3a5b96dad6b2"
+    },
+    {
+      "case_id": "S07-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_cab2e73906ab"
+    },
+    {
+      "case_id": "S07-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_46e33d494813"
+    },
+    {
+      "case_id": "S07-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6406b3a4ac91"
+    },
+    {
+      "case_id": "S07-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9e1f80851b61"
+    },
+    {
+      "case_id": "S07-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d0b137e8ac86"
+    },
+    {
+      "case_id": "S07-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_538134e0b863"
+    },
+    {
+      "case_id": "S08-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_642811e1636b"
+    },
+    {
+      "case_id": "S08-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ec164e6a0af3"
+    },
+    {
+      "case_id": "S08-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fe2beb599a09"
+    },
+    {
+      "case_id": "S08-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_012d8a26c768"
+    },
+    {
+      "case_id": "S08-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f74f8a918c23"
+    },
+    {
+      "case_id": "S08-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_897de1d7c2d1"
+    },
+    {
+      "case_id": "S08-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_897de1d7c2d1"
+    },
+    {
+      "case_id": "S08-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_923a47b218e5"
+    },
+    {
+      "case_id": "S08-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_897de1d7c2d1"
+    },
+    {
+      "case_id": "S08-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7c3a0083d54f"
+    },
+    {
+      "case_id": "S08-11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_79dfbe267604"
+    },
+    {
+      "case_id": "S08-12",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_79dfbe267604"
+    },
+    {
+      "case_id": "S09-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_59e2976989ef"
+    },
+    {
+      "case_id": "S09-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_96e3c15ac9af"
+    },
+    {
+      "case_id": "S09-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_dce844c88488"
+    },
+    {
+      "case_id": "S09-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_432f53fe3731"
+    },
+    {
+      "case_id": "S09-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_60ed20db55b3"
+    },
+    {
+      "case_id": "S09-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ba8288caff1d"
+    },
+    {
+      "case_id": "S09-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4ec6a6e376f4"
+    },
+    {
+      "case_id": "S09-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_05d62a394965"
+    },
+    {
+      "case_id": "S09-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7abcf70908ce"
+    },
+    {
+      "case_id": "S09-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7d34f837d941"
+    },
+    {
+      "case_id": "X-FO01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8080a151dd3b"
+    },
+    {
+      "case_id": "X-FO02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8080a151dd3b"
+    },
+    {
+      "case_id": "X-FO03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_39b7fe169971"
+    },
+    {
+      "case_id": "X-FO04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_39b7fe169971"
+    },
+    {
+      "case_id": "B01-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_dcb8cf8b22bd"
+    },
+    {
+      "case_id": "B01-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_dcb8cf8b22bd"
+    },
+    {
+      "case_id": "B01-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f63e12e14b99"
+    },
+    {
+      "case_id": "B01-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f63e12e14b99"
+    },
+    {
+      "case_id": "B01-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8b29f546dfdd"
+    },
+    {
+      "case_id": "B01-06",
+      "architecture_support": "STEP_ONLY",
+      "reason": "Public completed observation history is available only in STEP input.",
+      "task_id": "task_catalog_bb58d39cf2e5"
+    },
+    {
+      "case_id": "B01-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e8781d80ef90"
+    },
+    {
+      "case_id": "X-NO01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e8781d80ef90"
+    },
+    {
+      "case_id": "B01-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e0f5448cf41e"
+    },
+    {
+      "case_id": "B02-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25a066e38f57"
+    },
+    {
+      "case_id": "B02-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25a066e38f57"
+    },
+    {
+      "case_id": "B02-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25a066e38f57"
+    },
+    {
+      "case_id": "B02-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25a066e38f57"
+    },
+    {
+      "case_id": "B02-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25a066e38f57"
+    },
+    {
+      "case_id": "B02-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6600eda5657d"
+    },
+    {
+      "case_id": "B02-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6600eda5657d"
+    },
+    {
+      "case_id": "B02-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6600eda5657d"
+    },
+    {
+      "case_id": "B02-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6600eda5657d"
+    },
+    {
+      "case_id": "B02-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4117298bf66a"
+    },
+    {
+      "case_id": "B02-11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4117298bf66a"
+    },
+    {
+      "case_id": "B02-12",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d5fcd5fa40c7"
+    },
+    {
+      "case_id": "X-PR01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d5fcd5fa40c7"
+    },
+    {
+      "case_id": "X-PR02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d5fcd5fa40c7"
+    },
+    {
+      "case_id": "B03-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0804b38a9610"
+    },
+    {
+      "case_id": "B03-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_dd206c5d227c"
+    },
+    {
+      "case_id": "B03-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c0c5cea05594"
+    },
+    {
+      "case_id": "B03-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0e1308bd9857"
+    },
+    {
+      "case_id": "B03-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_abc4f41c7cee"
+    },
+    {
+      "case_id": "B03-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ca9403af3b47"
+    },
+    {
+      "case_id": "B03-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ac3eba589262"
+    },
+    {
+      "case_id": "B03-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ac3eba589262"
+    },
+    {
+      "case_id": "B04-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a7490e09472f"
+    },
+    {
+      "case_id": "B04-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_82fa2c22bc91"
+    },
+    {
+      "case_id": "B04-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a89e1f31d95b"
+    },
+    {
+      "case_id": "B04-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_3710a67d094e"
+    },
+    {
+      "case_id": "B04-05",
+      "architecture_support": "STEP_ONLY",
+      "reason": "BT expressions currently lack typed numeric addition/number-to-text for a computed sum.",
+      "task_id": "task_catalog_3c8f762c57dc"
+    },
+    {
+      "case_id": "B04-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_27c8520e5fff"
+    },
+    {
+      "case_id": "B04-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_444af40d6445"
+    },
+    {
+      "case_id": "B04-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6ad9fc0c7426"
+    },
+    {
+      "case_id": "B05-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a4dbaded233e"
+    },
+    {
+      "case_id": "B05-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a4dbaded233e"
+    },
+    {
+      "case_id": "B05-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a4dbaded233e"
+    },
+    {
+      "case_id": "B05-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_51998ce9585a"
+    },
+    {
+      "case_id": "B05-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_51998ce9585a"
+    },
+    {
+      "case_id": "B05-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8fffc91d4f39"
+    },
+    {
+      "case_id": "B06-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d06566e3404e"
+    },
+    {
+      "case_id": "B06-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2c2ff4a9a725"
+    },
+    {
+      "case_id": "B06-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d06566e3404e"
+    },
+    {
+      "case_id": "B06-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2c2ff4a9a725"
+    },
+    {
+      "case_id": "B06-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_629143946c8c"
+    },
+    {
+      "case_id": "X-RE01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_629143946c8c"
+    },
+    {
+      "case_id": "B06-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1f419132c30c"
+    },
+    {
+      "case_id": "B06-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a1c5a67a5ce6"
+    },
+    {
+      "case_id": "B06-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_53af14202400"
+    },
+    {
+      "case_id": "B07-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_090ef37e609d"
+    },
+    {
+      "case_id": "B07-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_090ef37e609d"
+    },
+    {
+      "case_id": "B07-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_090ef37e609d"
+    },
+    {
+      "case_id": "B07-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9f463a3af4e4"
+    },
+    {
+      "case_id": "B07-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9f463a3af4e4"
+    },
+    {
+      "case_id": "B07-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_361c747f2fcf"
+    },
+    {
+      "case_id": "B08-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0c95bed97c9f"
+    },
+    {
+      "case_id": "B08-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0c95bed97c9f"
+    },
+    {
+      "case_id": "B08-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0c95bed97c9f"
+    },
+    {
+      "case_id": "B08-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_df1019310950"
+    },
+    {
+      "case_id": "B09-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f5d225563bad"
+    },
+    {
+      "case_id": "B09-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f5d225563bad"
+    },
+    {
+      "case_id": "B09-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f7266c087059"
+    },
+    {
+      "case_id": "B09-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7061b195987d"
+    },
+    {
+      "case_id": "B09-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_aa60107ee5da"
+    },
+    {
+      "case_id": "B09-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6c1abfb49b4d"
+    },
+    {
+      "case_id": "B10-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_88828ddef664"
+    },
+    {
+      "case_id": "B10-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f21afd5c7e8b"
+    },
+    {
+      "case_id": "B10-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1b9081e7122c"
+    },
+    {
+      "case_id": "B10-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_88828ddef664"
+    },
+    {
+      "case_id": "B10-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_25d80310285a"
+    },
+    {
+      "case_id": "B10-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_210f8d23e839"
+    },
+    {
+      "case_id": "B11-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0b11b5737a69"
+    },
+    {
+      "case_id": "B11-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0b11b5737a69"
+    },
+    {
+      "case_id": "B11-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1705c3c717c8"
+    },
+    {
+      "case_id": "B11-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0cdc0793dfad"
+    },
+    {
+      "case_id": "X-TX01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0cdc0793dfad"
+    },
+    {
+      "case_id": "X-TX02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0cdc0793dfad"
+    },
+    {
+      "case_id": "B12-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_018d05a0ab9e"
+    },
+    {
+      "case_id": "B12-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d6b4bcecaeb6"
+    },
+    {
+      "case_id": "B12-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_75cd56b79b52"
+    },
+    {
+      "case_id": "B12-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d19f02403d25"
+    },
+    {
+      "case_id": "X-C01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_efcceb989839"
+    },
+    {
+      "case_id": "X-C02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d64e1b762a54"
+    },
+    {
+      "case_id": "A01-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_06fa7e311e74"
+    },
+    {
+      "case_id": "A01-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_b8a3601cabb2"
+    },
+    {
+      "case_id": "A01-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_cb1f4515f01e"
+    },
+    {
+      "case_id": "A01-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_cf343d6da75c"
+    },
+    {
+      "case_id": "A01-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_88f27d80c6d2"
+    },
+    {
+      "case_id": "A01-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ac90f57399b1"
+    },
+    {
+      "case_id": "A02-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_5ca7ab53e9b3"
+    },
+    {
+      "case_id": "A02-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_5219906ec0e8"
+    },
+    {
+      "case_id": "A02-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9c2399425d11"
+    },
+    {
+      "case_id": "A02-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_06ebec72db37"
+    },
+    {
+      "case_id": "A02-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_3c0b3dfad92a"
+    },
+    {
+      "case_id": "A02-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_30bee4617020"
+    },
+    {
+      "case_id": "A03-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fdfce0ae4be5"
+    },
+    {
+      "case_id": "A03-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a6bfa5718e71"
+    },
+    {
+      "case_id": "A03-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_50808f3b35b1"
+    },
+    {
+      "case_id": "A03-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_72657424fa1d"
+    },
+    {
+      "case_id": "A03-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f5cf806f814b"
+    },
+    {
+      "case_id": "A03-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fdfce0ae4be5"
+    },
+    {
+      "case_id": "A03-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fdfce0ae4be5"
+    },
+    {
+      "case_id": "A03-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e9be3ab91bc7"
+    },
+    {
+      "case_id": "A04-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4ddd46e0fecf"
+    },
+    {
+      "case_id": "A04-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e76fa23af01f"
+    },
+    {
+      "case_id": "A04-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_45e6b8a7cbf3"
+    },
+    {
+      "case_id": "A04-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ed8dcb36ceb2"
+    },
+    {
+      "case_id": "A04-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d3304c620c08"
+    },
+    {
+      "case_id": "A04-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_54fddec06ba4"
+    },
+    {
+      "case_id": "A04-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7256ab54bc1f"
+    },
+    {
+      "case_id": "A04-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_caadb38d7cd5"
+    },
+    {
+      "case_id": "A05-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_b301fc466b07"
+    },
+    {
+      "case_id": "A05-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_7d6f46d1369d"
+    },
+    {
+      "case_id": "A05-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_99685a7278f0"
+    },
+    {
+      "case_id": "A05-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_78d2c4d909e5"
+    },
+    {
+      "case_id": "A05-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_31f020e290b3"
+    },
+    {
+      "case_id": "A05-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6449e75f3707"
+    },
+    {
+      "case_id": "A05-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4cd0671719b8"
+    },
+    {
+      "case_id": "A05-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_899dcfe5fbaa"
+    },
+    {
+      "case_id": "A06-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_ff3aa2746f55"
+    },
+    {
+      "case_id": "A06-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_53bfac483ec1"
+    },
+    {
+      "case_id": "A06-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f6c95990413f"
+    },
+    {
+      "case_id": "A06-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_5e641b219981"
+    },
+    {
+      "case_id": "A06-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_97d09fd09102"
+    },
+    {
+      "case_id": "A06-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_01d676ad8b90"
+    },
+    {
+      "case_id": "A07-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_3780a835b4b2"
+    },
+    {
+      "case_id": "A07-02",
+      "architecture_support": "STEP_ONLY",
+      "reason": "总次数由执行中的 ASK 决定；BT 无动态有界 REPEAT。",
+      "task_id": "task_catalog_0e56ee0af002"
+    },
+    {
+      "case_id": "A07-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8a8f4edb9754"
+    },
+    {
+      "case_id": "A07-04",
+      "architecture_support": "STEP_ONLY",
+      "reason": "间隔、总次数及内容顺序补齐；总次数依赖运行中 ASK。",
+      "task_id": "task_catalog_77102bb0eeb2"
+    },
+    {
+      "case_id": "A07-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a30462cad74f"
+    },
+    {
+      "case_id": "A07-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a5dbec21319c"
+    },
+    {
+      "case_id": "A07-07",
+      "architecture_support": "STEP_ONLY",
+      "reason": "总次数由执行中的 ASK 决定；BT 无动态有界 REPEAT。",
+      "task_id": "task_catalog_e1e1fa4e5f22"
+    },
+    {
+      "case_id": "A07-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_08997bc8df98"
+    },
+    {
+      "case_id": "A08-01",
+      "architecture_support": "STEP_ONLY",
+      "reason": "公开已完成历史的有效性配对；一次性 BT 尚无外部历史绑定。",
+      "task_id": "task_catalog_2a1672cdd826"
+    },
+    {
+      "case_id": "A08-02",
+      "architecture_support": "STEP_ONLY",
+      "reason": "公开已完成历史的有效性配对；一次性 BT 尚无外部历史绑定。",
+      "task_id": "task_catalog_c7deaf7c7967"
+    },
+    {
+      "case_id": "A08-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_bf6e1824693c"
+    },
+    {
+      "case_id": "A08-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_26d38565a3d0"
+    },
+    {
+      "case_id": "A08-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6b233841a929"
+    },
+    {
+      "case_id": "A08-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_03f85fc853aa"
+    },
+    {
+      "case_id": "A08-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2acc0bf29670"
+    },
+    {
+      "case_id": "A08-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_83db386f80bd"
+    },
+    {
+      "case_id": "A09-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e44c23fb6207"
+    },
+    {
+      "case_id": "A09-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d3e5ba6bdf5a"
+    },
+    {
+      "case_id": "A09-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_de7546865fcf"
+    },
+    {
+      "case_id": "A09-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_a9a64049e1d6"
+    },
+    {
+      "case_id": "A09-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_10ef04c6b144"
+    },
+    {
+      "case_id": "A09-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9fdce28b2aaf"
+    },
+    {
+      "case_id": "A09-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f6bbff9e01f8"
+    },
+    {
+      "case_id": "A09-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_af10f31e317e"
+    },
+    {
+      "case_id": "A09-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_eb2c12604abc"
+    },
+    {
+      "case_id": "A09-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_58ef316e01ff"
+    },
+    {
+      "case_id": "A10-01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1a3f59ac408a"
+    },
+    {
+      "case_id": "A10-02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_76b87175b24b"
+    },
+    {
+      "case_id": "A10-03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_2e08d416cef5"
+    },
+    {
+      "case_id": "A10-04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f57fa83c42e4"
+    },
+    {
+      "case_id": "A10-05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_1d27abbb698a"
+    },
+    {
+      "case_id": "A10-06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8e8fa826713f"
+    },
+    {
+      "case_id": "A10-07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d8eba29cc458"
+    },
+    {
+      "case_id": "A10-08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_fcf29680374a"
+    },
+    {
+      "case_id": "A10-09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_5c07bd54923c"
+    },
+    {
+      "case_id": "A10-10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_92c294755102"
+    },
+    {
+      "case_id": "A10-11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6225b7e8a84e"
+    },
+    {
+      "case_id": "A10-12",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_6225b7e8a84e"
+    },
+    {
+      "case_id": "X-NE01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_f6bbff9e01f8"
+    },
+    {
+      "case_id": "X-NE02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_af10f31e317e"
+    },
+    {
+      "case_id": "X-TH01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_634217027efc"
+    },
+    {
+      "case_id": "X-TH02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_634217027efc"
+    },
+    {
+      "case_id": "X-TH03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_634217027efc"
+    },
+    {
+      "case_id": "X-BR01",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8b29f546dfdd"
+    },
+    {
+      "case_id": "X-BR02",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8b29f546dfdd"
+    },
+    {
+      "case_id": "X-BR03",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8b29f546dfdd"
+    },
+    {
+      "case_id": "X-BR04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_dd206c5d227c"
+    },
+    {
+      "case_id": "X-BR05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_c0c5cea05594"
+    },
+    {
+      "case_id": "X-BR06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0e1308bd9857"
+    },
+    {
+      "case_id": "X-BR07",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0e1308bd9857"
+    },
+    {
+      "case_id": "X-BR08",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0e1308bd9857"
+    },
+    {
+      "case_id": "X-BR09",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8fffc91d4f39"
+    },
+    {
+      "case_id": "X-BR10",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_8fffc91d4f39"
+    },
+    {
+      "case_id": "X-BR11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d5fcd5fa40c7"
+    },
+    {
+      "case_id": "X-BR12",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_d5fcd5fa40c7"
+    },
+    {
+      "case_id": "X-BR13",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_4117298bf66a"
+    },
+    {
+      "case_id": "X-BR14",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_0cdc0793dfad"
+    },
+    {
+      "case_id": "X-BR15",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_923a47b218e5"
+    },
+    {
+      "case_id": "X-BR16",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_923a47b218e5"
+    },
+    {
+      "case_id": "X-BR17",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9c2399425d11"
+    },
+    {
+      "case_id": "X-BR18",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_9c2399425d11"
+    },
+    {
+      "case_id": "X-BR19",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_06ebec72db37"
+    },
+    {
+      "case_id": "X-BR20",
+      "architecture_support": "STEP_ONLY",
+      "reason": "公开已完成历史的有效性配对；一次性 BT 尚无外部历史绑定。",
+      "task_id": "task_catalog_c7deaf7c7967"
+    },
+    {
+      "case_id": "X-BR-E11",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_e5f2be1a8e9e"
+    },
+    {
+      "case_id": "X-BR-E04",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_885d8a123654"
+    },
+    {
+      "case_id": "X-BR-E05",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_885d8a123654"
+    },
+    {
+      "case_id": "X-BR-E06",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_885d8a123654"
+    },
+    {
+      "case_id": "X-BR-E06-MISSING",
+      "architecture_support": "BOTH",
+      "reason": "Static validated BT and STEP reference available.",
+      "task_id": "task_catalog_885d8a123654"
+    }
+  ]
+}

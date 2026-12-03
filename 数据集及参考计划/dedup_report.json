@@ -1,0 +1,546 @@
+{
+  "dataset_id": "home_branch_planning_dataset_v6",
+  "exact_input_world_duplicate_groups": [],
+  "exact_duplicate_count": 0,
+  "normalized_language_relations": [
+    {
+      "normalized_template": "书房和厨房操作台都查一遍有没有杯子分别告诉我",
+      "case_ids": [
+        "B05-04",
+        "B05-05"
+      ]
+    },
+    {
+      "normalized_template": "先前进一米再后退一米",
+      "case_ids": [
+        "episode_074",
+        "S02-11"
+      ]
+    },
+    {
+      "normalized_template": "先去厨房再去书房分别查看当前视野里有没有人只有一处有人就在有人的那一处说会议开始了两处都有人就问我选择哪一处播报等我回答后去选定地点播报两处都没人就回客厅告诉我完成对应播报后结束",
+      "case_ids": [
+        "episode_018",
+        "episode_019",
+        "episode_020",
+        "episode_021",
+        "episode_022"
+      ]
+    },
+    {
+      "normalized_template": "先去餐区再去下方阳台分别数当前视野里的人数到人数较多的一处说请到客厅集合两处人数一样且不为零就问我去哪一处播报等我回答后再播报如果两处都没看到人就回客厅告诉我完成对应播报后结束",
+      "case_ids": [
+        "episode_026",
+        "episode_027",
+        "episode_028",
+        "episode_029",
+        "episode_030",
+        "episode_039",
+        "episode_040",
+        "episode_041",
+        "episode_042",
+        "episode_043",
+        "episode_044"
+      ]
+    },
+    {
+      "normalized_template": "先看书房人数等一分钟再看把两次结果告诉我",
+      "case_ids": [
+        "B09-01",
+        "B09-02"
+      ]
+    },
+    {
+      "normalized_template": "前进一米然后去书房观察人数",
+      "case_ids": [
+        "episode_075",
+        "episode_076"
+      ]
+    },
+    {
+      "normalized_template": "前进半米然后去书房看人数",
+      "case_ids": [
+        "B08-01",
+        "B08-02",
+        "B08-03"
+      ]
+    },
+    {
+      "normalized_template": "原地转九十度方向先问我",
+      "case_ids": [
+        "episode_071",
+        "episode_072"
+      ]
+    },
+    {
+      "normalized_template": "去书房",
+      "case_ids": [
+        "S01-01",
+        "S01-02",
+        "S01-06"
+      ]
+    },
+    {
+      "normalized_template": "去书房先查看有没有人没有人就回客厅说明并结束有人时再查看书桌上有没有杯子有杯子就在书房说记得喝水并结束没有杯子就去厨房查看操作台上有没有杯子在厨房把观察结果告诉我然后结束",
+      "case_ids": [
+        "episode_007",
+        "episode_008",
+        "episode_009",
+        "episode_037",
+        "episode_038"
+      ]
+    },
+    {
+      "normalized_template": "去书房查人数没人就静默回客厅有人就把杯子拿回来",
+      "case_ids": [
+        "A10-11",
+        "A10-12"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看书桌上有哪些可见物品把结果告诉我然后问我是否还需要查看厨房操作台我说需要就去厨房观察操作台上的可见物品并告诉我然后结束我说不用就直接结束",
+      "case_ids": [
+        "episode_035",
+        "episode_036",
+        "episode_045",
+        "episode_046",
+        "episode_047",
+        "episode_048"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看如果至少两个人就说可以开始了否则回客厅不用播报",
+      "case_ids": [
+        "X-TH01",
+        "X-TH02",
+        "X-TH03"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看如果至少有两个人并且书桌上有杯子就说可以开始了否则回客厅不用播报",
+      "case_ids": [
+        "B02-01",
+        "B02-02",
+        "B02-03",
+        "B02-04",
+        "B02-05"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看如果至少有两个人或者书桌上有杯子就说可以开始了否则回客厅不用播报",
+      "case_ids": [
+        "B02-06",
+        "B02-07",
+        "B02-08",
+        "B02-09"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看如果超过两个人就说可以开始了否则回客厅不用播报",
+      "case_ids": [
+        "B02-10",
+        "B02-11",
+        "X-BR13"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看安静标识存在时无论其他条件如何都静默回客厅没有安静标识时若至少两个人并且书桌有杯子就说可以开始了否则回客厅",
+      "case_ids": [
+        "B02-12",
+        "X-PR01",
+        "X-PR02",
+        "X-BR11",
+        "X-BR12"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看当前视野里有几个人没人就回客厅告诉我并结束只有一个人就跟着书房里唯一的人到客厅有多个人就先问我跟谁等我回答后跟着我指定的人到客厅跟着到客厅后说已经跟着到客厅了然后结束",
+      "case_ids": [
+        "episode_014",
+        "episode_015",
+        "episode_016",
+        "episode_017"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看当前视野里有没有人以及书桌上是否有请勿打扰标识只要有这个标识就直接回客厅并结束不播报也不去其他地方没有标识且有人就在书房说会议开始了后结束没有标识且没人就去厨房说会议开始了后结束",
+      "case_ids": [
+        "episode_031",
+        "episode_032",
+        "episode_033",
+        "episode_034"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看有没有人有就回客厅没有就留在书房说知道了",
+      "case_ids": [
+        "A09-08",
+        "X-NE02"
+      ]
+    },
+    {
+      "normalized_template": "去书房查看有没有人没有就回客厅有就留在书房说知道了",
+      "case_ids": [
+        "A09-07",
+        "X-NE01"
+      ]
+    },
+    {
+      "normalized_template": "去卧室",
+      "case_ids": [
+        "A01-01",
+        "X-BR-E11"
+      ]
+    },
+    {
+      "normalized_template": "去厨房查看操作台上的通知卡卡片写着会议开始就去书房说会议开始了写着会议取消就回客厅说会议取消了写着改在餐区就去餐区说请到餐区开会完成对应播报后结束",
+      "case_ids": [
+        "episode_023",
+        "episode_024",
+        "episode_025"
+      ]
+    },
+    {
+      "normalized_template": "去厨房看人数回来告诉我",
+      "case_ids": [
+        "A08-07",
+        "A08-08"
+      ]
+    },
+    {
+      "normalized_template": "去厨房读通知牌再回客厅告诉我内容",
+      "case_ids": [
+        "B11-01",
+        "B11-02"
+      ]
+    },
+    {
+      "normalized_template": "去左上卧室查看当前视野里有没有人有人的话就在左上卧室说请到餐区吃饭说完结束没人的话回客厅告诉我左上卧室没有看到人然后结束",
+      "case_ids": [
+        "episode_001",
+        "episode_002"
+      ]
+    },
+    {
+      "normalized_template": "去餐区查看当前视野里有没有人以及餐桌上是否摆有餐具只有这两个条件都满足才去左上卧室说可以来餐区吃饭了其他情况都回客厅告诉我实际观察到的人和餐具情况完成对应播报后结束",
+      "case_ids": [
+        "episode_010",
+        "episode_011",
+        "episode_012",
+        "episode_013"
+      ]
+    },
+    {
+      "normalized_template": "后退五十厘米",
+      "case_ids": [
+        "episode_067",
+        "S02-02"
+      ]
+    },
+    {
+      "normalized_template": "向前走一米",
+      "case_ids": [
+        "episode_065",
+        "episode_066"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的人吃饭了",
+      "case_ids": [
+        "B01-01",
+        "B01-02",
+        "B01-06"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的人开饭",
+      "case_ids": [
+        "A08-01",
+        "A08-02",
+        "X-BR20"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的人开饭如果没人就静默回客厅",
+      "case_ids": [
+        "B01-07",
+        "X-NO01"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的妈妈吃饭了身份匹配已声明",
+      "case_ids": [
+        "B01-03",
+        "B01-04"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的妈妈开饭不管有没有找到最后都回客厅",
+      "case_ids": [
+        "B06-01",
+        "B06-03"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的妈妈开饭只有通知成功后才回客厅",
+      "case_ids": [
+        "B06-02",
+        "B06-04"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的妈妈开饭没找到就静默回客厅不用再找",
+      "case_ids": [
+        "B06-05",
+        "X-RE01"
+      ]
+    },
+    {
+      "normalized_template": "告诉书房里的那个孩子开饭",
+      "case_ids": [
+        "B01-05",
+        "X-BR01",
+        "X-BR02",
+        "X-BR03"
+      ]
+    },
+    {
+      "normalized_template": "告诉她开饭当前任务中有两名女性范围是书房",
+      "case_ids": [
+        "A02-04",
+        "X-BR19"
+      ]
+    },
+    {
+      "normalized_template": "按书房、厨房操作台顺序找杯子找到即停并报告都无则报告没有",
+      "case_ids": [
+        "B05-01",
+        "B05-02",
+        "B05-03"
+      ]
+    },
+    {
+      "normalized_template": "按厨房、书房、左侧阳台的顺序逐处查看当前视野里有没有人第一次看到人时就在那一处说会议开始了随后结束不再去后面的地点三处都没看到人就回客厅告诉我然后结束",
+      "case_ids": [
+        "episode_003",
+        "episode_004",
+        "episode_005",
+        "episode_006"
+      ]
+    },
+    {
+      "normalized_template": "按厨房操作台、书房顺序找杯子找到即停并报告",
+      "case_ids": [
+        "B05-06",
+        "X-BR09",
+        "X-BR10"
+      ]
+    },
+    {
+      "normalized_template": "查书房人数和孩子在做什么回来告诉我",
+      "case_ids": [
+        "B03-04",
+        "X-BR06",
+        "X-BR07",
+        "X-BR08"
+      ]
+    },
+    {
+      "normalized_template": "查书房人数和红衣孩子在做什么回来告诉我",
+      "case_ids": [
+        "B03-03",
+        "X-BR05"
+      ]
+    },
+    {
+      "normalized_template": "查厨房人数并读通知牌回来告诉我",
+      "case_ids": [
+        "B03-07",
+        "B03-08"
+      ]
+    },
+    {
+      "normalized_template": "查厨房操作台物品种类再读通知牌回来告诉我",
+      "case_ids": [
+        "B03-02",
+        "X-BR04"
+      ]
+    },
+    {
+      "normalized_template": "查看书房",
+      "case_ids": [
+        "A03-01",
+        "A03-06",
+        "A03-07"
+      ]
+    },
+    {
+      "normalized_template": "查看书房有几个人",
+      "case_ids": [
+        "S04-01",
+        "S04-02",
+        "S04-03"
+      ]
+    },
+    {
+      "normalized_template": "查看书房那个孩子在做什么",
+      "case_ids": [
+        "A02-03",
+        "X-BR17",
+        "X-BR18"
+      ]
+    },
+    {
+      "normalized_template": "查看书房里的孩子在做什么",
+      "case_ids": [
+        "S05-01",
+        "S05-03",
+        "S05-06",
+        "S05-07"
+      ]
+    },
+    {
+      "normalized_template": "查看书房里的孩子在做什么回来告诉我",
+      "case_ids": [
+        "X-BR-E04",
+        "X-BR-E05",
+        "X-BR-E06",
+        "X-BR-E06-MISSING"
+      ]
+    },
+    {
+      "normalized_template": "查看厨房操作台上有什么",
+      "case_ids": [
+        "S06-01",
+        "S06-02",
+        "S06-03",
+        "S06-05"
+      ]
+    },
+    {
+      "normalized_template": "查看这里有几个人",
+      "case_ids": [
+        "S04-07",
+        "A01-05"
+      ]
+    },
+    {
+      "normalized_template": "查看这里的孩子在做什么",
+      "case_ids": [
+        "A08-03",
+        "A08-04"
+      ]
+    },
+    {
+      "normalized_template": "每隔一分钟查书房人数共两次每次告诉我",
+      "case_ids": [
+        "B10-01",
+        "B10-04"
+      ]
+    },
+    {
+      "normalized_template": "读厨房通知牌写红色就说选红色写蓝色就说选蓝色否则说无匹配",
+      "case_ids": [
+        "B11-03",
+        "X-TX01",
+        "X-TX02",
+        "X-BR14"
+      ]
+    },
+    {
+      "normalized_template": "跟着书房里两个人中的一个到书房停下请先问我具体跟谁",
+      "case_ids": [
+        "episode_053",
+        "episode_054"
+      ]
+    },
+    {
+      "normalized_template": "跟着他一分钟",
+      "case_ids": [
+        "A08-05",
+        "A08-06"
+      ]
+    },
+    {
+      "normalized_template": "跟着我五分钟然后回客厅",
+      "case_ids": [
+        "episode_058",
+        "episode_059"
+      ]
+    },
+    {
+      "normalized_template": "跟着我机器人到书房、五分钟到或我说停任一先发生就停止",
+      "case_ids": [
+        "episode_063",
+        "episode_064"
+      ]
+    },
+    {
+      "normalized_template": "跟着我结束条件由我补充",
+      "case_ids": [
+        "episode_055",
+        "episode_056"
+      ]
+    },
+    {
+      "normalized_template": "跟着穿红衣服的人机器人到书房或五分钟后先发生哪个就停并告诉我原因",
+      "case_ids": [
+        "episode_061",
+        "episode_062"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人一分钟然后回客厅说好了",
+      "case_ids": [
+        "B07-01",
+        "B07-02",
+        "B07-03"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人到客厅、满一分钟或我说停任一先到就停",
+      "case_ids": [
+        "S08-08",
+        "X-BR15",
+        "X-BR16"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人到客厅或我说停任一先发生就停",
+      "case_ids": [
+        "X-FO01",
+        "X-FO02"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人到客厅或满一分钟任一先到就停因到达停止说到了因到时停止说时间到了",
+      "case_ids": [
+        "B07-04",
+        "B07-05"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人到客厅或满一分钟就停谁先到算谁",
+      "case_ids": [
+        "S08-06",
+        "S08-07",
+        "S08-09"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人满一分钟或我说停任一先发生就停",
+      "case_ids": [
+        "X-FO03",
+        "X-FO04"
+      ]
+    },
+    {
+      "normalized_template": "跟着红衣人走一分钟",
+      "case_ids": [
+        "S08-11",
+        "S08-12"
+      ]
+    }
+  ],
+  "note": "Exact fingerprint excludes task/event instrumentation only; normalized text groups are split links, not duplicate task counts or proofs of semantic equivalence."
+}

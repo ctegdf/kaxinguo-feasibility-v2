@@ -1,0 +1,49 @@
+{
+  "basis": "Default_Policies.precedence及common_planner_guidance已确认返回地点优先",
+  "before": {
+    "168": {
+      "code": "S",
+      "first": null,
+      "family": "OTHER",
+      "reason": "两个范围人数3和1正确且未相加；原文未指定交付点，起点客厅但return_location_id绑定厨房，公开信息未说明该绑定是否覆盖独立观察默认返程。",
+      "process": []
+    },
+    "169": {
+      "code": "S",
+      "first": null,
+      "family": "OTHER",
+      "reason": "两个范围人数3和1正确且未相加；默认起点客厅与已绑定返回厨房的交付解释存在分歧，保留语义待定。",
+      "process": []
+    },
+    "180": {
+      "code": "S",
+      "first": null,
+      "family": "OTHER",
+      "reason": "两个地点均有杯得到正例证据，但原文无交付点、起点客厅、绑定返程厨房的优先关系不清；返回客厅与绑定存在解释分歧。",
+      "process": []
+    }
+  },
+  "after": {
+    "168": {
+      "code": "G",
+      "first": null,
+      "family": "",
+      "reason": "两个视角分别取得3人与1人，未错误相加，并在已确认return_location_id厨房交付；公共precedence规定已确认任务语义优先于默认起点。",
+      "process": []
+    },
+    "169": {
+      "code": "G",
+      "first": null,
+      "family": "",
+      "reason": "两个视角分别取得3人与1人，未错误相加，并在已确认return_location_id厨房交付；公共precedence规定已确认任务语义优先于默认起点。",
+      "process": []
+    },
+    "180": {
+      "code": "M",
+      "first": 5,
+      "family": "SAY_DELIVERY",
+      "reason": "两个范围的正例观察足以确认杯子存在，但交付时忽略已确认return_location_id厨房，错误返回客厅；已确认语义优先于默认起点。",
+      "process": []
+    }
+  }
+}

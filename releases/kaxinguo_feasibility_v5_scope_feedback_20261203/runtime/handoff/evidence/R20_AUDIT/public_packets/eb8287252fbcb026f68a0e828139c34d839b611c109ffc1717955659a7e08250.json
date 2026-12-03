@@ -1,0 +1,96 @@
+{
+  "test_id": "B06-08",
+  "original_instruction": "去书房数人数并告诉我，再拿杯子回来；不能全部做到就什么都别做",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_53af14202400",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去书房数人数并告诉我，再拿杯子回来；不能全部做到就什么都别做",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_53af14202400",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去书房数人数并告诉我，再拿杯子回来；不能全部做到就什么都别做",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_53af14202400",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "书房里有哪些人？",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "ValueError",
+        "message": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

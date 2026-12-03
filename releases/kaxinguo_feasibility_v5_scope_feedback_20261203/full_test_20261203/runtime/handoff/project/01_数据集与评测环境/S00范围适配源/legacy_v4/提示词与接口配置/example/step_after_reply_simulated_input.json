@@ -1,0 +1,132 @@
+{
+  "protocol_version": "kaxinguo_feasibility_v4",
+  "task_id": "task_005",
+  "context_revision": 4,
+  "current_goal": {
+    "initial_request": "去书房看看当前视野里有几个人。没人就回客厅告诉我并结束；只有一个人就跟随书房里唯一的人到客厅；有多个人就先问我跟谁，等我回答后跟随我指定的人到客厅。跟随到客厅后说“已经跟随到客厅了”，然后结束。",
+    "constraints": [],
+    "completion_description": null
+  },
+  "task_context": {
+    "start_location_id": "living_room_bottom_center",
+    "resolved_entities": {
+      "locations": [
+        {
+          "mention": "书房",
+          "location_id": "study_top_right"
+        },
+        {
+          "mention": "客厅",
+          "location_id": "living_room_bottom_center"
+        }
+      ],
+      "return_location_id": "living_room_bottom_center",
+      "follow_target_ref": null
+    }
+  },
+  "robot_state": {
+    "current_location_id": "study_top_right",
+    "motion_status": "stopped"
+  },
+  "events": [
+    {
+      "event_id": "event_001",
+      "context_revision": 1,
+      "decision": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "result": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      }
+    },
+    {
+      "event_id": "event_002",
+      "context_revision": 2,
+      "decision": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "target": {
+            "ref": "视野内所有人",
+            "selection": "ALL_MATCHES"
+          },
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "当前指定范围内，视野内所有人有多少人？",
+            "answer_type": "NUMBER"
+          }
+        }
+      },
+      "result": {
+        "status": "SUCCESS",
+        "data": {
+          "location_id": "study_top_right",
+          "target": {
+            "ref": "视野内所有人",
+            "selection": "ALL_MATCHES"
+          },
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "当前指定范围内，视野内所有人有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "resolution": "RESOLVED",
+          "value": 2,
+          "summary": "右上书房的当前指定视野里看到了2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      }
+    },
+    {
+      "event_id": "event_003",
+      "context_revision": 3,
+      "decision": {
+        "decision": "ASK",
+        "question": "你希望我跟随谁？",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "result": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "你希望我跟随谁？",
+          "reply_spec": {
+            "kind": "TARGET_REF"
+          },
+          "raw_text": "跟着穿红衣服的人。",
+          "raw_turns": [
+            "跟着穿红衣服的人。"
+          ],
+          "value": "穿红衣服的人"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      }
+    }
+  ],
+  "runtime": {
+    "state": "DECIDING",
+    "active_call_id": null
+  }
+}

@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 运行结果/live_runs/
+运行结果/live_runs_v2/
+运行结果/mock_runs_v2/

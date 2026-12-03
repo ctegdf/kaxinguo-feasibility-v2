@@ -1,0 +1,815 @@
+{
+  "experiment": "R20-R18-planner-Qwen36-Qwen35-fixed294-v1",
+  "registered_worlds_per_model": 294,
+  "registered_episodes": 588,
+  "completed_episodes": 588,
+  "fresh_response_ids": 2448,
+  "unique_public_packets": 527,
+  "pending_public_packets": 414,
+  "optional_process_packets": 89,
+  "models": {
+    "qwen36": {
+      "overall": {
+        "registered": 294,
+        "completed": 294,
+        "classification_counts": {
+          "GOAL_COMPLETED": 89,
+          "PENDING_REVIEW": 181,
+          "MODEL_ERROR": 14,
+          "ENVIRONMENT_OR_PARSER": 8,
+          "CORRECT_BLOCKED": 2
+        },
+        "confirmed_correct": 91,
+        "confirmed_correct_rate": null,
+        "confirmed_lower_bound_rate": 0.30952380952380953,
+        "model_errors": 14,
+        "environment_or_parser": 8,
+        "semantic_review": 0,
+        "pending_or_unrun": 181,
+        "native_class_counts": {
+          "GOAL_COMPLETED": 123,
+          "MODEL_ERROR": 122,
+          "ENVIRONMENT_OR_PARSER": 23,
+          "SEMANTIC_REVIEW": 26
+        },
+        "native_correct": 123,
+        "native_correct_rate": 0.41836734693877553,
+        "reviewed_recovered_completions": 0,
+        "process_label_counts": {
+          "UNREVIEWED": 294
+        }
+      },
+      "category": {
+        "S": {
+          "registered": 78,
+          "completed": 78,
+          "classification_counts": {
+            "GOAL_COMPLETED": 40,
+            "MODEL_ERROR": 2,
+            "ENVIRONMENT_OR_PARSER": 1,
+            "PENDING_REVIEW": 35
+          },
+          "confirmed_correct": 40,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.5128205128205128,
+          "model_errors": 2,
+          "environment_or_parser": 1,
+          "semantic_review": 0,
+          "pending_or_unrun": 35,
+          "native_class_counts": {
+            "MODEL_ERROR": 21,
+            "GOAL_COMPLETED": 46,
+            "ENVIRONMENT_OR_PARSER": 2,
+            "SEMANTIC_REVIEW": 9
+          },
+          "native_correct": 46,
+          "native_correct_rate": 0.5897435897435898,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 78
+          }
+        },
+        "A": {
+          "registered": 82,
+          "completed": 82,
+          "classification_counts": {
+            "PENDING_REVIEW": 54,
+            "MODEL_ERROR": 10,
+            "GOAL_COMPLETED": 17,
+            "ENVIRONMENT_OR_PARSER": 1
+          },
+          "confirmed_correct": 17,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.2073170731707317,
+          "model_errors": 10,
+          "environment_or_parser": 1,
+          "semantic_review": 0,
+          "pending_or_unrun": 54,
+          "native_class_counts": {
+            "MODEL_ERROR": 32,
+            "GOAL_COMPLETED": 34,
+            "ENVIRONMENT_OR_PARSER": 15,
+            "SEMANTIC_REVIEW": 1
+          },
+          "native_correct": 34,
+          "native_correct_rate": 0.4146341463414634,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 82
+          }
+        },
+        "B": {
+          "registered": 134,
+          "completed": 134,
+          "classification_counts": {
+            "GOAL_COMPLETED": 32,
+            "PENDING_REVIEW": 92,
+            "MODEL_ERROR": 2,
+            "CORRECT_BLOCKED": 2,
+            "ENVIRONMENT_OR_PARSER": 6
+          },
+          "confirmed_correct": 34,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.2537313432835821,
+          "model_errors": 2,
+          "environment_or_parser": 6,
+          "semantic_review": 0,
+          "pending_or_unrun": 92,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 43,
+            "SEMANTIC_REVIEW": 16,
+            "MODEL_ERROR": 69,
+            "ENVIRONMENT_OR_PARSER": 6
+          },
+          "native_correct": 43,
+          "native_correct_rate": 0.3208955223880597,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 134
+          }
+        }
+      },
+      "split": {
+        "development": {
+          "registered": 152,
+          "completed": 152,
+          "classification_counts": {
+            "GOAL_COMPLETED": 89,
+            "PENDING_REVIEW": 39,
+            "MODEL_ERROR": 14,
+            "ENVIRONMENT_OR_PARSER": 8,
+            "CORRECT_BLOCKED": 2
+          },
+          "confirmed_correct": 91,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.5986842105263158,
+          "model_errors": 14,
+          "environment_or_parser": 8,
+          "semantic_review": 0,
+          "pending_or_unrun": 39,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 77,
+            "MODEL_ERROR": 54,
+            "ENVIRONMENT_OR_PARSER": 11,
+            "SEMANTIC_REVIEW": 10
+          },
+          "native_correct": 77,
+          "native_correct_rate": 0.506578947368421,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 152
+          }
+        },
+        "heldout": {
+          "registered": 94,
+          "completed": 94,
+          "classification_counts": {
+            "PENDING_REVIEW": 94
+          },
+          "confirmed_correct": 0,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.0,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 94,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 31,
+            "ENVIRONMENT_OR_PARSER": 12,
+            "MODEL_ERROR": 44,
+            "SEMANTIC_REVIEW": 7
+          },
+          "native_correct": 31,
+          "native_correct_rate": 0.32978723404255317,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 94
+          }
+        },
+        "regression": {
+          "registered": 48,
+          "completed": 48,
+          "classification_counts": {
+            "PENDING_REVIEW": 48
+          },
+          "confirmed_correct": 0,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.0,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 48,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 15,
+            "SEMANTIC_REVIEW": 9,
+            "MODEL_ERROR": 24
+          },
+          "native_correct": 15,
+          "native_correct_rate": 0.3125,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 48
+          }
+        }
+      },
+      "first_errors": [
+        {
+          "error_family": "ASK",
+          "count": 9,
+          "test_ids": [
+            "S03-02",
+            "A05-08",
+            "S05-03",
+            "A01-06",
+            "A10-05",
+            "B01-08",
+            "A05-05",
+            "A05-07",
+            "A08-07"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_QUERY",
+          "count": 3,
+          "test_ids": [
+            "A01-05",
+            "B03-01",
+            "A02-04"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_SCOPE",
+          "count": 1,
+          "test_ids": [
+            "A10-10"
+          ]
+        },
+        {
+          "error_family": "REPEAT_OR_WAIT",
+          "count": 1,
+          "test_ids": [
+            "A07-04"
+          ]
+        }
+      ],
+      "accounting": {
+        "send_intents": 1259,
+        "receipts": 1259,
+        "total_tokens": 26061213,
+        "unresolved_submissions": 0
+      },
+      "notification_cards": {
+        "registered": 15,
+        "completed": 15,
+        "classification_counts": {
+          "GOAL_COMPLETED": 3,
+          "PENDING_REVIEW": 12
+        },
+        "confirmed_correct": 3,
+        "confirmed_correct_rate": null,
+        "confirmed_lower_bound_rate": 0.2,
+        "model_errors": 0,
+        "environment_or_parser": 0,
+        "semantic_review": 0,
+        "pending_or_unrun": 12,
+        "native_class_counts": {
+          "SEMANTIC_REVIEW": 4,
+          "MODEL_ERROR": 11
+        },
+        "native_correct": 0,
+        "native_correct_rate": 0.0,
+        "reviewed_recovered_completions": 0,
+        "process_label_counts": {
+          "UNREVIEWED": 15
+        }
+      }
+    },
+    "qwen35": {
+      "overall": {
+        "registered": 294,
+        "completed": 294,
+        "classification_counts": {
+          "PENDING_REVIEW": 257,
+          "GOAL_COMPLETED": 36,
+          "MODEL_ERROR": 1
+        },
+        "confirmed_correct": 36,
+        "confirmed_correct_rate": null,
+        "confirmed_lower_bound_rate": 0.12244897959183673,
+        "model_errors": 1,
+        "environment_or_parser": 0,
+        "semantic_review": 0,
+        "pending_or_unrun": 257,
+        "native_class_counts": {
+          "GOAL_COMPLETED": 118,
+          "MODEL_ERROR": 119,
+          "ENVIRONMENT_OR_PARSER": 33,
+          "SEMANTIC_REVIEW": 24
+        },
+        "native_correct": 118,
+        "native_correct_rate": 0.4013605442176871,
+        "reviewed_recovered_completions": 0,
+        "process_label_counts": {
+          "UNREVIEWED": 294
+        }
+      },
+      "category": {
+        "S": {
+          "registered": 78,
+          "completed": 78,
+          "classification_counts": {
+            "PENDING_REVIEW": 51,
+            "GOAL_COMPLETED": 27
+          },
+          "confirmed_correct": 27,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.34615384615384615,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 51,
+          "native_class_counts": {
+            "MODEL_ERROR": 18,
+            "GOAL_COMPLETED": 49,
+            "ENVIRONMENT_OR_PARSER": 5,
+            "SEMANTIC_REVIEW": 6
+          },
+          "native_correct": 49,
+          "native_correct_rate": 0.6282051282051282,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 78
+          }
+        },
+        "A": {
+          "registered": 82,
+          "completed": 82,
+          "classification_counts": {
+            "PENDING_REVIEW": 78,
+            "GOAL_COMPLETED": 4
+          },
+          "confirmed_correct": 4,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.04878048780487805,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 78,
+          "native_class_counts": {
+            "ENVIRONMENT_OR_PARSER": 16,
+            "GOAL_COMPLETED": 31,
+            "MODEL_ERROR": 32,
+            "SEMANTIC_REVIEW": 3
+          },
+          "native_correct": 31,
+          "native_correct_rate": 0.3780487804878049,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 82
+          }
+        },
+        "B": {
+          "registered": 134,
+          "completed": 134,
+          "classification_counts": {
+            "PENDING_REVIEW": 128,
+            "GOAL_COMPLETED": 5,
+            "MODEL_ERROR": 1
+          },
+          "confirmed_correct": 5,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.03731343283582089,
+          "model_errors": 1,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 128,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 38,
+            "MODEL_ERROR": 69,
+            "SEMANTIC_REVIEW": 15,
+            "ENVIRONMENT_OR_PARSER": 12
+          },
+          "native_correct": 38,
+          "native_correct_rate": 0.2835820895522388,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 134
+          }
+        }
+      },
+      "split": {
+        "development": {
+          "registered": 152,
+          "completed": 152,
+          "classification_counts": {
+            "PENDING_REVIEW": 115,
+            "GOAL_COMPLETED": 36,
+            "MODEL_ERROR": 1
+          },
+          "confirmed_correct": 36,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.23684210526315788,
+          "model_errors": 1,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 115,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 69,
+            "MODEL_ERROR": 57,
+            "ENVIRONMENT_OR_PARSER": 21,
+            "SEMANTIC_REVIEW": 5
+          },
+          "native_correct": 69,
+          "native_correct_rate": 0.45394736842105265,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 152
+          }
+        },
+        "heldout": {
+          "registered": 94,
+          "completed": 94,
+          "classification_counts": {
+            "PENDING_REVIEW": 94
+          },
+          "confirmed_correct": 0,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.0,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 94,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 35,
+            "ENVIRONMENT_OR_PARSER": 12,
+            "SEMANTIC_REVIEW": 9,
+            "MODEL_ERROR": 38
+          },
+          "native_correct": 35,
+          "native_correct_rate": 0.3723404255319149,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 94
+          }
+        },
+        "regression": {
+          "registered": 48,
+          "completed": 48,
+          "classification_counts": {
+            "PENDING_REVIEW": 48
+          },
+          "confirmed_correct": 0,
+          "confirmed_correct_rate": null,
+          "confirmed_lower_bound_rate": 0.0,
+          "model_errors": 0,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 48,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 14,
+            "SEMANTIC_REVIEW": 10,
+            "MODEL_ERROR": 24
+          },
+          "native_correct": 14,
+          "native_correct_rate": 0.2916666666666667,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNREVIEWED": 48
+          }
+        }
+      },
+      "first_errors": [
+        {
+          "error_family": "ASK",
+          "count": 1,
+          "test_ids": [
+            "B01-08"
+          ]
+        }
+      ],
+      "accounting": {
+        "send_intents": 1189,
+        "receipts": 1189,
+        "total_tokens": 24553200,
+        "unresolved_submissions": 0
+      },
+      "notification_cards": {
+        "registered": 15,
+        "completed": 15,
+        "classification_counts": {
+          "PENDING_REVIEW": 15
+        },
+        "confirmed_correct": 0,
+        "confirmed_correct_rate": null,
+        "confirmed_lower_bound_rate": 0.0,
+        "model_errors": 0,
+        "environment_or_parser": 0,
+        "semantic_review": 0,
+        "pending_or_unrun": 15,
+        "native_class_counts": {
+          "MODEL_ERROR": 12,
+          "SEMANTIC_REVIEW": 2,
+          "ENVIRONMENT_OR_PARSER": 1
+        },
+        "native_correct": 0,
+        "native_correct_rate": 0.0,
+        "reviewed_recovered_completions": 0,
+        "process_label_counts": {
+          "UNREVIEWED": 15
+        }
+      }
+    }
+  },
+  "paired": {
+    "worlds": 294,
+    "cells": {
+      "PENDING": 257,
+      "BOTH_CORRECT": 36,
+      "NEITHER_CONFIRMED": 1
+    },
+    "pending_pairs": [
+      "A01-01",
+      "A01-02",
+      "A01-03",
+      "A01-04",
+      "A01-05",
+      "A01-06",
+      "A02-01",
+      "A02-02",
+      "A02-03",
+      "A02-04",
+      "A02-05",
+      "A02-06",
+      "A03-01",
+      "A03-02",
+      "A03-03",
+      "A03-04",
+      "A03-05",
+      "A03-06",
+      "A03-07",
+      "A03-08",
+      "A04-01",
+      "A04-02",
+      "A04-03",
+      "A04-04",
+      "A04-05",
+      "A04-06",
+      "A04-07",
+      "A04-08",
+      "A05-03",
+      "A05-04",
+      "A05-05",
+      "A05-06",
+      "A05-07",
+      "A05-08",
+      "A06-01",
+      "A06-02",
+      "A06-03",
+      "A06-04",
+      "A06-05",
+      "A06-06",
+      "A07-01",
+      "A07-02",
+      "A07-03",
+      "A07-04",
+      "A07-05",
+      "A07-06",
+      "A07-07",
+      "A07-08",
+      "A08-01",
+      "A08-02",
+      "A08-03",
+      "A08-04",
+      "A08-06",
+      "A08-07",
+      "A08-08",
+      "A09-01",
+      "A09-02",
+      "A09-03",
+      "A09-04",
+      "A09-06",
+      "A09-07",
+      "A09-08",
+      "A09-09",
+      "A09-10",
+      "A10-01",
+      "A10-02",
+      "A10-03",
+      "A10-04",
+      "A10-05",
+      "A10-06",
+      "A10-07",
+      "A10-08",
+      "A10-09",
+      "A10-10",
+      "A10-11",
+      "A10-12",
+      "B01-01",
+      "B01-02",
+      "B01-03",
+      "B01-04",
+      "B01-05",
+      "B01-07",
+      "B02-01",
+      "B02-02",
+      "B02-03",
+      "B02-04",
+      "B02-05",
+      "B02-06",
+      "B02-07",
+      "B02-08",
+      "B02-09",
+      "B02-10",
+      "B02-11",
+      "B02-12",
+      "B03-01",
+      "B03-02",
+      "B03-03",
+      "B03-04",
+      "B03-05",
+      "B03-06",
+      "B03-07",
+      "B03-08",
+      "B04-01",
+      "B04-02",
+      "B04-03",
+      "B04-04",
+      "B04-05",
+      "B04-06",
+      "B04-07",
+      "B04-08",
+      "B05-01",
+      "B05-02",
+      "B05-03",
+      "B05-04",
+      "B05-05",
+      "B05-06",
+      "B06-01",
+      "B06-02",
+      "B06-03",
+      "B06-04",
+      "B06-05",
+      "B06-07",
+      "B06-08",
+      "B07-04",
+      "B07-05",
+      "B08-01",
+      "B08-02",
+      "B08-03",
+      "B08-04",
+      "B09-01",
+      "B09-02",
+      "B09-03",
+      "B09-04",
+      "B09-05",
+      "B09-06",
+      "B10-01",
+      "B10-02",
+      "B10-03",
+      "B10-04",
+      "B10-05",
+      "B10-06",
+      "B11-01",
+      "B11-02",
+      "B11-03",
+      "B11-04",
+      "B12-01",
+      "B12-02",
+      "B12-03",
+      "B12-04",
+      "S01-01",
+      "S01-02",
+      "S01-03",
+      "S01-04",
+      "S01-05",
+      "S01-06",
+      "S01-07",
+      "S02-06",
+      "S02-07",
+      "S02-11",
+      "S03-01",
+      "S03-02",
+      "S03-03",
+      "S03-04",
+      "S03-05",
+      "S03-06",
+      "S03-07",
+      "S03-08",
+      "S04-01",
+      "S04-02",
+      "S04-03",
+      "S04-04",
+      "S04-05",
+      "S04-06",
+      "S04-07",
+      "S04-08",
+      "S05-01",
+      "S05-02",
+      "S05-03",
+      "S05-05",
+      "S05-06",
+      "S05-07",
+      "S05-08",
+      "S06-01",
+      "S06-02",
+      "S06-03",
+      "S06-05",
+      "S07-01",
+      "S07-02",
+      "S07-03",
+      "S07-04",
+      "S07-05",
+      "S07-06",
+      "S08-02",
+      "S08-03",
+      "S08-06",
+      "S08-07",
+      "S08-09",
+      "S08-10",
+      "S09-08",
+      "S09-10",
+      "X-C02",
+      "X-NE01",
+      "X-NE02",
+      "X-NO01",
+      "X-PR01",
+      "X-PR02",
+      "X-RE01",
+      "X-TX01",
+      "X-TX02",
+      "episode_001",
+      "episode_002",
+      "episode_003",
+      "episode_004",
+      "episode_005",
+      "episode_006",
+      "episode_007",
+      "episode_008",
+      "episode_009",
+      "episode_010",
+      "episode_011",
+      "episode_012",
+      "episode_013",
+      "episode_014",
+      "episode_015",
+      "episode_016",
+      "episode_017",
+      "episode_018",
+      "episode_019",
+      "episode_020",
+      "episode_021",
+      "episode_022",
+      "episode_023",
+      "episode_024",
+      "episode_025",
+      "episode_026",
+      "episode_027",
+      "episode_028",
+      "episode_029",
+      "episode_030",
+      "episode_031",
+      "episode_032",
+      "episode_033",
+      "episode_034",
+      "episode_035",
+      "episode_036",
+      "episode_037",
+      "episode_038",
+      "episode_039",
+      "episode_040",
+      "episode_041",
+      "episode_042",
+      "episode_043",
+      "episode_044",
+      "episode_045",
+      "episode_046",
+      "episode_047",
+      "episode_048"
+    ],
+    "qwen36_minus_qwen35_correct": null,
+    "matched_public_states": 612
+  },
+  "inherited_finished_negative_packets_deferred": 32,
+  "review_changes": [],
+  "historical_r19": {
+    "correct": 97,
+    "denominator": 152,
+    "rate": 0.6381578947368421,
+    "sampling_caveat": "R20 explicitly pins neutral sampling defaults; R19 is not a contemporaneous control."
+  },
+  "rating_notes": [
+    "Correct = GOAL_COMPLETED + CORRECT_BLOCKED; every model denominator remains 294.",
+    "Environment, unresolved semantics, and unreviewed cases are not credited.",
+    "A text answer or FINISH.completed alone does not certify task success.",
+    "Native reference-path scores and public task verdicts are separate; raw outputs are never rewritten.",
+    "Process recovery candidates are diagnostic only until reviewed."
+  ],
+  "status": {
+    "status": "COMPLETE",
+    "completed_by_model": {
+      "qwen36": 294,
+      "qwen35": 294
+    },
+    "at": "2026-11-23T07:54:14.030091+00:00"
+  }
+}

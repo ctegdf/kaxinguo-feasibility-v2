@@ -1,0 +1,12 @@
+[MOCK] serving http://127.0.0.1:58257/v1/chat/completions bt=single_L08_001 step=single_A07_001
+[MOCK] "GET /healthz HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -
+[MOCK] "POST /v1/chat/completions HTTP/1.1" 200 -

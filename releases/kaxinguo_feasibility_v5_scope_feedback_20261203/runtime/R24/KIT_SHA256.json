@@ -1,0 +1,19 @@
+{
+  "CANDIDATE.md": "16778d0bba68e4b7b670e146e8b29b996b22bf27b0da350cfb516d0b92c01770",
+  "R23_public_reviews.csv": "793c24165b78b15f859a3018370f7c0ecb6ec9edee6a7b406b7a9c9017c7bfac",
+  "REVIEW.md": "82004d2b3ebc31bf8fd0f29ea210d86dfe67f874248230c10dbcdaf68b8245a5",
+  "experiment_r24.py": "5d7f12dab3a9325564931222e59c5f90cb594bdeb5bc4a9abcb9dcbd49e64fce",
+  "generate_reference.py": "419e600c6566ff926ac1402d86830808525c95650714702a0bb7a89ff3209bc1",
+  "local.py": "680ae0eb2d1c25a7603d0326101390c4b6df737fcb8fdfce974145e02d629bdd",
+  "prompt_r24.py": "e2c3a3fbb61246d0a2e9c93311efddccaad3e28bcd7963bfb536b9a3b67a63a7",
+  "r20_full_initial_sha256.json": "5275fc705a19638b53fb84b6990398d39e041ce9f93c75ee7d50af6f323ee663",
+  "r23_response_ids.json": "60c35c555d3cc984e3ae03df23b02825a402008e6f3e2cc9f2d6e0deb7b00190",
+  "reference.json": "f9022430b025cc0c76559c945c39203b9080dd00b2817a29e58ec029e8c7648d",
+  "registration.json": "66278e5e3b7ba5bb87b14251d232626894323f90a6960f0344796fefdbcf687a",
+  "review_r24.py": "5e298a76dfa1b5300041705d24ac0417ce207449c889bee610351cb85d0cf08c",
+  "run_r24.py": "ab654f8341418012ee9955bfd3b8c0cda024b9ce2dceae447af1640f058b8ea4",
+  "transfer/README.md": "39a149ae418a724b5d48a9dfd55e2376e6d2fc6bebed6c00a3cb47b540dbc40d",
+  "transfer/public_states.json": "55ae5f80dc14bfae6a32487bd03d339e63958a719414025264f345ed7ed25c19",
+  "transfer/rubrics.json": "9f3b245d7547e289d15332fa044b8d55a0ece2304c9df844a4dd5b0dbb4a9241",
+  "transfer/run_transfer.py": "88ae1b23faddd1b1ca0383bd58820e0928f4a25f277b20469430b45cd9f26643"
+}

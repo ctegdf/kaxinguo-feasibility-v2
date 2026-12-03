@@ -29,5 +29,5 @@
     "motion_status": "stopped"
   },
   "Execution_Feedback": null,
-  "protocol_version": "kaxinguo_feasibility_v1"
+  "protocol_version": "kaxinguo_feasibility_v3"
 }

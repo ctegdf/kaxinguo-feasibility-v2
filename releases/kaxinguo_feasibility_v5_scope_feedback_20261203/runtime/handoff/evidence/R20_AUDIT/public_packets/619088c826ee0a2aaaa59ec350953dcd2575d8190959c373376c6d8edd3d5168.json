@@ -1,0 +1,838 @@
+{
+  "test_id": "A02-04",
+  "original_instruction": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_06ebec72db37",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+          "reply_spec": {
+            "kind": "TARGET_REF"
+          },
+          "raw_text": "坐着的那位",
+          "raw_turns": [
+            "坐着的那位"
+          ],
+          "value": "坐着的那位"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上坐着的女性有几位？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "女性",
+              "ref": "坐着的那位",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上坐着的女性有几位？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "女性",
+              "ref": "坐着的那位",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上坐着的女性有几位？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "女性",
+              "ref": "坐着的那位",
+              "binding": "UNIQUE"
+            }
+          ],
+          "answer_status": "REFERENT_NOT_FOUND",
+          "answer": {
+            "type": "NUMBER",
+            "value": null
+          },
+          "bindings": [
+            {
+              "name": "女性",
+              "ref": "坐着的那位",
+              "binding": "UNIQUE",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定范围内未找到所需对象。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上坐着的女性有几位？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上坐着的女性有几位？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "告诉她开饭；当前任务中有两名女性，范围是书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "需要向书房中的哪一位女性传达“开饭”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "坐着的那位",
+                "raw_turns": [
+                  "坐着的那位"
+                ],
+                "value": "坐着的那位"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上坐着的女性有几位？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上坐着的女性有几位？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "女性",
+                    "ref": "坐着的那位",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06ebec72db37",
+        "context_revision": 4,
+        "decision": "ASK",
+        "question": "在书房视野内，哪一位女性是“坐着的那位”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "在书房视野内，哪一位女性是“坐着的那位”？请提供具体指代（如“穿红衣服的女性”、“正在看书的女性”等），以便确认目标。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "KNOWN_VALUE_REQUESTED_AGAIN"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

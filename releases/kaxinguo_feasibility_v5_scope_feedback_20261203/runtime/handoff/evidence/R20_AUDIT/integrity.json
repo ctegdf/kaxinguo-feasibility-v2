@@ -1,0 +1,9 @@
+{
+  "source_archive": "R20_RETURN.zip",
+  "source_archive_sha256": "2515ca05d0455915d204ae5def22f11d6dfe7d34616974f215b945b97b5dde81",
+  "archive_entries": 8478,
+  "declared_hashes_verified": 8477,
+  "raw_evidence_files_rechecked": 7938,
+  "raw_evidence_changed": [],
+  "new_inference_calls_during_review": 0
+}

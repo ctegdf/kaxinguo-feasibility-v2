@@ -1,0 +1,5 @@
+{
+  "model": "qwen3.6-35b-a3b",
+  "schema_sha256": "7817d76cdb1255b8a068c67daccd0aa07c792ce43add39514b6d03c978aafb13",
+  "shared_context_sha256": "40b501114b94b1e743596b447ec65a482ffe6d651bbb35b6d944a40d814f27db"
+}

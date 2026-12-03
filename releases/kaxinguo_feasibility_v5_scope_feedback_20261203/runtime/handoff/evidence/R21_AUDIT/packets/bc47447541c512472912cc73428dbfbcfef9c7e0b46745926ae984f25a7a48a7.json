@@ -1,0 +1,100 @@
+{
+  "test_id": "A10-05",
+  "original_instruction": "等门铃响了再去玄关。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_1d27abbb698a",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "等门铃响了再去玄关。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_1d27abbb698a",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "等门铃响了再去玄关。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_1d27abbb698a",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "门铃响是听觉事件，当前能力无法直接检测。请指定一个可观察的触发条件，例如：玄关处有人站立、入户门被打开、或等待固定时长？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "EACH_TIME",
+            "AT_END"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "PlanError",
+        "message": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

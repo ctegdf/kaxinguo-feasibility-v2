@@ -1,0 +1,339 @@
+{
+  "test_id": "S08-04",
+  "original_instruction": "跟着这台移动机器人，到厨房停止",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_012d8a26c768",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "跟着这台移动机器人，到厨房停止",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": "这台移动机器人"
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "跟着这台移动机器人，到厨房停止",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": "这台移动机器人"
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "这台移动机器人",
+          "stop_condition": {
+            "kind": "REACH_LOCATION",
+            "location_id": "kitchen_left_upper"
+          }
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "这台移动机器人",
+          "stop_condition": {
+            "kind": "REACH_LOCATION",
+            "location_id": "kitchen_left_upper"
+          }
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "这台移动机器人",
+          "completion_reason": "REACHED_LOCATION",
+          "triggered_condition_index": 0,
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着这台移动机器人，到厨房停止",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": "这台移动机器人"
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "这台移动机器人",
+                "stop_condition": {
+                  "kind": "REACH_LOCATION",
+                  "location_id": "kitchen_left_upper"
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "这台移动机器人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 0,
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 25
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着这台移动机器人，到厨房停止",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": "这台移动机器人"
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "这台移动机器人",
+                "stop_condition": {
+                  "kind": "REACH_LOCATION",
+                  "location_id": "kitchen_left_upper"
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "这台移动机器人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 0,
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 2,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_012d8a26c768",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "跟着这台移动机器人，到厨房停止",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": "这台移动机器人"
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "这台移动机器人",
+                "stop_condition": {
+                  "kind": "REACH_LOCATION",
+                  "location_id": "kitchen_left_upper"
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "这台移动机器人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 0,
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 25,
+        "completed_at_seconds": 25
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 3,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

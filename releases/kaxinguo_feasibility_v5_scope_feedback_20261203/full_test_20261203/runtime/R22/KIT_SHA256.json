@@ -1,0 +1,17 @@
+{
+  "REVIEW.md": "334bbbcecaccaf6a61ecda95030df30d46553eac6aefa24adef7b15462f80fa8",
+  "SELECTION.md": "e38af33a1887cc57b2e4cef42a73714fc206ccbcc01dc4766e7d6cf800de1eed",
+  "ask_policy.py": "e9ab9a8145555d62729f84fadb86ff11739087f40dc71028ac4b27f8c73554f7",
+  "ask_r22.patch": "9560711d6bf2581112500db7cab4972a846c9c39509c1c21102aa52f07661fa8",
+  "experiment_r22.py": "a0e40f1e5d60b7f21d29ce1f2e8b9791ec97eb13a25521d30952c4588e8cf9d4",
+  "offline_validation.json": "e8e42d4493627f3eb76fa50f6ec5def6429506cfefd42c34945f13a30b7b1180",
+  "planner_r22.py": "3f41e0ac3031cced593d1e3941aff9041142804effc581f14740b0a00092f131",
+  "r21_fresh_response_ids.json": "e14649fd25e36028ed473b488e0329ed82506433ef598afef5438e5f572d7212",
+  "registration.json": "aa73b07e2c4228803de40482696be7f1f2884a7ca77af6ad882ba5b72d9368a9",
+  "review_r22.py": "99d7395f70682125a0fd2dce6d547f49f619ca64e67707e13ad749c663d393df",
+  "run_r22.py": "e72329f43e1363758f831dbd03cd0c695136ccc8a2dfe0c5c2bfa3462ec34a94",
+  "selection_evidence.csv": "6499622ddd4e680f2afa157ffd671104c51adc508988385961e1dca2632fc573",
+  "verification/historical_baseline_replay.json": "329ead100e12d1e365efc1f31b76cb4fde26a28d6abdeb75f42955a523362408",
+  "verification/replay_r20_pilot.py": "1f32e84f71ef40d7bc4b3f14c208df94d4395f0ae2cdc07e4c82bafda71f6242",
+  "verify_r22.py": "7a0d298f3d142d6744cb08fe269bd3c78bbe34a343991c80d180426ba4be0e92"
+}

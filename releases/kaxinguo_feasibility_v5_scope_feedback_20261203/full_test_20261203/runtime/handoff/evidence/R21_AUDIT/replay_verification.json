@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "r21_work/delivery/r21/run_r21.py",
+    "report",
+    "--project",
+    "r20_work/project/交互式任务长程规划系统",
+    "--run-dir",
+    "r21_review/received",
+    "--reviews",
+    "r21_review/R21_public_reviews.csv"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 150.263,
+  "new_inference": false,
+  "source_verification": "Frozen KIT_SHA256, manifest, raw request/response receipts, native replay and review evidence validated by unchanged report command"
+}

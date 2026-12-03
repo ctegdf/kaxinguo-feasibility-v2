@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kaxinguo_feasibility_v5:observe_args",
+  "type": "object",
+  "properties": {
+    "scope": {
+      "type": "object",
+      "properties": {
+        "view_id": {
+          "type": "string",
+          "enum": [
+            "view_bedroom_top_left_overview",
+            "view_bedroom_top_center_overview",
+            "view_study_top_right_overview",
+            "view_kitchen_overview",
+            "view_kitchen_work_area",
+            "view_balcony_left_overview",
+            "view_bathroom_upper_from_entry",
+            "view_bathroom_lower_from_entry",
+            "view_bedroom_bottom_left_overview",
+            "view_dining_area_overview",
+            "view_living_room_overview",
+            "view_balcony_bottom_overview",
+            "view_home_entry_inside",
+            "view_balcony_left_outdoor"
+          ]
+        },
+        "region_ref": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "view_id"
+      ],
+      "additionalProperties": false
+    },
+    "query": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "answer_type": {
+          "enum": [
+            "BOOLEAN",
+            "NUMBER",
+            "TEXT",
+            "LIST",
+            "RECORD"
+          ]
+        }
+      },
+      "required": [
+        "question",
+        "answer_type"
+      ],
+      "additionalProperties": false
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "binding": {
+            "enum": [
+              "UNIQUE",
+              "SET"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "ref",
+          "binding"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "scope",
+    "query"
+  ],
+  "additionalProperties": false,
+  "$defs": {}
+}

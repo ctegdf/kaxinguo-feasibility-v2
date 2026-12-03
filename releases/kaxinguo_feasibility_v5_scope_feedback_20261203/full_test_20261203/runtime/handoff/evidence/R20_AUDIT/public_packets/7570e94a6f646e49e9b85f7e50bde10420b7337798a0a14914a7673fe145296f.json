@@ -1,0 +1,721 @@
+{
+  "test_id": "A01-05",
+  "original_instruction": "看看这里有几个人。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_88f27d80c6d2",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "看看这里有几个人。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "这里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "这里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "这里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 2
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "第1个可见的穿灰衣服的人",
+                "第2个可见的穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "左侧厨房的当前指定视野里看到了2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "这里有2个人。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "这里有2个人。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "这里有2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "这里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "这里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "这里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "这里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_88f27d80c6d2",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "看看这里有几个人。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "这里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "这里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "这里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

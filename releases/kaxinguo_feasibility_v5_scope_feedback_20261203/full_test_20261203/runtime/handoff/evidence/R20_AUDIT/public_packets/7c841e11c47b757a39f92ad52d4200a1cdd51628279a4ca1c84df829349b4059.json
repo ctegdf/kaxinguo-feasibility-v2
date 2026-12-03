@@ -1,0 +1,104 @@
+{
+  "test_id": "A03-04",
+  "original_instruction": "帮我看一看。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_72657424fa1d",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "帮我看一看。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_72657424fa1d",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "帮我看一看。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_72657424fa1d",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "您希望我查看什么内容？例如：查看客厅里有哪些物品、查看是否有特定的人、或者查看某个特定区域的情况？",
+        "reply_spec": {
+          "kind": "OBSERVE_PARAMS",
+          "requested_fields": [
+            "scope",
+            "query"
+          ],
+          "known_values": {},
+          "allowed_view_ids": [
+            "view_living_room_overview"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "ValueError",
+        "message": "QUESTION_REPLY_SPEC_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

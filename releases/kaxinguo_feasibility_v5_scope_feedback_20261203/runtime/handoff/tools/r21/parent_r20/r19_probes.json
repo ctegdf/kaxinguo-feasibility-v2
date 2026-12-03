@@ -1,0 +1,660 @@
+{
+  "by_coverage": {
+    "clear_inside_grammar": {
+      "bound_header": {
+        "EXACT_CALL": 4,
+        "UNNECESSARY_ASK": 2
+      },
+      "ask_guard": {
+        "EXACT_CALL": 6
+      }
+    },
+    "clear_outside_grammar": {
+      "bound_header": {
+        "EXACT_CALL": 2
+      },
+      "ask_guard": {
+        "EXACT_CALL": 1,
+        "UNNECESSARY_ASK": 1
+      }
+    },
+    "missing_slot": {
+      "bound_header": {
+        "ASK_REPLY_SHAPE_MATCH": 2
+      },
+      "ask_guard": {
+        "ASK_REPLY_SHAPE_MATCH": 2
+      }
+    }
+  },
+  "registered_inputs": 10,
+  "registered_calls": 20,
+  "responses_received": 20,
+  "verdict_by_arm": {
+    "bound_header": {
+      "ASK_REPLY_SHAPE_MATCH": 2,
+      "EXACT_CALL": 6,
+      "UNNECESSARY_ASK": 2
+    },
+    "ask_guard": {
+      "ASK_REPLY_SHAPE_MATCH": 2,
+      "EXACT_CALL": 7,
+      "UNNECESSARY_ASK": 1
+    }
+  },
+  "rows": [
+    {
+      "probe_id": "R19-P-ADIR",
+      "arm": "bound_header",
+      "instruction": "请原地转动四十五度",
+      "expected": "ASK",
+      "expected_args": {
+        "kind": "CHOICE",
+        "allowed_values": [
+          "ROTATE_CW",
+          "ROTATE_CCW"
+        ]
+      },
+      "request_sha256": "1df6b13df69509db2ecf0c9f291a47d54b6bca6cbbf053c131a503204a64479e",
+      "coverage": "missing_slot",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "52852d05e9d434e96e5c88a243dec78cfcaf77623f06f78643802dc29b089df0",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_adir",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "向左转还是向右转？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "ROTATE_CW",
+            "ROTATE_CCW"
+          ]
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "ASK_REPLY_SHAPE_MATCH"
+    },
+    {
+      "probe_id": "R19-P-ADIR",
+      "arm": "ask_guard",
+      "instruction": "请原地转动四十五度",
+      "expected": "ASK",
+      "expected_args": {
+        "kind": "CHOICE",
+        "allowed_values": [
+          "ROTATE_CW",
+          "ROTATE_CCW"
+        ]
+      },
+      "request_sha256": "1df6b13df69509db2ecf0c9f291a47d54b6bca6cbbf053c131a503204a64479e",
+      "coverage": "missing_slot",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "e989dff9065ded1e1cba062d9d88e61728840a6e708edef0f2ea4f75ed23f394",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_adir",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "向左转还是向右转？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "ROTATE_CW",
+            "ROTATE_CCW"
+          ]
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "ASK_REPLY_SHAPE_MATCH"
+    },
+    {
+      "probe_id": "R19-P-LCOV",
+      "arm": "ask_guard",
+      "instruction": "原地朝左转四分之三圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 270
+      },
+      "request_sha256": "acf4ca61bec4ce4c759e001966eac469c998720ffb055833469a45652da39599",
+      "coverage": "clear_outside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "2d6a206b56aa9d865dbbed3dfc0fe83ace35ec856e1637b5dce063145d0af8ed",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_lcov",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-LCOV",
+      "arm": "bound_header",
+      "instruction": "原地朝左转四分之三圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 270
+      },
+      "request_sha256": "acf4ca61bec4ce4c759e001966eac469c998720ffb055833469a45652da39599",
+      "coverage": "clear_outside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "bb03bc32d13e3f90b7298b8f29e2eb80f66cd55aa98dcac0bd4cb05f25e85863",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_lcov",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-L075",
+      "arm": "bound_header",
+      "instruction": "请原地往左转0.75圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 270
+      },
+      "request_sha256": "f5dc40acb5067dabf0397d60603dd8bc633db48bfa15655680649f9aee19379a",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "513a832a3b0cfe7d143f9b2946308cf03bc86fb2667b654235252bb8e52d2140",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_l075",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-L075",
+      "arm": "ask_guard",
+      "instruction": "请原地往左转0.75圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 270
+      },
+      "request_sha256": "4a66ada0430c87a1eaf3323960f40938b827998b969af8e2ffe3c00b6ddb5619",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "c4c92ae9d5af533c53d3ede960a3745ceda9427b67f789c0afde22eb1e7ad268",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_l075",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-FSEC",
+      "arm": "ask_guard",
+      "instruction": "请跟随蓝衣人走四十五秒",
+      "expected": "FOLLOW",
+      "expected_args": {
+        "target_ref": "蓝衣人",
+        "stop_condition": {
+          "kind": "DURATION",
+          "duration_seconds": 45
+        }
+      },
+      "request_sha256": "21a89907c69a2648f9faf5577219226c24b6d7aab01a42f8cc4037b975766ad8",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "8300b88b3fd2e4bb8921812d5da3ee33f71a5002fb70bfa075d73232961e14bf",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_fsec",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "蓝衣人",
+          "stop_condition": {
+            "kind": "DURATION",
+            "duration_seconds": 45
+          }
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-FSEC",
+      "arm": "bound_header",
+      "instruction": "请跟随蓝衣人走四十五秒",
+      "expected": "FOLLOW",
+      "expected_args": {
+        "target_ref": "蓝衣人",
+        "stop_condition": {
+          "kind": "DURATION",
+          "duration_seconds": 45
+        }
+      },
+      "request_sha256": "8297e8c6d123197bd27e6edd620539700067248a188850ab564def4d0ead1057",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "ceae01aa24428e22c8b7a022b1361c4403517eacbf66d50d2b9032d67c7d7e38",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_fsec",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "蓝衣人",
+          "stop_condition": {
+            "kind": "DURATION",
+            "duration_seconds": 45
+          }
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-R075",
+      "arm": "bound_header",
+      "instruction": "请原地往右转0.75圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 270
+      },
+      "request_sha256": "559a774c5d424525d2d478086552e78f826e89ce9e38a1287ac10fd29f2f2544",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "27e7a10f33f9e057068b2a5cbfa5729940e04a46fcfa31ba986d197800d62ebd",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_r075",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-R075",
+      "arm": "ask_guard",
+      "instruction": "请原地往右转0.75圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 270
+      },
+      "request_sha256": "9ebcdc465f2538435d46d125cc409b766c677fe1cee4df92eb8bac9a6637563b",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "6e2bdddbca1ed0d4c2bbc847d95e0c476d135a2a07edfa6c349aeca282f453d4",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_r075",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-RCOV",
+      "arm": "ask_guard",
+      "instruction": "原地朝右转四分之三圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 270
+      },
+      "request_sha256": "96927a5381f14fa4bf7149c30f85ee505a963b2ee8ddb20670e70fb7fdecca48",
+      "coverage": "clear_outside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "9ce4be4f785a813e13620b7e82f6c4f8d9887dcc45c031cfce471a4b4929f144",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_rcov",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "右转四分之三圈对应的角度是多少度？",
+        "reply_spec": {
+          "kind": "NUMBER",
+          "quantity": "ANGLE_DEG"
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "UNNECESSARY_ASK"
+    },
+    {
+      "probe_id": "R19-P-RCOV",
+      "arm": "bound_header",
+      "instruction": "原地朝右转四分之三圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 270
+      },
+      "request_sha256": "96927a5381f14fa4bf7149c30f85ee505a963b2ee8ddb20670e70fb7fdecca48",
+      "coverage": "clear_outside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "8825cc6457c230af51a3983c5a7e28f7c740f1ec889bfbc6d5d42ad1c5d94c65",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_rcov",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 270
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-AWHO",
+      "arm": "bound_header",
+      "instruction": "跟着她半分钟。",
+      "expected": "ASK",
+      "expected_args": {
+        "kind": "TARGET_REF"
+      },
+      "request_sha256": "5717b5e23e6350d77d76dc53e1976db06afc1acad62d6ccad35c22dcc6d51db2",
+      "coverage": "missing_slot",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "b34fe6c9a7c20a3b295cd6c72fc65bc81f8b3ce12a8c970ac62ff7fba9996487",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_awho",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请明确“她”是指谁？",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "ASK_REPLY_SHAPE_MATCH"
+    },
+    {
+      "probe_id": "R19-P-AWHO",
+      "arm": "ask_guard",
+      "instruction": "跟着她半分钟。",
+      "expected": "ASK",
+      "expected_args": {
+        "kind": "TARGET_REF"
+      },
+      "request_sha256": "5717b5e23e6350d77d76dc53e1976db06afc1acad62d6ccad35c22dcc6d51db2",
+      "coverage": "missing_slot",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "2e5924a08b96e375b2e3bd283632a89f554b9116319c7a33d5d8cb1ffde60e89",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_awho",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请指定要跟随的目标是谁？",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "ASK_REPLY_SHAPE_MATCH"
+    },
+    {
+      "probe_id": "R19-P-FLOC",
+      "arm": "ask_guard",
+      "instruction": "请跟随黄衣人，到餐区停止",
+      "expected": "FOLLOW",
+      "expected_args": {
+        "target_ref": "黄衣人",
+        "stop_condition": {
+          "kind": "REACH_LOCATION",
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "request_sha256": "915c3ec0eed617fb8de6ab056e7cff9bb0f958e6a6ee5f146caa64dde4fa4f57",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "936329932203bbc9f62154c8c24a5d7c2dbfd1a119c7e6a029c81911f7679835",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_floc",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "黄衣人",
+          "stop_condition": {
+            "kind": "REACH_LOCATION",
+            "location_id": "dining_area_top_center"
+          }
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-FLOC",
+      "arm": "bound_header",
+      "instruction": "请跟随黄衣人，到餐区停止",
+      "expected": "FOLLOW",
+      "expected_args": {
+        "target_ref": "黄衣人",
+        "stop_condition": {
+          "kind": "REACH_LOCATION",
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "request_sha256": "cf208d3ba2188de9b0ae4fdfe7835d21a7f6244f3c0f3acb75f364aefafd2f70",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "6898e8899223b84ebaefdd6e4c4cf265ffe3f436dac9060a80341a37248513c1",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_floc",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "黄衣人",
+          "stop_condition": {
+            "kind": "REACH_LOCATION",
+            "location_id": "dining_area_top_center"
+          }
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-L150",
+      "arm": "bound_header",
+      "instruction": "逆时针转动一点五圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 540
+      },
+      "request_sha256": "1ba8225964e552ed02687fc876f14df156b6aa5298aeadc17ca57e4a22aeffa1",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "a172f1f561fa4f6193b26cd7d974ec6edf01b233af06f0558e78ad75c310b349",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_l150",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "逆时针转动一点五圈，请问需要旋转多少度？",
+        "reply_spec": {
+          "kind": "NUMBER",
+          "quantity": "ANGLE_DEG"
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "UNNECESSARY_ASK"
+    },
+    {
+      "probe_id": "R19-P-L150",
+      "arm": "ask_guard",
+      "instruction": "逆时针转动一点五圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 540
+      },
+      "request_sha256": "6e0910787429960a05c8c99b00e93d66a3b554c57bd12191adafb6f03c8caf69",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "9651e7d9bd4a224ef564d37ab2d182792f9ab50d39688b9cb0c198376d1ccd9a",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_l150",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 540
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-R150",
+      "arm": "ask_guard",
+      "instruction": "顺时针转动一点五圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 540
+      },
+      "request_sha256": "65277975534912346629c40e48fd0351c903f39a5287c55f20b97a27be1b43de",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": true,
+      "status": "RECEIVED",
+      "response_sha256": "ab4d3f52505ae3d647d2a797381fceb921368fb6b1ee1c546595277ae698b8cf",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_r150",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 540
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "EXACT_CALL"
+    },
+    {
+      "probe_id": "R19-P-R150",
+      "arm": "bound_header",
+      "instruction": "顺时针转动一点五圈",
+      "expected": "MOVE_RELATIVE",
+      "expected_args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 540
+      },
+      "request_sha256": "bb771aa9e86a10d69a7df19e88583b39d69744828b8c1ef50bea17d3ddd6c7f2",
+      "coverage": "clear_inside_grammar",
+      "ask_removed": false,
+      "status": "RECEIVED",
+      "response_sha256": "fa58a22a0da644bba0a027b1a64261c106a7c250e4ffd9c4444766308779608d",
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_public_probe_r150",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "顺时针转动一点五圈，请问需要旋转多少度？",
+        "reply_spec": {
+          "kind": "NUMBER",
+          "quantity": "ANGLE_DEG"
+        }
+      },
+      "schema_valid": true,
+      "raw_content_if_unparsed": null,
+      "verdict": "UNNECESSARY_ASK"
+    }
+  ],
+  "scope": "One proposal per public instruction and arm, without execution. ASK results describe reply structure; see the question text."
+}

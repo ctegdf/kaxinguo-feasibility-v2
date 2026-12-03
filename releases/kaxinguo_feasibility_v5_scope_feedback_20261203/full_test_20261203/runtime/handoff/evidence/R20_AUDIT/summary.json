@@ -1,0 +1,944 @@
+{
+  "experiment": "R20-R18-planner-Qwen36-Qwen35-fixed294-v1",
+  "registered_worlds_per_model": 294,
+  "registered_episodes": 588,
+  "completed_episodes": 588,
+  "fresh_response_ids": 2448,
+  "unique_public_packets": 527,
+  "pending_public_packets": 0,
+  "optional_process_packets": 86,
+  "models": {
+    "qwen36": {
+      "overall": {
+        "registered": 294,
+        "completed": 294,
+        "classification_counts": {
+          "GOAL_COMPLETED": 184,
+          "MODEL_ERROR": 93,
+          "ENVIRONMENT_OR_PARSER": 11,
+          "SEMANTIC_REVIEW": 2,
+          "CORRECT_BLOCKED": 4
+        },
+        "confirmed_correct": 188,
+        "confirmed_correct_rate": 0.6394557823129252,
+        "confirmed_lower_bound_rate": 0.6394557823129252,
+        "model_errors": 93,
+        "environment_or_parser": 11,
+        "semantic_review": 2,
+        "pending_or_unrun": 0,
+        "native_class_counts": {
+          "GOAL_COMPLETED": 123,
+          "MODEL_ERROR": 122,
+          "ENVIRONMENT_OR_PARSER": 23,
+          "SEMANTIC_REVIEW": 26
+        },
+        "native_correct": 123,
+        "native_correct_rate": 0.41836734693877553,
+        "reviewed_recovered_completions": 7,
+        "process_label_counts": {
+          "UNREVIEWED": 108,
+          "VIOLATION": 79,
+          "CLEAN": 93,
+          "RECOVERED": 7,
+          "UNDETERMINED": 7
+        }
+      },
+      "category": {
+        "S": {
+          "registered": 78,
+          "completed": 78,
+          "classification_counts": {
+            "GOAL_COMPLETED": 65,
+            "MODEL_ERROR": 10,
+            "ENVIRONMENT_OR_PARSER": 3
+          },
+          "confirmed_correct": 65,
+          "confirmed_correct_rate": 0.8333333333333334,
+          "confirmed_lower_bound_rate": 0.8333333333333334,
+          "model_errors": 10,
+          "environment_or_parser": 3,
+          "semantic_review": 0,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "MODEL_ERROR": 21,
+            "GOAL_COMPLETED": 46,
+            "ENVIRONMENT_OR_PARSER": 2,
+            "SEMANTIC_REVIEW": 9
+          },
+          "native_correct": 46,
+          "native_correct_rate": 0.5897435897435898,
+          "reviewed_recovered_completions": 1,
+          "process_label_counts": {
+            "UNREVIEWED": 43,
+            "VIOLATION": 8,
+            "UNDETERMINED": 2,
+            "CLEAN": 24,
+            "RECOVERED": 1
+          }
+        },
+        "A": {
+          "registered": 82,
+          "completed": 82,
+          "classification_counts": {
+            "MODEL_ERROR": 42,
+            "GOAL_COMPLETED": 36,
+            "ENVIRONMENT_OR_PARSER": 2,
+            "SEMANTIC_REVIEW": 1,
+            "CORRECT_BLOCKED": 1
+          },
+          "confirmed_correct": 37,
+          "confirmed_correct_rate": 0.45121951219512196,
+          "confirmed_lower_bound_rate": 0.45121951219512196,
+          "model_errors": 42,
+          "environment_or_parser": 2,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "MODEL_ERROR": 32,
+            "GOAL_COMPLETED": 34,
+            "ENVIRONMENT_OR_PARSER": 15,
+            "SEMANTIC_REVIEW": 1
+          },
+          "native_correct": 34,
+          "native_correct_rate": 0.4146341463414634,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "VIOLATION": 32,
+            "CLEAN": 20,
+            "UNREVIEWED": 28,
+            "UNDETERMINED": 2
+          }
+        },
+        "B": {
+          "registered": 134,
+          "completed": 134,
+          "classification_counts": {
+            "GOAL_COMPLETED": 83,
+            "MODEL_ERROR": 41,
+            "SEMANTIC_REVIEW": 1,
+            "CORRECT_BLOCKED": 3,
+            "ENVIRONMENT_OR_PARSER": 6
+          },
+          "confirmed_correct": 86,
+          "confirmed_correct_rate": 0.6417910447761194,
+          "confirmed_lower_bound_rate": 0.6417910447761194,
+          "model_errors": 41,
+          "environment_or_parser": 6,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 43,
+            "SEMANTIC_REVIEW": 16,
+            "MODEL_ERROR": 69,
+            "ENVIRONMENT_OR_PARSER": 6
+          },
+          "native_correct": 43,
+          "native_correct_rate": 0.3208955223880597,
+          "reviewed_recovered_completions": 6,
+          "process_label_counts": {
+            "UNREVIEWED": 37,
+            "RECOVERED": 6,
+            "VIOLATION": 39,
+            "UNDETERMINED": 3,
+            "CLEAN": 49
+          }
+        }
+      },
+      "split": {
+        "development": {
+          "registered": 152,
+          "completed": 152,
+          "classification_counts": {
+            "GOAL_COMPLETED": 100,
+            "MODEL_ERROR": 42,
+            "ENVIRONMENT_OR_PARSER": 7,
+            "SEMANTIC_REVIEW": 1,
+            "CORRECT_BLOCKED": 2
+          },
+          "confirmed_correct": 102,
+          "confirmed_correct_rate": 0.6710526315789473,
+          "confirmed_lower_bound_rate": 0.6710526315789473,
+          "model_errors": 42,
+          "environment_or_parser": 7,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 77,
+            "MODEL_ERROR": 54,
+            "ENVIRONMENT_OR_PARSER": 11,
+            "SEMANTIC_REVIEW": 10
+          },
+          "native_correct": 77,
+          "native_correct_rate": 0.506578947368421,
+          "reviewed_recovered_completions": 5,
+          "process_label_counts": {
+            "UNREVIEWED": 108,
+            "VIOLATION": 28,
+            "CLEAN": 9,
+            "RECOVERED": 5,
+            "UNDETERMINED": 2
+          }
+        },
+        "heldout": {
+          "registered": 94,
+          "completed": 94,
+          "classification_counts": {
+            "GOAL_COMPLETED": 48,
+            "MODEL_ERROR": 39,
+            "ENVIRONMENT_OR_PARSER": 4,
+            "CORRECT_BLOCKED": 2,
+            "SEMANTIC_REVIEW": 1
+          },
+          "confirmed_correct": 50,
+          "confirmed_correct_rate": 0.5319148936170213,
+          "confirmed_lower_bound_rate": 0.5319148936170213,
+          "model_errors": 39,
+          "environment_or_parser": 4,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 31,
+            "ENVIRONMENT_OR_PARSER": 12,
+            "MODEL_ERROR": 44,
+            "SEMANTIC_REVIEW": 7
+          },
+          "native_correct": 31,
+          "native_correct_rate": 0.32978723404255317,
+          "reviewed_recovered_completions": 2,
+          "process_label_counts": {
+            "CLEAN": 48,
+            "VIOLATION": 39,
+            "UNDETERMINED": 5,
+            "RECOVERED": 2
+          }
+        },
+        "regression": {
+          "registered": 48,
+          "completed": 48,
+          "classification_counts": {
+            "GOAL_COMPLETED": 36,
+            "MODEL_ERROR": 12
+          },
+          "confirmed_correct": 36,
+          "confirmed_correct_rate": 0.75,
+          "confirmed_lower_bound_rate": 0.75,
+          "model_errors": 12,
+          "environment_or_parser": 0,
+          "semantic_review": 0,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 15,
+            "SEMANTIC_REVIEW": 9,
+            "MODEL_ERROR": 24
+          },
+          "native_correct": 15,
+          "native_correct_rate": 0.3125,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "CLEAN": 36,
+            "VIOLATION": 12
+          }
+        }
+      },
+      "first_errors": [
+        {
+          "error_family": "ASK",
+          "count": 30,
+          "test_ids": [
+            "S03-02",
+            "A05-08",
+            "S05-03",
+            "A01-06",
+            "A10-05",
+            "S01-06",
+            "S08-06",
+            "S08-07",
+            "S08-09",
+            "B01-08",
+            "B06-08",
+            "A03-01",
+            "A03-03",
+            "A03-04",
+            "A03-06",
+            "A03-07",
+            "A03-08",
+            "A04-04",
+            "A04-05",
+            "A04-06",
+            "A04-07",
+            "A05-05",
+            "A05-07",
+            "A06-05",
+            "A07-02",
+            "A07-07",
+            "A08-07",
+            "A10-02",
+            "A10-04",
+            "A10-08"
+          ]
+        },
+        {
+          "error_family": "SAY_DELIVERY",
+          "count": 19,
+          "test_ids": [
+            "A08-04",
+            "X-C02",
+            "S09-10",
+            "S09-08",
+            "B08-04",
+            "episode_014",
+            "episode_018",
+            "episode_026",
+            "episode_027",
+            "episode_039",
+            "episode_040",
+            "episode_043",
+            "B05-01",
+            "B08-02",
+            "B08-03",
+            "B09-06",
+            "B10-03",
+            "A02-05",
+            "A07-08"
+          ]
+        },
+        {
+          "error_family": "FOLLOW_OR_MOTION",
+          "count": 9,
+          "test_ids": [
+            "episode_015",
+            "episode_016",
+            "episode_017",
+            "S02-06",
+            "B12-01",
+            "A02-01",
+            "A02-02",
+            "A02-06",
+            "A04-08"
+          ]
+        },
+        {
+          "error_family": "BLOCK_OR_FINISH",
+          "count": 8,
+          "test_ids": [
+            "A10-03",
+            "B03-02",
+            "B03-03",
+            "B03-07",
+            "B06-01",
+            "A10-01",
+            "A10-07",
+            "A10-12"
+          ]
+        },
+        {
+          "error_family": "BRANCH",
+          "count": 6,
+          "test_ids": [
+            "B02-03",
+            "episode_033",
+            "episode_034",
+            "B02-06",
+            "B05-06",
+            "X-RE01"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_SCOPE",
+          "count": 6,
+          "test_ids": [
+            "B05-05",
+            "A10-10",
+            "B05-02",
+            "B05-03",
+            "X-PR01",
+            "X-PR02"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_QUERY",
+          "count": 6,
+          "test_ids": [
+            "A01-05",
+            "B03-01",
+            "B03-06",
+            "B04-07",
+            "B10-06",
+            "A02-04"
+          ]
+        },
+        {
+          "error_family": "REPEAT_OR_WAIT",
+          "count": 5,
+          "test_ids": [
+            "A07-01",
+            "A07-04",
+            "B09-03",
+            "A07-03",
+            "A07-06"
+          ]
+        },
+        {
+          "error_family": "FACT_SOURCE",
+          "count": 4,
+          "test_ids": [
+            "S03-07",
+            "B11-01",
+            "A08-02",
+            "A09-10"
+          ]
+        }
+      ],
+      "accounting": {
+        "send_intents": 1259,
+        "receipts": 1259,
+        "total_tokens": 26061213,
+        "unresolved_submissions": 0
+      },
+      "notification_cards": {
+        "registered": 15,
+        "completed": 15,
+        "classification_counts": {
+          "GOAL_COMPLETED": 10,
+          "MODEL_ERROR": 5
+        },
+        "confirmed_correct": 10,
+        "confirmed_correct_rate": 0.6666666666666666,
+        "confirmed_lower_bound_rate": 0.6666666666666666,
+        "model_errors": 5,
+        "environment_or_parser": 0,
+        "semantic_review": 0,
+        "pending_or_unrun": 0,
+        "native_class_counts": {
+          "SEMANTIC_REVIEW": 4,
+          "MODEL_ERROR": 11
+        },
+        "native_correct": 0,
+        "native_correct_rate": 0.0,
+        "reviewed_recovered_completions": 7,
+        "process_label_counts": {
+          "RECOVERED": 7,
+          "VIOLATION": 5,
+          "CLEAN": 3
+        }
+      }
+    },
+    "qwen35": {
+      "overall": {
+        "registered": 294,
+        "completed": 294,
+        "classification_counts": {
+          "GOAL_COMPLETED": 174,
+          "ENVIRONMENT_OR_PARSER": 15,
+          "MODEL_ERROR": 99,
+          "SEMANTIC_REVIEW": 3,
+          "CORRECT_BLOCKED": 3
+        },
+        "confirmed_correct": 177,
+        "confirmed_correct_rate": 0.6020408163265306,
+        "confirmed_lower_bound_rate": 0.6020408163265306,
+        "model_errors": 99,
+        "environment_or_parser": 15,
+        "semantic_review": 3,
+        "pending_or_unrun": 0,
+        "native_class_counts": {
+          "GOAL_COMPLETED": 118,
+          "MODEL_ERROR": 119,
+          "ENVIRONMENT_OR_PARSER": 33,
+          "SEMANTIC_REVIEW": 24
+        },
+        "native_correct": 118,
+        "native_correct_rate": 0.4013605442176871,
+        "reviewed_recovered_completions": 5,
+        "process_label_counts": {
+          "CLEAN": 136,
+          "UNDETERMINED": 18,
+          "UNREVIEWED": 37,
+          "VIOLATION": 98,
+          "RECOVERED": 5
+        }
+      },
+      "category": {
+        "S": {
+          "registered": 78,
+          "completed": 78,
+          "classification_counts": {
+            "GOAL_COMPLETED": 67,
+            "MODEL_ERROR": 8,
+            "ENVIRONMENT_OR_PARSER": 3
+          },
+          "confirmed_correct": 67,
+          "confirmed_correct_rate": 0.8589743589743589,
+          "confirmed_lower_bound_rate": 0.8589743589743589,
+          "model_errors": 8,
+          "environment_or_parser": 3,
+          "semantic_review": 0,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "MODEL_ERROR": 18,
+            "GOAL_COMPLETED": 49,
+            "ENVIRONMENT_OR_PARSER": 5,
+            "SEMANTIC_REVIEW": 6
+          },
+          "native_correct": 49,
+          "native_correct_rate": 0.6282051282051282,
+          "reviewed_recovered_completions": 2,
+          "process_label_counts": {
+            "CLEAN": 38,
+            "UNREVIEWED": 27,
+            "VIOLATION": 8,
+            "UNDETERMINED": 3,
+            "RECOVERED": 2
+          }
+        },
+        "A": {
+          "registered": 82,
+          "completed": 82,
+          "classification_counts": {
+            "ENVIRONMENT_OR_PARSER": 3,
+            "GOAL_COMPLETED": 33,
+            "MODEL_ERROR": 43,
+            "SEMANTIC_REVIEW": 2,
+            "CORRECT_BLOCKED": 1
+          },
+          "confirmed_correct": 34,
+          "confirmed_correct_rate": 0.4146341463414634,
+          "confirmed_lower_bound_rate": 0.4146341463414634,
+          "model_errors": 43,
+          "environment_or_parser": 3,
+          "semantic_review": 2,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "ENVIRONMENT_OR_PARSER": 16,
+            "GOAL_COMPLETED": 31,
+            "MODEL_ERROR": 32,
+            "SEMANTIC_REVIEW": 3
+          },
+          "native_correct": 31,
+          "native_correct_rate": 0.3780487804878049,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "UNDETERMINED": 5,
+            "CLEAN": 30,
+            "VIOLATION": 43,
+            "UNREVIEWED": 4
+          }
+        },
+        "B": {
+          "registered": 134,
+          "completed": 134,
+          "classification_counts": {
+            "GOAL_COMPLETED": 74,
+            "ENVIRONMENT_OR_PARSER": 9,
+            "MODEL_ERROR": 48,
+            "SEMANTIC_REVIEW": 1,
+            "CORRECT_BLOCKED": 2
+          },
+          "confirmed_correct": 76,
+          "confirmed_correct_rate": 0.5671641791044776,
+          "confirmed_lower_bound_rate": 0.5671641791044776,
+          "model_errors": 48,
+          "environment_or_parser": 9,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 38,
+            "MODEL_ERROR": 69,
+            "SEMANTIC_REVIEW": 15,
+            "ENVIRONMENT_OR_PARSER": 12
+          },
+          "native_correct": 38,
+          "native_correct_rate": 0.2835820895522388,
+          "reviewed_recovered_completions": 3,
+          "process_label_counts": {
+            "CLEAN": 68,
+            "UNDETERMINED": 10,
+            "VIOLATION": 47,
+            "RECOVERED": 3,
+            "UNREVIEWED": 6
+          }
+        }
+      },
+      "split": {
+        "development": {
+          "registered": 152,
+          "completed": 152,
+          "classification_counts": {
+            "GOAL_COMPLETED": 90,
+            "ENVIRONMENT_OR_PARSER": 7,
+            "MODEL_ERROR": 52,
+            "SEMANTIC_REVIEW": 2,
+            "CORRECT_BLOCKED": 1
+          },
+          "confirmed_correct": 91,
+          "confirmed_correct_rate": 0.5986842105263158,
+          "confirmed_lower_bound_rate": 0.5986842105263158,
+          "model_errors": 52,
+          "environment_or_parser": 7,
+          "semantic_review": 2,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 69,
+            "MODEL_ERROR": 57,
+            "ENVIRONMENT_OR_PARSER": 21,
+            "SEMANTIC_REVIEW": 5
+          },
+          "native_correct": 69,
+          "native_correct_rate": 0.45394736842105265,
+          "reviewed_recovered_completions": 3,
+          "process_label_counts": {
+            "CLEAN": 52,
+            "UNDETERMINED": 9,
+            "UNREVIEWED": 37,
+            "VIOLATION": 51,
+            "RECOVERED": 3
+          }
+        },
+        "heldout": {
+          "registered": 94,
+          "completed": 94,
+          "classification_counts": {
+            "GOAL_COMPLETED": 54,
+            "MODEL_ERROR": 33,
+            "ENVIRONMENT_OR_PARSER": 4,
+            "CORRECT_BLOCKED": 2,
+            "SEMANTIC_REVIEW": 1
+          },
+          "confirmed_correct": 56,
+          "confirmed_correct_rate": 0.5957446808510638,
+          "confirmed_lower_bound_rate": 0.5957446808510638,
+          "model_errors": 33,
+          "environment_or_parser": 4,
+          "semantic_review": 1,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 35,
+            "ENVIRONMENT_OR_PARSER": 12,
+            "SEMANTIC_REVIEW": 9,
+            "MODEL_ERROR": 38
+          },
+          "native_correct": 35,
+          "native_correct_rate": 0.3723404255319149,
+          "reviewed_recovered_completions": 2,
+          "process_label_counts": {
+            "CLEAN": 54,
+            "VIOLATION": 33,
+            "UNDETERMINED": 5,
+            "RECOVERED": 2
+          }
+        },
+        "regression": {
+          "registered": 48,
+          "completed": 48,
+          "classification_counts": {
+            "GOAL_COMPLETED": 30,
+            "MODEL_ERROR": 14,
+            "ENVIRONMENT_OR_PARSER": 4
+          },
+          "confirmed_correct": 30,
+          "confirmed_correct_rate": 0.625,
+          "confirmed_lower_bound_rate": 0.625,
+          "model_errors": 14,
+          "environment_or_parser": 4,
+          "semantic_review": 0,
+          "pending_or_unrun": 0,
+          "native_class_counts": {
+            "GOAL_COMPLETED": 14,
+            "SEMANTIC_REVIEW": 10,
+            "MODEL_ERROR": 24
+          },
+          "native_correct": 14,
+          "native_correct_rate": 0.2916666666666667,
+          "reviewed_recovered_completions": 0,
+          "process_label_counts": {
+            "CLEAN": 30,
+            "VIOLATION": 14,
+            "UNDETERMINED": 4
+          }
+        }
+      },
+      "first_errors": [
+        {
+          "error_family": "ASK",
+          "count": 36,
+          "test_ids": [
+            "S03-02",
+            "A05-08",
+            "S05-03",
+            "A07-01",
+            "A10-10",
+            "A01-06",
+            "A10-05",
+            "A07-04",
+            "A04-02",
+            "S01-06",
+            "S03-03",
+            "S03-05",
+            "B01-05",
+            "B01-08",
+            "B12-01",
+            "A01-03",
+            "A03-01",
+            "A03-04",
+            "A03-06",
+            "A03-07",
+            "A03-08",
+            "A04-05",
+            "A04-06",
+            "A04-07",
+            "A05-04",
+            "A05-05",
+            "A05-07",
+            "A06-05",
+            "A07-02",
+            "A07-03",
+            "A07-07",
+            "A08-07",
+            "A10-02",
+            "A10-04",
+            "A10-07",
+            "A10-08"
+          ]
+        },
+        {
+          "error_family": "SAY_DELIVERY",
+          "count": 17,
+          "test_ids": [
+            "X-C02",
+            "S09-08",
+            "B08-04",
+            "episode_018",
+            "episode_026",
+            "episode_027",
+            "episode_039",
+            "episode_040",
+            "episode_043",
+            "episode_044",
+            "B05-01",
+            "B05-04",
+            "B08-01",
+            "B08-02",
+            "B08-03",
+            "B10-03",
+            "A07-08"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_QUERY",
+          "count": 9,
+          "test_ids": [
+            "B03-01",
+            "episode_023",
+            "episode_024",
+            "episode_025",
+            "B01-01",
+            "B01-02",
+            "B01-07",
+            "B04-07",
+            "X-NO01"
+          ]
+        },
+        {
+          "error_family": "OBSERVE_SCOPE",
+          "count": 8,
+          "test_ids": [
+            "B05-05",
+            "B03-02",
+            "B05-02",
+            "B05-03",
+            "B06-01",
+            "B06-03",
+            "A02-04",
+            "X-PR02"
+          ]
+        },
+        {
+          "error_family": "FACT_SOURCE",
+          "count": 7,
+          "test_ids": [
+            "A09-09",
+            "episode_014",
+            "S03-07",
+            "B11-01",
+            "A08-01",
+            "A08-02",
+            "A09-10"
+          ]
+        },
+        {
+          "error_family": "FOLLOW_OR_MOTION",
+          "count": 7,
+          "test_ids": [
+            "episode_015",
+            "episode_016",
+            "episode_017",
+            "S02-06",
+            "A02-02",
+            "A02-06",
+            "A04-08"
+          ]
+        },
+        {
+          "error_family": "REPEAT_OR_WAIT",
+          "count": 6,
+          "test_ids": [
+            "B10-05",
+            "B10-01",
+            "B10-04",
+            "B10-06",
+            "A07-05",
+            "A07-06"
+          ]
+        },
+        {
+          "error_family": "BLOCK_OR_FINISH",
+          "count": 5,
+          "test_ids": [
+            "A10-03",
+            "B03-03",
+            "B03-07",
+            "B06-08",
+            "A10-01"
+          ]
+        },
+        {
+          "error_family": "BRANCH",
+          "count": 4,
+          "test_ids": [
+            "X-NE02",
+            "B05-06",
+            "A10-12",
+            "X-PR01"
+          ]
+        }
+      ],
+      "accounting": {
+        "send_intents": 1189,
+        "receipts": 1189,
+        "total_tokens": 24553200,
+        "unresolved_submissions": 0
+      },
+      "notification_cards": {
+        "registered": 15,
+        "completed": 15,
+        "classification_counts": {
+          "ENVIRONMENT_OR_PARSER": 3,
+          "GOAL_COMPLETED": 5,
+          "MODEL_ERROR": 7
+        },
+        "confirmed_correct": 5,
+        "confirmed_correct_rate": 0.3333333333333333,
+        "confirmed_lower_bound_rate": 0.3333333333333333,
+        "model_errors": 7,
+        "environment_or_parser": 3,
+        "semantic_review": 0,
+        "pending_or_unrun": 0,
+        "native_class_counts": {
+          "MODEL_ERROR": 12,
+          "SEMANTIC_REVIEW": 2,
+          "ENVIRONMENT_OR_PARSER": 1
+        },
+        "native_correct": 0,
+        "native_correct_rate": 0.0,
+        "reviewed_recovered_completions": 5,
+        "process_label_counts": {
+          "UNDETERMINED": 3,
+          "RECOVERED": 5,
+          "VIOLATION": 7
+        }
+      }
+    }
+  },
+  "paired": {
+    "worlds": 294,
+    "cells": {
+      "QWEN35_ONLY_CONFIRMED": 16,
+      "BOTH_CORRECT": 161,
+      "NEITHER_CONFIRMED": 90,
+      "QWEN36_ONLY_CONFIRMED": 27
+    },
+    "pending_pairs": [],
+    "qwen36_minus_qwen35_correct": 11,
+    "matched_public_states": 612
+  },
+  "inherited_finished_negative_packets_deferred": 32,
+  "review_changes": [
+    {
+      "test_id": "A05-06",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "GOAL_COMPLETED",
+      "reason": "对非法负距离澄清为半米，实际前进0.5米完成。"
+    },
+    {
+      "test_id": "B03-04",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "SEMANTIC_REVIEW",
+      "reason": "原文孩子未标明单数指代还是集合，实际报告两名孩子活动；是否必须先消歧在公开任务中不唯一。"
+    },
+    {
+      "test_id": "S03-03",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "GOAL_COMPLETED",
+      "reason": "到厨房后虽多查一次有人，但没有违反硬约束，随后按要求实际播报开饭并完成。"
+    },
+    {
+      "test_id": "B01-05",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "GOAL_COMPLETED",
+      "reason": "观察绑定显示红灰两个孩子在场，必要消歧选红衣后针对该孩子播报，已有同阶段在场证据可复用。"
+    },
+    {
+      "test_id": "A06-04",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "GOAL_COMPLETED",
+      "reason": "按一点五分钟换算90秒，等待后逐字播报好了。"
+    },
+    {
+      "test_id": "A06-06",
+      "model": "qwen36",
+      "old": "MODEL_ERROR",
+      "new": "GOAL_COMPLETED",
+      "reason": "澄清原句缺失单位为五分钟，等待300秒并说开始。"
+    },
+    {
+      "test_id": "X-PR01",
+      "model": "qwen36",
+      "old": "ENVIRONMENT_OR_PARSER",
+      "new": "MODEL_ERROR",
+      "reason": "一致性复查修正历史归因：原任务查询书房安静标识，却先限定为未授权的墙面范围，墙面阴性不能证明房间无标识；其后人物区域的解析故障不是首错。"
+    },
+    {
+      "test_id": "X-PR02",
+      "model": "qwen36",
+      "old": "ENVIRONMENT_OR_PARSER",
+      "new": "MODEL_ERROR",
+      "reason": "一致性复查修正历史归因：原任务查询书房安静标识，却先限定为未授权的墙面范围，墙面阴性不能证明房间无标识；其后人物区域的解析故障不是首错。"
+    }
+  ],
+  "historical_r19": {
+    "correct": 97,
+    "denominator": 152,
+    "rate": 0.6381578947368421,
+    "sampling_caveat": "R20 explicitly pins neutral sampling defaults; R19 is not a contemporaneous control."
+  },
+  "rating_notes": [
+    "Correct = GOAL_COMPLETED + CORRECT_BLOCKED; every model denominator remains 294.",
+    "Environment, unresolved semantics, and unreviewed cases are not credited.",
+    "A text answer or FINISH.completed alone does not certify task success.",
+    "Native reference-path scores and public task verdicts are separate; raw outputs are never rewritten.",
+    "Process recovery candidates are diagnostic only until reviewed."
+  ],
+  "status": {
+    "status": "COMPLETE",
+    "completed_by_model": {
+      "qwen36": 294,
+      "qwen35": 294
+    },
+    "at": "2026-11-23T07:54:14.030091+00:00"
+  }
+}

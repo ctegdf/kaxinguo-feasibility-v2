@@ -1,0 +1,592 @@
+{
+  "test_id": "X-PR02",
+  "original_instruction": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_d5fcd5fa40c7",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "墙面"
+          },
+          "query": {
+            "question": "这里有没有安静标识？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "安静标识",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "墙面"
+          },
+          "query": {
+            "question": "这里有没有安静标识？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "安静标识",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "墙面"
+          },
+          "query": {
+            "question": "这里有没有安静标识？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "安静标识",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": false
+          },
+          "bindings": [
+            {
+              "name": "item",
+              "ref": "安静标识",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中没有看到墙面的安静标识。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "墙面"
+                },
+                "query": {
+                  "question": "这里有没有安静标识？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "墙面"
+                },
+                "query": {
+                  "question": "这里有没有安静标识？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到墙面的安静标识。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房查看，安静标识存在时，无论其他条件如何都静默回客厅；没有安静标识时，若至少两个人并且书桌有杯子，就说“可以开始了”，否则回客厅。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "墙面"
+                },
+                "query": {
+                  "question": "这里有没有安静标识？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "墙面"
+                },
+                "query": {
+                  "question": "这里有没有安静标识？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "安静标识",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到墙面的安静标识。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d5fcd5fa40c7",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "人物区域"
+          },
+          "query": {
+            "question": "这里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "人物区域"
+          },
+          "query": {
+            "question": "这里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "OutOfScopeInput",
+        "message": "SEMANTIC_QUERY_REVIEW_REQUIRED: TARGET_TEXT_REVIEW_REQUIRED UNPARSED_TARGET_REFERENCE 人物区域的人"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 3,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

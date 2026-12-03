@@ -1,10 +1,14 @@
 {
-  "protocol_version": "kaxinguo_feasibility_v1",
-  "task_id": "task_010",
-  "context_revision": 5,
+  "protocol_version": "kaxinguo_feasibility_v3",
+  "task_id": "task_005",
+  "context_revision": 4,
   "decision": "CALL",
-  "skill": "MOVE_TO",
+  "skill": "FOLLOW",
   "args": {
-    "location_id": "kitchen_left_upper"
+    "target_ref": "穿红衣服的人",
+    "stop_condition": {
+      "kind": "REACH_LOCATION",
+      "location_id": "living_room_bottom_center"
+    }
   }
 }

@@ -1,0 +1,954 @@
+{
+  "P01": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_17534b0f7f43",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "我在做用餐登记。替我数一下餐区现在有几位，在餐区直接把人数念出来。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "dining_area_top_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "dining_area_top_center",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_dining_area_overview"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_dining_area_overview"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 3
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1个可见的人",
+                  "第2个可见的人",
+                  "第3个可见的人"
+                ]
+              }
+            ],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围中可见3个人。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P02": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_17534b0f7f43",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "我在做用餐登记。替我数一下餐区现在有几位，这次只默记，不用开口。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "dining_area_top_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "dining_area_top_center",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_dining_area_overview"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_dining_area_overview"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 3
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1个可见的人",
+                  "第2个可见的人",
+                  "第3个可见的人"
+                ]
+              }
+            ],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围中可见3个人。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P03": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_ef4c059249fa",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "我要她带路。跟着她，到了右侧入户区就停下。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": "戴黄帽子的人"
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P04": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_ef4c059249fa",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "我要她带路。跟着她，到了右侧入户区就停下。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P05": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_1528d1b3e3f9",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "在入户区做两次人数登记，先马上看第一次，第二次在第一轮工作结束十九秒后看。每次查清楚就原地报一次。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "home_entry_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "home_entry_right",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_home_entry_inside"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_home_entry_inside"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1个可见的人",
+                  "第2个可见的人"
+                ]
+              }
+            ],
+            "location_id": "home_entry_right",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围中可见2个人。"
+          },
+          "robot_state": {
+            "current_location_id": "home_entry_right",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P06": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_1528d1b3e3f9",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "在入户区做两次人数登记，先马上看第一次，第二次在第一轮工作结束十九秒后看。两次的数字留到最后在原地一并报。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "home_entry_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "home_entry_right",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_home_entry_inside"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_home_entry_inside"
+            },
+            "query": {
+              "question": "这个视野里一共有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1个可见的人",
+                  "第2个可见的人"
+                ]
+              }
+            ],
+            "location_id": "home_entry_right",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围中可见2个人。"
+          },
+          "robot_state": {
+            "current_location_id": "home_entry_right",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P07": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_d1e7f0e127f9",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "先看厨房工作区里有没有碗。如果有，再专门确认操作台上有没有碗，然后原地告诉我台面的结论；如果工作区里没有碗，就安静结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_work_area"
+            },
+            "query": {
+              "question": "当前工作区视野里有没有碗？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_kitchen_work_area"
+            },
+            "query": {
+              "question": "当前工作区视野里有没有碗？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "碗"
+                ]
+              }
+            ],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "当前工作区视野中有碗，所在子区域未指定。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P08": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_d1e7f0e127f9",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "先看厨房工作区里有没有碗。如果有，再专门确认操作台上有没有碗，然后原地告诉我台面的结论；如果工作区里没有碗，就安静结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_work_area"
+            },
+            "query": {
+              "question": "当前工作区视野里有没有碗？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_kitchen_work_area"
+            },
+            "query": {
+              "question": "当前工作区视野里有没有碗？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "碗",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "EMPTY",
+                "matches": []
+              }
+            ],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "当前工作区视野中没有看到碗。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P09": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_1e6fd98a92fe",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "帮我看厨房操作台那张通知卡，把卡上的原文在厨房念一遍就好。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "操作台上"
+            },
+            "query": {
+              "question": "操作台上的通知卡写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "操作台上"
+            },
+            "query": {
+              "question": "操作台上的通知卡写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "TEXT",
+              "value": "请到上部餐区"
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "通知卡"
+                ]
+              }
+            ],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "操作台上的通知卡内容为“请到上部餐区”。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P10": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_1e6fd98a92fe",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "帮我看厨房操作台那张通知卡。只有上面恰好写着“请到上部餐区”时，你才去上部餐区；不用念给我听。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "操作台上"
+            },
+            "query": {
+              "question": "操作台上的通知卡写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "操作台上"
+            },
+            "query": {
+              "question": "操作台上的通知卡写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "TEXT",
+              "value": "请到上部餐区"
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "通知卡",
+                "binding": "UNIQUE",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "通知卡"
+                ]
+              }
+            ],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "操作台上的通知卡内容为“请到上部餐区”。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P11": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_217d81511a72",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "请原地转七十五度；等我补充转向后就执行这个角度。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "ASK",
+          "question": "请问往左转还是往右转？",
+          "reply_spec": {
+            "kind": "CHOICE",
+            "allowed_values": [
+              "ROTATE_CCW",
+              "ROTATE_CW"
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "question": "请问往左转还是往右转？",
+            "reply_spec": {
+              "kind": "CHOICE",
+              "allowed_values": [
+                "ROTATE_CCW",
+                "ROTATE_CW"
+              ]
+            },
+            "raw_text": "逆时针",
+            "raw_turns": [
+              "逆时针"
+            ],
+            "value": "ROTATE_CCW"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "P12": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_217d81511a72",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "请原地转七十五度；等我补充转向后就执行这个角度。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "ASK",
+          "question": "请问往左转还是往右转？",
+          "reply_spec": {
+            "kind": "CHOICE",
+            "allowed_values": [
+              "ROTATE_CCW",
+              "ROTATE_CW"
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "question": "请问往左转还是往右转？",
+            "reply_spec": {
+              "kind": "CHOICE",
+              "allowed_values": [
+                "ROTATE_CCW",
+                "ROTATE_CW"
+              ]
+            },
+            "raw_text": "顺时针",
+            "raw_turns": [
+              "顺时针"
+            ],
+            "value": "ROTATE_CW"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  }
+}

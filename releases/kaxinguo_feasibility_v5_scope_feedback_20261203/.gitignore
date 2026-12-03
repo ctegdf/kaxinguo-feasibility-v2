@@ -1,0 +1,8 @@
+/.omx/
+/sessions/
+/__pycache__/
+*.py[cod]
+**/session.lock
+**/.omx/
+evidence/03/
+full_test_20261203/.git

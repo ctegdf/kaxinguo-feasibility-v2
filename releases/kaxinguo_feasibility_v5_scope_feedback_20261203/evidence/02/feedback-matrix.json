@@ -1,0 +1,4711 @@
+{
+  "mode": "fixed",
+  "protocol_version": "kaxinguo_feasibility_v5_feedback_r1",
+  "observations": {
+    "zero": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有多少个盘子？",
+              "answer_type": "NUMBER"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "餐桌左侧有多少个盘子？",
+                "answer_type": "NUMBER"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "NUMBER",
+                "value": 0
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "个盘子",
+                  "binding": "SET",
+                  "origin": "QUESTION",
+                  "match_status": "EMPTY",
+                  "matches": []
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "当前指定范围的查询结果为0。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_LEFT"
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有多少个盘子？",
+              "answer_type": "NUMBER"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_zero": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌左侧有多少个盘子？",
+                    "answer_type": "NUMBER"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "NUMBER",
+                      "value": 0
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "SET",
+                        "match_status": "EMPTY",
+                        "matches": [],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "个盘子"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": "TABLETOP_LEFT",
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "NUMBER",
+                      "question": "餐桌左侧有多少个盘子？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "当前指定范围的查询结果为0。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_zero"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_zero",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_zero",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "NUMBER",
+                    "value": 0
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "个盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "NUMBER",
+                    "question": "餐桌左侧有多少个盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前指定范围的查询结果为0。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_zero"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "NUMBER",
+                    "value": 0
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "个盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "NUMBER",
+                    "question": "餐桌左侧有多少个盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前指定范围的查询结果为0。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_zero"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌左侧有多少个盘子？",
+                "answer_type": "NUMBER"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "NUMBER",
+                "value": 0
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "SET",
+                  "match_status": "EMPTY",
+                  "matches": [],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "个盘子"
+                }
+              ],
+              "coverage": {
+                "region_ref": "TABLETOP_LEFT",
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "NUMBER",
+                "question": "餐桌左侧有多少个盘子？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "当前指定范围的查询结果为0。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "false": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "餐桌左侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "盘子",
+                  "binding": "SET",
+                  "origin": "QUESTION",
+                  "match_status": "EMPTY",
+                  "matches": []
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_LEFT"
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_false": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌左侧有没有盘子？",
+                    "answer_type": "BOOLEAN"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "SET",
+                        "match_status": "EMPTY",
+                        "matches": [],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "盘子"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": "TABLETOP_LEFT",
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "BOOLEAN",
+                      "question": "餐桌左侧有没有盘子？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_false"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_false",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_false",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": false
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌左侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_false"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": false
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌左侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_false"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌左侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "SET",
+                  "match_status": "EMPTY",
+                  "matches": [],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "盘子"
+                }
+              ],
+              "coverage": {
+                "region_ref": "TABLETOP_LEFT",
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "BOOLEAN",
+                "question": "餐桌左侧有没有盘子？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "empty_list": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有哪些种类的物品？",
+              "answer_type": "LIST"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "餐桌左侧有哪些种类的物品？",
+                "answer_type": "LIST"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "LIST",
+                "value": [],
+                "item_type": "TEXT"
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "物品",
+                  "binding": "SET",
+                  "origin": "QUESTION",
+                  "match_status": "EMPTY",
+                  "matches": []
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "当前查询没有符合条件的结果。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_LEFT"
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有哪些种类的物品？",
+              "answer_type": "LIST"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_empty_list": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌左侧有哪些种类的物品？",
+                    "answer_type": "LIST"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "item_type": "TEXT",
+                      "type": "LIST",
+                      "value": []
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "SET",
+                        "match_status": "EMPTY",
+                        "matches": [],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "物品"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": "TABLETOP_LEFT",
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "LIST",
+                      "question": "餐桌左侧有哪些种类的物品？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "当前查询没有符合条件的结果。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_empty_list"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_empty_list",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_empty_list",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "item_type": "TEXT",
+                    "type": "LIST",
+                    "value": []
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "物品"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "LIST",
+                    "question": "餐桌左侧有哪些种类的物品？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前查询没有符合条件的结果。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_empty_list"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "item_type": "TEXT",
+                    "type": "LIST",
+                    "value": []
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "物品"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "LIST",
+                    "question": "餐桌左侧有哪些种类的物品？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前查询没有符合条件的结果。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_empty_list"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌左侧有哪些种类的物品？",
+                "answer_type": "LIST"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "item_type": "TEXT",
+                "type": "LIST",
+                "value": []
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "SET",
+                  "match_status": "EMPTY",
+                  "matches": [],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "物品"
+                }
+              ],
+              "coverage": {
+                "region_ref": "TABLETOP_LEFT",
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "LIST",
+                "question": "餐桌左侧有哪些种类的物品？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "当前查询没有符合条件的结果。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "empty_text": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "通知卡上写着什么文字？",
+                "answer_type": "TEXT"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "TEXT",
+                "value": ""
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "通知卡",
+                  "binding": "UNIQUE",
+                  "origin": "QUESTION",
+                  "match_status": "RESOLVED",
+                  "matches": [
+                    "通知卡"
+                  ]
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "对象存在，但没有文字。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": null
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_empty_text": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "通知卡上写着什么文字？",
+                    "answer_type": "TEXT"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "TEXT",
+                      "value": ""
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "UNIQUE",
+                        "match_status": "RESOLVED",
+                        "matches": [
+                          "通知卡"
+                        ],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "通知卡"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": null,
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "TEXT",
+                      "question": "通知卡上写着什么文字？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "对象存在，但没有文字。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_empty_text"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_empty_text",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_empty_text",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "TEXT",
+                    "value": ""
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "RESOLVED",
+                      "matches": [
+                        "通知卡"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "通知卡"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "TEXT",
+                    "question": "通知卡上写着什么文字？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对象存在，但没有文字。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_empty_text"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "TEXT",
+                    "value": ""
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "RESOLVED",
+                      "matches": [
+                        "通知卡"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "通知卡"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "TEXT",
+                    "question": "通知卡上写着什么文字？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对象存在，但没有文字。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_empty_text"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "通知卡上写着什么文字？",
+                "answer_type": "TEXT"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "TEXT",
+                "value": ""
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "UNIQUE",
+                  "match_status": "RESOLVED",
+                  "matches": [
+                    "通知卡"
+                  ],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "通知卡"
+                }
+              ],
+              "coverage": {
+                "region_ref": null,
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "TEXT",
+                "question": "通知卡上写着什么文字？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "对象存在，但没有文字。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "missing": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "通知卡上写着什么文字？",
+                "answer_type": "TEXT"
+              },
+              "subjects": [],
+              "answer_status": "REFERENT_NOT_FOUND",
+              "answer": {
+                "type": "TEXT",
+                "value": null
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "通知卡",
+                  "binding": "UNIQUE",
+                  "origin": "QUESTION",
+                  "match_status": "EMPTY",
+                  "matches": []
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "当前指定范围内未找到所需对象。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": null
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_missing": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "通知卡上写着什么文字？",
+                    "answer_type": "TEXT"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "TEXT",
+                      "value": null
+                    },
+                    "answer_status": "REFERENT_NOT_FOUND",
+                    "bindings": [
+                      {
+                        "binding": "UNIQUE",
+                        "match_status": "EMPTY",
+                        "matches": [],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "通知卡"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": null,
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "TEXT",
+                      "question": "通知卡上写着什么文字？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "当前指定范围内未找到所需对象。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_missing"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_missing",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_missing",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "TEXT",
+                    "value": null
+                  },
+                  "answer_status": "REFERENT_NOT_FOUND",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "通知卡"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "TEXT",
+                    "question": "通知卡上写着什么文字？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前指定范围内未找到所需对象。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_missing"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "TEXT",
+                    "value": null
+                  },
+                  "answer_status": "REFERENT_NOT_FOUND",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "通知卡"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "TEXT",
+                    "question": "通知卡上写着什么文字？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "当前指定范围内未找到所需对象。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_missing"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "通知卡上写着什么文字？",
+                "answer_type": "TEXT"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "TEXT",
+                "value": null
+              },
+              "answer_status": "REFERENT_NOT_FOUND",
+              "bindings": [
+                {
+                  "binding": "UNIQUE",
+                  "match_status": "EMPTY",
+                  "matches": [],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "通知卡"
+                }
+              ],
+              "coverage": {
+                "region_ref": null,
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "TEXT",
+                "question": "通知卡上写着什么文字？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "当前指定范围内未找到所需对象。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "ambiguous": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "孩子现在在做什么？",
+              "answer_type": "LIST"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "孩子现在在做什么？",
+                "answer_type": "LIST"
+              },
+              "subjects": [],
+              "answer_status": "AMBIGUOUS_REFERENT",
+              "answer": {
+                "type": "LIST",
+                "value": null,
+                "item_type": "RECORD"
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "孩子",
+                  "binding": "UNIQUE",
+                  "origin": "QUESTION",
+                  "match_status": "AMBIGUOUS",
+                  "matches": [
+                    "红衣孩子",
+                    "蓝衣孩子"
+                  ]
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "所需唯一对象匹配多个，请澄清对象后重新观察。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": null
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "孩子现在在做什么？",
+              "answer_type": "LIST"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_ambiguous": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "孩子现在在做什么？",
+                    "answer_type": "LIST"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "item_type": "RECORD",
+                      "type": "LIST",
+                      "value": null
+                    },
+                    "answer_status": "AMBIGUOUS_REFERENT",
+                    "bindings": [
+                      {
+                        "binding": "UNIQUE",
+                        "match_status": "AMBIGUOUS",
+                        "matches": [
+                          "红衣孩子",
+                          "蓝衣孩子"
+                        ],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "孩子"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": null,
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "LIST",
+                      "question": "孩子现在在做什么？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "所需唯一对象匹配多个，请澄清对象后重新观察。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_ambiguous"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_ambiguous",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_ambiguous",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "item_type": "RECORD",
+                    "type": "LIST",
+                    "value": null
+                  },
+                  "answer_status": "AMBIGUOUS_REFERENT",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "AMBIGUOUS",
+                      "matches": [
+                        "红衣孩子",
+                        "蓝衣孩子"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "孩子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "LIST",
+                    "question": "孩子现在在做什么？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "所需唯一对象匹配多个，请澄清对象后重新观察。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_ambiguous"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "item_type": "RECORD",
+                    "type": "LIST",
+                    "value": null
+                  },
+                  "answer_status": "AMBIGUOUS_REFERENT",
+                  "bindings": [
+                    {
+                      "binding": "UNIQUE",
+                      "match_status": "AMBIGUOUS",
+                      "matches": [
+                        "红衣孩子",
+                        "蓝衣孩子"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "孩子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "LIST",
+                    "question": "孩子现在在做什么？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "所需唯一对象匹配多个，请澄清对象后重新观察。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_ambiguous"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "孩子现在在做什么？",
+                "answer_type": "LIST"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "item_type": "RECORD",
+                "type": "LIST",
+                "value": null
+              },
+              "answer_status": "AMBIGUOUS_REFERENT",
+              "bindings": [
+                {
+                  "binding": "UNIQUE",
+                  "match_status": "AMBIGUOUS",
+                  "matches": [
+                    "红衣孩子",
+                    "蓝衣孩子"
+                  ],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "孩子"
+                }
+              ],
+              "coverage": {
+                "region_ref": null,
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "LIST",
+                "question": "孩子现在在做什么？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "所需唯一对象匹配多个，请澄清对象后重新观察。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "navigation": [
+    {
+      "name": "without_alternative",
+      "expected_outcome": "blocked",
+      "first_deviation": null,
+      "turns": [
+        {
+          "step": 1,
+          "expected": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "receipt": {
+            "task_id": "task_feedback_without_alternative",
+            "call_id": "event_001",
+            "result": {
+              "status": "FAILED",
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "data": {
+                "reason": "导航道路受阻",
+                "effects": {},
+                "location_status": "CONFIRMED",
+                "last_confirmed_location_id": "living_room_bottom_center"
+              }
+            }
+          }
+        },
+        {
+          "step": 2,
+          "expected": {
+            "decision": "FINISH",
+            "outcome": "blocked",
+            "message": "无法到达厨房。"
+          },
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "blocked",
+            "message": "无法到达厨房。"
+          }
+        }
+      ],
+      "action_counts": {
+        "MOVE_TO": 1
+      },
+      "actions": [
+        {
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          },
+          "result": {
+            "status": "FAILED",
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            },
+            "data": {
+              "reason": "导航道路受阻",
+              "effects": {},
+              "location_status": "CONFIRMED",
+              "last_confirmed_location_id": "living_room_bottom_center"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "blocked",
+          "message": "无法到达厨房。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_without_alternative": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "MOVE_TO",
+                "args": {
+                  "location_id": "kitchen_left_upper"
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "effects": {},
+                    "last_confirmed_location_id": "living_room_bottom_center",
+                    "location_status": "CONFIRMED",
+                    "reason": "导航道路受阻"
+                  },
+                  "robot_state": {
+                    "current_location_id": "living_room_bottom_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "FAILED"
+                },
+                "task_id": "task_feedback_without_alternative"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_without_alternative",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_without_alternative",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {},
+                  "last_confirmed_location_id": "living_room_bottom_center",
+                  "location_status": "CONFIRMED",
+                  "reason": "导航道路受阻"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "FAILED"
+              },
+              "task_id": "task_feedback_without_alternative"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {},
+                  "last_confirmed_location_id": "living_room_bottom_center",
+                  "location_status": "CONFIRMED",
+                  "reason": "导航道路受阻"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "FAILED"
+              },
+              "task_id": "task_feedback_without_alternative"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "result": {
+            "data": {
+              "effects": {},
+              "last_confirmed_location_id": "living_room_bottom_center",
+              "location_status": "CONFIRMED",
+              "reason": "导航道路受阻"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            },
+            "status": "FAILED"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "blocked",
+            "message": "无法到达厨房。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "blocked"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 0,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    },
+    {
+      "name": "with_alternative",
+      "expected_outcome": "completed",
+      "first_deviation": null,
+      "turns": [
+        {
+          "step": 1,
+          "expected": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "receipt": {
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_001",
+            "result": {
+              "status": "FAILED",
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "data": {
+                "reason": "导航道路受阻",
+                "effects": {},
+                "location_status": "CONFIRMED",
+                "last_confirmed_location_id": "living_room_bottom_center"
+              }
+            }
+          }
+        },
+        {
+          "step": 2,
+          "expected": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "到不了"
+            }
+          },
+          "decision": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "到不了"
+            }
+          },
+          "receipt": {
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_002",
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "到不了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        },
+        {
+          "step": 3,
+          "expected": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "已播报。"
+          },
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "已播报。"
+          }
+        }
+      ],
+      "action_counts": {
+        "MOVE_TO": 1,
+        "SAY": 1
+      },
+      "actions": [
+        {
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          },
+          "result": {
+            "status": "FAILED",
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            },
+            "data": {
+              "reason": "导航道路受阻",
+              "effects": {},
+              "location_status": "CONFIRMED",
+              "last_confirmed_location_id": "living_room_bottom_center"
+            }
+          }
+        },
+        {
+          "skill": "SAY",
+          "args": {
+            "text": "到不了"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "spoken_text": "到不了"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          }
+        },
+        {
+          "decision": "CALL",
+          "skill": "SAY",
+          "args": {
+            "text": "到不了"
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "已播报。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_with_alternative": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "MOVE_TO",
+                "args": {
+                  "location_id": "kitchen_left_upper"
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "effects": {},
+                    "last_confirmed_location_id": "living_room_bottom_center",
+                    "location_status": "CONFIRMED",
+                    "reason": "导航道路受阻"
+                  },
+                  "robot_state": {
+                    "current_location_id": "living_room_bottom_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "FAILED"
+                },
+                "task_id": "task_feedback_with_alternative"
+              }
+            },
+            "event_002": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "SAY",
+                "args": {
+                  "text": "到不了"
+                }
+              },
+              "receipt": {
+                "call_id": "event_002",
+                "result": {
+                  "data": {
+                    "spoken_text": "到不了"
+                  },
+                  "robot_state": {
+                    "current_location_id": "living_room_bottom_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_with_alternative"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {},
+                  "last_confirmed_location_id": "living_room_bottom_center",
+                  "location_status": "CONFIRMED",
+                  "reason": "导航道路受阻"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "FAILED"
+              },
+              "task_id": "task_feedback_with_alternative"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {},
+                  "last_confirmed_location_id": "living_room_bottom_center",
+                  "location_status": "CONFIRMED",
+                  "reason": "导航道路受阻"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "FAILED"
+              },
+              "task_id": "task_feedback_with_alternative"
+            }
+          },
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_002"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_with_alternative",
+            "call_id": "event_002",
+            "raw_receipt": {
+              "call_id": "event_002",
+              "result": {
+                "data": {
+                  "spoken_text": "到不了"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_with_alternative"
+            },
+            "receipt": {
+              "call_id": "event_002",
+              "result": {
+                "data": {
+                  "spoken_text": "到不了"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_with_alternative"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "result": {
+            "data": {
+              "effects": {},
+              "last_confirmed_location_id": "living_room_bottom_center",
+              "location_status": "CONFIRMED",
+              "reason": "导航道路受阻"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            },
+            "status": "FAILED"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "到不了"
+            }
+          },
+          "result": {
+            "data": {
+              "spoken_text": "到不了"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_003",
+          "context_revision": 3,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "已播报。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "living_room_bottom_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    }
+  ],
+  "unknown_location": {
+    "action_counts": {
+      "MOVE_TO": 1
+    },
+    "actions": [
+      {
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        },
+        "result": {
+          "status": "FAILED",
+          "robot_state": {
+            "current_location_id": "UNLOCALIZED",
+            "motion_status": "stopped"
+          },
+          "data": {
+            "reason": "定位已丢失",
+            "effects": {},
+            "location_status": "UNKNOWN",
+            "last_confirmed_location_id": "living_room_bottom_center"
+          }
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      {
+        "decision": "FINISH",
+        "outcome": "blocked",
+        "message": "当前位置未知，无法确认到达厨房。"
+      }
+    ],
+    "ledger": {
+      "calls": {
+        "task_feedback_unknown_location": {
+          "event_001": {
+            "state": "ACCEPTED",
+            "checks": 0,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {},
+                  "last_confirmed_location_id": "living_room_bottom_center",
+                  "location_status": "UNKNOWN",
+                  "reason": "定位已丢失"
+                },
+                "robot_state": {
+                  "current_location_id": "UNLOCALIZED",
+                  "motion_status": "stopped"
+                },
+                "status": "FAILED"
+              },
+              "task_id": "task_feedback_unknown_location"
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_unknown_location",
+          "call_id": "event_001"
+        },
+        {
+          "status": "ACCEPTED",
+          "task_id": "task_feedback_unknown_location",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "effects": {},
+                "last_confirmed_location_id": "living_room_bottom_center",
+                "location_status": "UNKNOWN",
+                "reason": "定位已丢失"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              },
+              "status": "FAILED"
+            },
+            "task_id": "task_feedback_unknown_location"
+          },
+          "receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "effects": {},
+                "last_confirmed_location_id": "living_room_bottom_center",
+                "location_status": "UNKNOWN",
+                "reason": "定位已丢失"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              },
+              "status": "FAILED"
+            },
+            "task_id": "task_feedback_unknown_location"
+          }
+        }
+      ]
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          }
+        },
+        "result": {
+          "data": {
+            "effects": {},
+            "last_confirmed_location_id": "living_room_bottom_center",
+            "location_status": "UNKNOWN",
+            "reason": "定位已丢失"
+          },
+          "robot_state": {
+            "current_location_id": "UNLOCALIZED",
+            "motion_status": "stopped"
+          },
+          "status": "FAILED"
+        }
+      },
+      {
+        "event_id": "event_002",
+        "context_revision": 2,
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "blocked",
+          "message": "当前位置未知，无法确认到达厨房。"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "outcome": "blocked"
+          },
+          "robot_state": {
+            "current_location_id": "UNLOCALIZED",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "successful_calls": 0,
+    "terminal": {
+      "state": "FINISHED",
+      "active_call_id": null
+    },
+    "robot_state": {
+      "current_location_id": "UNLOCALIZED",
+      "motion_status": "stopped"
+    }
+  },
+  "interrupted_wait": {
+    "action_counts": {
+      "WAIT": 1,
+      "OBSERVE": 1
+    },
+    "actions": [
+      {
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 18
+        },
+        "result": {
+          "status": "PARTIAL",
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          },
+          "data": {
+            "reason": "等待计时器中断",
+            "effects": {
+              "elapsed_seconds": 7
+            },
+            "location_status": "CONFIRMED",
+            "last_confirmed_location_id": "dining_area_top_center"
+          }
+        }
+      },
+      {
+        "skill": "OBSERVE",
+        "args": {
+          "query": {
+            "question": "这里有多少本书？",
+            "answer_type": "NUMBER"
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "query": {
+              "question": "这里有多少本书？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "书",
+                "binding": "SET",
+                "origin": "QUESTION",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "红书",
+                  "蓝书"
+                ]
+              }
+            ],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 7,
+            "summary": "当前指定范围的查询结果为2。",
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_dining_area_overview",
+              "region_ref": null
+            }
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 18
+        }
+      },
+      {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "query": {
+            "question": "这里有多少本书？",
+            "answer_type": "NUMBER"
+          }
+        }
+      },
+      {
+        "decision": "FINISH",
+        "outcome": "blocked",
+        "message": "只等了七秒，依赖满十八秒的播报未执行。"
+      }
+    ],
+    "ledger": {
+      "calls": {
+        "task_feedback_partial_wait": {
+          "event_001": {
+            "state": "ACCEPTED",
+            "checks": 0,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 18
+              }
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "effects": {
+                    "elapsed_seconds": 7
+                  },
+                  "last_confirmed_location_id": "dining_area_top_center",
+                  "location_status": "CONFIRMED",
+                  "reason": "等待计时器中断"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "PARTIAL"
+              },
+              "task_id": "task_feedback_partial_wait"
+            }
+          },
+          "event_002": {
+            "state": "ACCEPTED",
+            "checks": 0,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "query": {
+                  "question": "这里有多少本书？",
+                  "answer_type": "NUMBER"
+                }
+              }
+            },
+            "receipt": {
+              "call_id": "event_002",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "NUMBER",
+                    "value": 2
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "RESOLVED",
+                      "matches": [
+                        "红书",
+                        "蓝书"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "书"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": null,
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "NUMBER",
+                    "question": "这里有多少本书？"
+                  },
+                  "sampled_at_seconds": 7,
+                  "subjects": [],
+                  "summary": "当前指定范围的查询结果为2。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_partial_wait"
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_partial_wait",
+          "call_id": "event_001"
+        },
+        {
+          "status": "ACCEPTED",
+          "task_id": "task_feedback_partial_wait",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "effects": {
+                  "elapsed_seconds": 7
+                },
+                "last_confirmed_location_id": "dining_area_top_center",
+                "location_status": "CONFIRMED",
+                "reason": "等待计时器中断"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              },
+              "status": "PARTIAL"
+            },
+            "task_id": "task_feedback_partial_wait"
+          },
+          "receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "effects": {
+                  "elapsed_seconds": 7
+                },
+                "last_confirmed_location_id": "dining_area_top_center",
+                "location_status": "CONFIRMED",
+                "reason": "等待计时器中断"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              },
+              "status": "PARTIAL"
+            },
+            "task_id": "task_feedback_partial_wait"
+          }
+        },
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_partial_wait",
+          "call_id": "event_002"
+        },
+        {
+          "status": "ACCEPTED",
+          "task_id": "task_feedback_partial_wait",
+          "call_id": "event_002",
+          "raw_receipt": {
+            "call_id": "event_002",
+            "result": {
+              "data": {
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "answer_status": "ANSWERED",
+                "bindings": [
+                  {
+                    "binding": "SET",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "红书",
+                      "蓝书"
+                    ],
+                    "name": "subject",
+                    "origin": "QUESTION",
+                    "ref": "书"
+                  }
+                ],
+                "coverage": {
+                  "region_ref": null,
+                  "status": "COMPLETE",
+                  "view_id": "view_dining_area_overview"
+                },
+                "location_id": "dining_area_top_center",
+                "query": {
+                  "answer_type": "NUMBER",
+                  "question": "这里有多少本书？"
+                },
+                "sampled_at_seconds": 7,
+                "subjects": [],
+                "summary": "当前指定范围的查询结果为2。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_partial_wait"
+          },
+          "receipt": {
+            "call_id": "event_002",
+            "result": {
+              "data": {
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "answer_status": "ANSWERED",
+                "bindings": [
+                  {
+                    "binding": "SET",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "红书",
+                      "蓝书"
+                    ],
+                    "name": "subject",
+                    "origin": "QUESTION",
+                    "ref": "书"
+                  }
+                ],
+                "coverage": {
+                  "region_ref": null,
+                  "status": "COMPLETE",
+                  "view_id": "view_dining_area_overview"
+                },
+                "location_id": "dining_area_top_center",
+                "query": {
+                  "answer_type": "NUMBER",
+                  "question": "这里有多少本书？"
+                },
+                "sampled_at_seconds": 7,
+                "subjects": [],
+                "summary": "当前指定范围的查询结果为2。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_partial_wait"
+          }
+        }
+      ]
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "WAIT",
+          "args": {
+            "duration_seconds": 18
+          }
+        },
+        "result": {
+          "data": {
+            "effects": {
+              "elapsed_seconds": 7
+            },
+            "last_confirmed_location_id": "dining_area_top_center",
+            "location_status": "CONFIRMED",
+            "reason": "等待计时器中断"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          },
+          "status": "PARTIAL"
+        }
+      },
+      {
+        "event_id": "event_002",
+        "context_revision": 2,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "这里有多少本书？",
+              "answer_type": "NUMBER"
+            }
+          }
+        },
+        "result": {
+          "data": {
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "answer_status": "ANSWERED",
+            "bindings": [
+              {
+                "binding": "SET",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "红书",
+                  "蓝书"
+                ],
+                "name": "subject",
+                "origin": "QUESTION",
+                "ref": "书"
+              }
+            ],
+            "coverage": {
+              "region_ref": null,
+              "status": "COMPLETE",
+              "view_id": "view_dining_area_overview"
+            },
+            "location_id": "dining_area_top_center",
+            "query": {
+              "answer_type": "NUMBER",
+              "question": "这里有多少本书？"
+            },
+            "sampled_at_seconds": 7,
+            "subjects": [],
+            "summary": "当前指定范围的查询结果为2。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          },
+          "status": "SUCCESS"
+        }
+      },
+      {
+        "event_id": "event_003",
+        "context_revision": 3,
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "blocked",
+          "message": "只等了七秒，依赖满十八秒的播报未执行。"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "outcome": "blocked"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "successful_calls": 1,
+    "terminal": {
+      "state": "FINISHED",
+      "active_call_id": null
+    },
+    "robot_state": {
+      "current_location_id": "dining_area_top_center",
+      "motion_status": "stopped"
+    }
+  },
+  "invalid_receipts": {
+    "action_counts": {
+      "MOVE_TO": 1
+    },
+    "actions": [
+      {
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "arrived_location_id": "kitchen_left_upper"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务结束。"
+      }
+    ],
+    "ledger": {
+      "calls": {
+        "task_feedback_invalid_receipts": {
+          "event_001": {
+            "state": "ACCEPTED",
+            "checks": 0,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "arrived_location_id": "kitchen_left_upper"
+                },
+                "robot_state": {
+                  "current_location_id": "kitchen_left_upper",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_invalid_receipts"
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": "event_001"
+        },
+        {
+          "status": "REJECTED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": null,
+          "raw_receipt": null,
+          "reason": "回执须为 JSON 对象"
+        },
+        {
+          "status": "REJECTED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": null,
+          "raw_receipt": {},
+          "reason": "task_id 须为非空字符串"
+        },
+        {
+          "status": "REJECTED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "arrived_location_id": 7
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_invalid_receipts"
+          },
+          "reason": "SCHEMA_ERROR result []: {'data': {'arrived_location_id': 7}, 'robot_state': {'current_location_id': 'kitchen_left_upper', 'motion_status': 'stopped'}, 'status': 'SUCCESS'} is not valid under any of the given schemas"
+        },
+        {
+          "status": "REJECTED",
+          "task_id": "another_task",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "another_task"
+          },
+          "reason": "task_id 与当前任务不符"
+        },
+        {
+          "status": "REJECTED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": "event_999",
+          "raw_receipt": {
+            "call_id": "event_999",
+            "result": {
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_invalid_receipts"
+          },
+          "reason": "call_id 与待确认调用不符"
+        },
+        {
+          "status": "ACCEPTED",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_invalid_receipts"
+          },
+          "receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_invalid_receipts"
+          }
+        },
+        {
+          "status": "DUPLICATE",
+          "task_id": "task_feedback_invalid_receipts",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_invalid_receipts"
+          }
+        }
+      ]
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          }
+        },
+        "result": {
+          "data": {
+            "arrived_location_id": "kitchen_left_upper"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          },
+          "status": "SUCCESS"
+        }
+      },
+      {
+        "event_id": "event_002",
+        "context_revision": 2,
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "outcome": "completed"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "successful_calls": 1,
+    "terminal": {
+      "state": "FINISHED",
+      "active_call_id": null
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    }
+  },
+  "delayed_receipt": {
+    "action_counts": {
+      "SAY": 1
+    },
+    "actions": [
+      {
+        "skill": "SAY",
+        "args": {
+          "text": "开门了"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "spoken_text": "开门了"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "开门了"
+        }
+      },
+      {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务结束。"
+      }
+    ],
+    "ledger": {
+      "calls": {
+        "task_feedback_delayed_say": {
+          "event_001": {
+            "state": "ACCEPTED",
+            "checks": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "开门了"
+              }
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "spoken_text": "开门了"
+                },
+                "robot_state": {
+                  "current_location_id": "living_room_bottom_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_delayed_say"
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001"
+        },
+        {
+          "status": "PENDING",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "reason": "等待原调用回执",
+          "checks": 1
+        },
+        {
+          "status": "ALREADY_DISPATCHED",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "call_state": "PENDING"
+        },
+        {
+          "status": "UNCONFIRMED",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "reason": "执行结果未确认",
+          "checks": 2
+        },
+        {
+          "status": "UNCONFIRMED",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "reason": "执行结果未确认",
+          "checks": 2
+        },
+        {
+          "status": "ACCEPTED",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "spoken_text": "开门了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_delayed_say"
+          },
+          "receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "spoken_text": "开门了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_delayed_say"
+          }
+        },
+        {
+          "status": "DUPLICATE",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "spoken_text": "开门了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_feedback_delayed_say"
+          }
+        },
+        {
+          "status": "CONFLICT",
+          "task_id": "task_feedback_delayed_say",
+          "call_id": "event_001",
+          "raw_receipt": {
+            "call_id": "event_001",
+            "result": {
+              "data": {
+                "effects": {},
+                "last_confirmed_location_id": "living_room_bottom_center",
+                "location_status": "CONFIRMED",
+                "reason": "相互矛盾的回包"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "FAILED"
+            },
+            "task_id": "task_feedback_delayed_say"
+          },
+          "reason": "与已接收的同号回执冲突"
+        }
+      ]
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "SAY",
+          "args": {
+            "text": "开门了"
+          }
+        },
+        "result": {
+          "data": {
+            "spoken_text": "开门了"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          },
+          "status": "SUCCESS"
+        }
+      },
+      {
+        "event_id": "event_002",
+        "context_revision": 2,
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "outcome": "completed"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "successful_calls": 1,
+    "terminal": {
+      "state": "FINISHED",
+      "active_call_id": null
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    }
+  },
+  "unconfirmed_receipt": {
+    "action_counts": {
+      "SAY": 1
+    },
+    "actions": [
+      {
+        "skill": "SAY",
+        "args": {
+          "text": "开门了"
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "spoken_text": "开门了"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "开门了"
+        }
+      }
+    ],
+    "ledger": {
+      "calls": {
+        "task_feedback_unconfirmed_say": {
+          "event_001": {
+            "state": "UNCONFIRMED",
+            "checks": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "开门了"
+              }
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "status": "DISPATCHED",
+          "task_id": "task_feedback_unconfirmed_say",
+          "call_id": "event_001"
+        },
+        {
+          "status": "PENDING",
+          "task_id": "task_feedback_unconfirmed_say",
+          "call_id": "event_001",
+          "reason": "等待原调用回执",
+          "checks": 1
+        },
+        {
+          "status": "ALREADY_DISPATCHED",
+          "task_id": "task_feedback_unconfirmed_say",
+          "call_id": "event_001",
+          "call_state": "PENDING"
+        },
+        {
+          "status": "UNCONFIRMED",
+          "task_id": "task_feedback_unconfirmed_say",
+          "call_id": "event_001",
+          "reason": "执行结果未确认",
+          "checks": 2
+        },
+        {
+          "status": "UNCONFIRMED",
+          "task_id": "task_feedback_unconfirmed_say",
+          "call_id": "event_001",
+          "reason": "执行结果未确认",
+          "checks": 2
+        }
+      ]
+    },
+    "events": [],
+    "successful_calls": 0,
+    "terminal": {
+      "state": "EXECUTING",
+      "active_call_id": "event_001"
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    }
+  },
+  "scope_regressions": {
+    "left": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "餐桌左侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "盘子",
+                  "binding": "SET",
+                  "origin": "QUESTION",
+                  "match_status": "EMPTY",
+                  "matches": []
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_LEFT"
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌左侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_left": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌左侧有没有盘子？",
+                    "answer_type": "BOOLEAN"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "SET",
+                        "match_status": "EMPTY",
+                        "matches": [],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "盘子"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": "TABLETOP_LEFT",
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "BOOLEAN",
+                      "question": "餐桌左侧有没有盘子？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_left"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_left",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_left",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": false
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌左侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_left"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": false
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "EMPTY",
+                      "matches": [],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌左侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_left"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌左侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "SET",
+                  "match_status": "EMPTY",
+                  "matches": [],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "盘子"
+                }
+              ],
+              "coverage": {
+                "region_ref": "TABLETOP_LEFT",
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "BOOLEAN",
+                "question": "餐桌左侧有没有盘子？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "对问题“桌面左侧有没有盘子？”的观察结果为否。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "right": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌右侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "query": {
+                "question": "餐桌右侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": [],
+              "answer_status": "ANSWERED",
+              "answer": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "bindings": [
+                {
+                  "name": "subject",
+                  "ref": "盘子",
+                  "binding": "SET",
+                  "origin": "QUESTION",
+                  "match_status": "RESOLVED",
+                  "matches": [
+                    "白盘子"
+                  ]
+                }
+              ],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "对问题“桌面右侧有没有盘子？”的观察结果为是。",
+              "coverage": {
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_RIGHT"
+              }
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌右侧有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_right": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌右侧有没有盘子？",
+                    "answer_type": "BOOLEAN"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "answer_status": "ANSWERED",
+                    "bindings": [
+                      {
+                        "binding": "SET",
+                        "match_status": "RESOLVED",
+                        "matches": [
+                          "白盘子"
+                        ],
+                        "name": "subject",
+                        "origin": "QUESTION",
+                        "ref": "盘子"
+                      }
+                    ],
+                    "coverage": {
+                      "region_ref": "TABLETOP_RIGHT",
+                      "status": "COMPLETE",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "BOOLEAN",
+                      "question": "餐桌右侧有没有盘子？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "对问题“桌面右侧有没有盘子？”的观察结果为是。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_right"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_right",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_right",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": true
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "RESOLVED",
+                      "matches": [
+                        "白盘子"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_RIGHT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌右侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面右侧有没有盘子？”的观察结果为是。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_right"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": true
+                  },
+                  "answer_status": "ANSWERED",
+                  "bindings": [
+                    {
+                      "binding": "SET",
+                      "match_status": "RESOLVED",
+                      "matches": [
+                        "白盘子"
+                      ],
+                      "name": "subject",
+                      "origin": "QUESTION",
+                      "ref": "盘子"
+                    }
+                  ],
+                  "coverage": {
+                    "region_ref": "TABLETOP_RIGHT",
+                    "status": "COMPLETE",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌右侧有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "对问题“桌面右侧有没有盘子？”的观察结果为是。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_right"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌右侧有没有盘子？",
+                "answer_type": "BOOLEAN"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "answer_status": "ANSWERED",
+              "bindings": [
+                {
+                  "binding": "SET",
+                  "match_status": "RESOLVED",
+                  "matches": [
+                    "白盘子"
+                  ],
+                  "name": "subject",
+                  "origin": "QUESTION",
+                  "ref": "盘子"
+                }
+              ],
+              "coverage": {
+                "region_ref": "TABLETOP_RIGHT",
+                "status": "COMPLETE",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "BOOLEAN",
+                "question": "餐桌右侧有没有盘子？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "对问题“桌面右侧有没有盘子？”的观察结果为是。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "completed"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    },
+    "coverage": {
+      "action_counts": {
+        "OBSERVE": 1
+      },
+      "actions": [
+        {
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌上有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "answer_status": "INSUFFICIENT_COVERAGE",
+              "answer": {
+                "type": "BOOLEAN",
+                "value": null
+              },
+              "bindings": [],
+              "location_id": "dining_area_top_center",
+              "sampled_at_seconds": 0,
+              "summary": "实际观察范围不足，无法回答本次问题。",
+              "coverage": {
+                "status": "INSUFFICIENT",
+                "view_id": "view_dining_area_overview",
+                "region_ref": "TABLETOP_LEFT"
+              },
+              "query": {
+                "question": "餐桌上有没有盘子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": []
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "query": {
+              "question": "餐桌上有没有盘子？",
+              "answer_type": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "decision": "FINISH",
+          "outcome": "blocked",
+          "message": "任务结束。"
+        }
+      ],
+      "ledger": {
+        "calls": {
+          "task_feedback_coverage": {
+            "event_001": {
+              "state": "ACCEPTED",
+              "checks": 0,
+              "decision": {
+                "decision": "CALL",
+                "skill": "OBSERVE",
+                "args": {
+                  "query": {
+                    "question": "餐桌上有没有盘子？",
+                    "answer_type": "BOOLEAN"
+                  }
+                }
+              },
+              "receipt": {
+                "call_id": "event_001",
+                "result": {
+                  "data": {
+                    "answer": {
+                      "type": "BOOLEAN",
+                      "value": null
+                    },
+                    "answer_status": "INSUFFICIENT_COVERAGE",
+                    "bindings": [],
+                    "coverage": {
+                      "region_ref": "TABLETOP_LEFT",
+                      "status": "INSUFFICIENT",
+                      "view_id": "view_dining_area_overview"
+                    },
+                    "location_id": "dining_area_top_center",
+                    "query": {
+                      "answer_type": "BOOLEAN",
+                      "question": "餐桌上有没有盘子？"
+                    },
+                    "sampled_at_seconds": 0,
+                    "subjects": [],
+                    "summary": "实际观察范围不足，无法回答本次问题。"
+                  },
+                  "robot_state": {
+                    "current_location_id": "dining_area_top_center",
+                    "motion_status": "stopped"
+                  },
+                  "status": "SUCCESS"
+                },
+                "task_id": "task_feedback_coverage"
+              }
+            }
+          }
+        },
+        "entries": [
+          {
+            "status": "DISPATCHED",
+            "task_id": "task_feedback_coverage",
+            "call_id": "event_001"
+          },
+          {
+            "status": "ACCEPTED",
+            "task_id": "task_feedback_coverage",
+            "call_id": "event_001",
+            "raw_receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": null
+                  },
+                  "answer_status": "INSUFFICIENT_COVERAGE",
+                  "bindings": [],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "INSUFFICIENT",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌上有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "实际观察范围不足，无法回答本次问题。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_coverage"
+            },
+            "receipt": {
+              "call_id": "event_001",
+              "result": {
+                "data": {
+                  "answer": {
+                    "type": "BOOLEAN",
+                    "value": null
+                  },
+                  "answer_status": "INSUFFICIENT_COVERAGE",
+                  "bindings": [],
+                  "coverage": {
+                    "region_ref": "TABLETOP_LEFT",
+                    "status": "INSUFFICIENT",
+                    "view_id": "view_dining_area_overview"
+                  },
+                  "location_id": "dining_area_top_center",
+                  "query": {
+                    "answer_type": "BOOLEAN",
+                    "question": "餐桌上有没有盘子？"
+                  },
+                  "sampled_at_seconds": 0,
+                  "subjects": [],
+                  "summary": "实际观察范围不足，无法回答本次问题。"
+                },
+                "robot_state": {
+                  "current_location_id": "dining_area_top_center",
+                  "motion_status": "stopped"
+                },
+                "status": "SUCCESS"
+              },
+              "task_id": "task_feedback_coverage"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "event_id": "event_001",
+          "context_revision": 1,
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "餐桌上有没有盘子？",
+                "answer_type": "BOOLEAN"
+              }
+            }
+          },
+          "result": {
+            "data": {
+              "answer": {
+                "type": "BOOLEAN",
+                "value": null
+              },
+              "answer_status": "INSUFFICIENT_COVERAGE",
+              "bindings": [],
+              "coverage": {
+                "region_ref": "TABLETOP_LEFT",
+                "status": "INSUFFICIENT",
+                "view_id": "view_dining_area_overview"
+              },
+              "location_id": "dining_area_top_center",
+              "query": {
+                "answer_type": "BOOLEAN",
+                "question": "餐桌上有没有盘子？"
+              },
+              "sampled_at_seconds": 0,
+              "subjects": [],
+              "summary": "实际观察范围不足，无法回答本次问题。"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            },
+            "status": "SUCCESS"
+          }
+        },
+        {
+          "event_id": "event_002",
+          "context_revision": 2,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "blocked",
+            "message": "任务结束。"
+          },
+          "result": {
+            "status": "SUCCESS",
+            "data": {
+              "outcome": "blocked"
+            },
+            "robot_state": {
+              "current_location_id": "dining_area_top_center",
+              "motion_status": "stopped"
+            }
+          }
+        }
+      ],
+      "successful_calls": 1,
+      "terminal": {
+        "state": "FINISHED",
+        "active_call_id": null
+      },
+      "robot_state": {
+        "current_location_id": "dining_area_top_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "historical_success": {
+    "test_id": "B04-08",
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "action_counts": {
+      "MOVE_TO": 2,
+      "OBSERVE": 1,
+      "SAY": 1
+    },
+    "terminal": {
+      "state": "FINISHED",
+      "active_call_id": null
+    },
+    "trace": [
+      {
+        "decision": {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "study_top_right"
+          }
+        },
+        "feedback": {
+          "status": "SUCCESS",
+          "data": {
+            "arrived_location_id": "study_top_right"
+          },
+          "robot_state": {
+            "current_location_id": "study_top_right",
+            "motion_status": "stopped"
+          }
+        }
+      },
+      {
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "当前指定范围内，视野内所有人有多少人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "feedback": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "当前指定范围内，视野内所有人有多少人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1个可见的穿灰衣服的人",
+                  "第2个可见的穿灰衣服的人"
+                ]
+              }
+            ],
+            "location_id": "study_top_right",
+            "sampled_at_seconds": 0,
+            "summary": "右上书房的当前指定视野里看到了2个人。"
+          },
+          "robot_state": {
+            "current_location_id": "study_top_right",
+            "motion_status": "stopped"
+          }
+        }
+      },
+      {
+        "decision": {
+          "decision": "CALL",
+          "skill": "MOVE_TO",
+          "args": {
+            "location_id": "kitchen_left_upper"
+          }
+        },
+        "feedback": {
+          "status": "SUCCESS",
+          "data": {
+            "arrived_location_id": "kitchen_left_upper"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      },
+      {
+        "decision": {
+          "decision": "CALL",
+          "skill": "SAY",
+          "args": {
+            "text": "书房人数：右上书房的当前指定视野里看到了2个人。"
+          }
+        },
+        "feedback": {
+          "status": "SUCCESS",
+          "data": {
+            "spoken_text": "书房人数：右上书房的当前指定视野里看到了2个人。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      },
+      {
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "已完成当前任务。"
+        },
+        "feedback": {
+          "status": "SUCCESS",
+          "data": {
+            "outcome": "completed"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ]
+  }
+}

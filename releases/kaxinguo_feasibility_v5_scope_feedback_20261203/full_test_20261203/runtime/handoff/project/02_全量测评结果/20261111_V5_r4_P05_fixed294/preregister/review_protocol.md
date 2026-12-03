@@ -1,0 +1,13 @@
+# R4/P05 independent evidence review protocol
+
+This document is frozen before live calls. Reviewers must use the exact original task, model-visible input at each turn, raw model output, accepted decision, successful executor feedback, event history, and terminal state. Keep the automatic score unchanged and report evidence review separately.
+
+For each case and arm, record the mutually exclusive primary result as one of: GOAL_COMPLETED, CORRECT_BLOCKED, MODEL_ERROR, ENVIRONMENT_OR_PARSER, SEMANTIC_REVIEW, RUN_INTERRUPTED. Review automatic PASS and FAIL. A legal task failure must be supported by a concrete task obligation and event. The first error is the earliest decision demonstrably inconsistent with the then-public instruction, constraints, observations, and successful events; a later refusal or FINISH is not automatically the first error. Do not infer unexecuted suffixes. A simulator rejection or malformed feedback can make later delivery/branch obligations untested.
+
+Only an executed successful CALL SAY is speech delivery. FINISH.message is not SAY. Check factual support, task-required place and timing, omissions, partial omissions, duplicate SAY, unsupported claims, explicit silence, branch-only notification, and unnecessary return. Preserve a separate UNTESTED state when the model fails before obtaining the needed fact or before the delivery stage.
+
+Accept faithful paraphrases, supported aggregate/count expressions, and a one-member SET when the observed fact is correctly bound. For conditional tasks, use public evidence only. A same-scope generic referent with EMPTY bindings, no matches, and a matching not-found summary can establish absence; never coerce answer.value=null into false. B10-02 must be checked against all three actual sampling times and observed facts; one faithful final SAY may cover all required results. Keep S06-01/S06-04 scorer/public-input conflicts and A02-02 target-scope review pending. Do not infer hidden branch truth when public evidence is absent.
+
+For any confirmed MODEL_ERROR, include turn, then-visible evidence, actual raw output/decision, applicable public rule, event path, correlated errors, and evidence sufficiency. If not provable, mark first error UNLOCATED. Record evaluation issues and semantic design gaps independently of primary classification.
+
+Required fields per reviewed arm: test_id, arm, classification, reason, task_obligations, fulfilled_obligations, unmet_or_unchecked, first_error, flags, evaluation_issues, design_gaps, evidence_paths, evidence_sufficiency, reviewer. Each reviewer writes only under their own review directory. Preserve both independent records before any adjudication; adjudication is a third appended record and never overwrites either source.

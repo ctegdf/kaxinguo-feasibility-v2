@@ -1,0 +1,15 @@
+{
+  "episodes": 448,
+  "public_packets": 363,
+  "new_manual_public_reviews": 219,
+  "exact_R20_public_packets": 144,
+  "manual_episode_rows": 232,
+  "review_methods": {
+    "IDENTICAL_R20_PUBLIC_PACKET": 216,
+    "PUBLIC_REVIEW": 232
+  },
+  "pending_public_packets": 0,
+  "historical_process_labels_not_filled": 57,
+  "public_verdict_complete": true,
+  "new_model_inference_in_audit": 0
+}

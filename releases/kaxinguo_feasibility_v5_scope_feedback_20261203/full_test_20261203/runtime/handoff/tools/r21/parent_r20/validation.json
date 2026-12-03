@@ -1,0 +1,46 @@
+{
+  "validated_at": "2026-11-23T05:53:47.417324+00:00",
+  "kind": "OFFLINE_EXECUTOR_VALIDATION_NOT_MODEL_EVALUATION",
+  "offline": {
+    "scope_per_model": 294,
+    "paired_episodes": 588,
+    "same_first_request_except_model": 294,
+    "first_model_order": {
+      "qwen36": 147,
+      "qwen35": 147
+    },
+    "unchanged_R19_initial_planner_requests": 152,
+    "ask_rule_eligible_first_worlds": 16,
+    "parent_checks": {
+      "development_worlds": 152,
+      "paired_controls": 28,
+      "registered_closed_loops": 180,
+      "new_one_step_proposals": 20,
+      "historical_native_turns": {
+        "R14": 608,
+        "R18": 76
+      },
+      "historical_masked_first_turns": {
+        "R14": 15,
+        "R18": 15
+      },
+      "boundary_checks": 56,
+      "fresh_model_calls": 0
+    },
+    "fresh_model_calls": 0
+  },
+  "synthetic_integration": {
+    "kind": "SYNTHETIC_HTTP_INTEGRATION_ONLY",
+    "registered_cases_checked": 588,
+    "synthetic_responses": 628,
+    "resume_new_submissions": 0,
+    "recovered_card_and_segmented_rotation": "PASS",
+    "partial_and_uncertain_submission": "PASS",
+    "archive": "PASS",
+    "real_model_requests": 0,
+    "model_accuracy": null
+  },
+  "python_syntax_files": 30,
+  "bash_syntax": "PASS",
+  "frozen_R19_files_byte_identical": 39
+}

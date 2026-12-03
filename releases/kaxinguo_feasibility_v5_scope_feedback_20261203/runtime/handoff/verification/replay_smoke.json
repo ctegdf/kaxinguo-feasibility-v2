@@ -1,0 +1,1 @@
+{"passed": true, "cases": [{"lane": "qwen36__combined", "test_id": "S09-10", "model_responses_replayed": 5}, {"lane": "qwen35__combined", "test_id": "A05-04", "model_responses_replayed": 3}, {"lane": "qwen36__ask", "test_id": "B06-02", "model_responses_replayed": 3}, {"lane": "qwen35__delivery", "test_id": "B10-02", "model_responses_replayed": 8}], "new_model_calls": 0}

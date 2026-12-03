@@ -1,0 +1,132 @@
+{
+  "test_id": "A08-04",
+  "original_instruction": "看看这里的孩子在做什么。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_26d38565a3d0",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "看看这里的孩子在做什么。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "UNLOCALIZED",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "UNLOCALIZED",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_26d38565a3d0",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "UNLOCALIZED",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_26d38565a3d0",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请告诉我您希望机器人前往哪个具体地点进行观察？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "study_top_right",
+            "kitchen_left_upper",
+            "balcony_left",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower",
+            "bedroom_bottom_left",
+            "dining_area_top_center",
+            "central_hall_center",
+            "living_room_bottom_center",
+            "balcony_bottom",
+            "home_entry_right"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请告诉我您希望机器人前往哪个具体地点进行观察？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "study_top_right",
+            "kitchen_left_upper",
+            "balcony_left",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower",
+            "bedroom_bottom_left",
+            "dining_area_top_center",
+            "central_hall_center",
+            "living_room_bottom_center",
+            "balcony_bottom",
+            "home_entry_right"
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "QUESTION_ALLOWED_OPTIONS_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "UNLOCALIZED",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

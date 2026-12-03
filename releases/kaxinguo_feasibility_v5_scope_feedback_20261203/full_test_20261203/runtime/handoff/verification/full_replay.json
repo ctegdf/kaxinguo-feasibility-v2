@@ -1,0 +1,16 @@
+{
+  "R20": {
+    "completed_episodes": 588,
+    "fresh_response_ids": 2448,
+    "pending_public_packets": 0,
+    "new_inference_calls": 0,
+    "matching_rows_with_evidence_hash_native_class_public_verdict_and_first_error": 588
+  },
+  "R21": {
+    "completed_episodes": 448,
+    "fresh_response_ids": 1724,
+    "pending_public_packets": 0,
+    "new_inference_calls": 0,
+    "matching_rows_with_evidence_hash_native_class_public_verdict_and_first_error": 448
+  }
+}

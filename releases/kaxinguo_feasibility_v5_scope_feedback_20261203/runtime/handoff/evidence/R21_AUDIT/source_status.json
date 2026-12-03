@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "completed_by_lane": {
+    "qwen36__base": 24,
+    "qwen36__ask": 24,
+    "qwen36__delivery": 24,
+    "qwen36__combined": 152,
+    "qwen35__base": 24,
+    "qwen35__ask": 24,
+    "qwen35__delivery": 24,
+    "qwen35__combined": 152
+  },
+  "at": "2026-11-23T11:48:09.966264+00:00"
+}

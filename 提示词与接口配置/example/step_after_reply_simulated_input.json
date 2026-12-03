@@ -1,9 +1,9 @@
 {
-  "protocol_version": "kaxinguo_feasibility_v1",
-  "task_id": "task_010",
-  "context_revision": 5,
+  "protocol_version": "kaxinguo_feasibility_v3",
+  "task_id": "task_005",
+  "context_revision": 4,
   "current_goal": {
-    "initial_request": "去书房看看书桌上有哪些可见物品，把结果告诉我，然后问我是否还需要查看厨房操作台。我说需要，就去厨房观察操作台上的可见物品并告诉我，然后结束；我说不用，就直接结束。",
+    "initial_request": "去书房看看当前视野里有几个人。没人就回客厅告诉我并结束；只有一个人就跟随书房里唯一的人到客厅；有多个人就先问我跟谁，等我回答后跟随我指定的人到客厅。跟随到客厅后说“已经跟随到客厅了”，然后结束。",
     "constraints": [],
     "completion_description": null
   },
@@ -16,11 +16,11 @@
           "location_id": "study_top_right"
         },
         {
-          "mention": "厨房",
-          "location_id": "kitchen_left_upper"
+          "mention": "客厅",
+          "location_id": "living_room_bottom_center"
         }
       ],
-      "return_location_id": null,
+      "return_location_id": "living_room_bottom_center",
       "follow_target_ref": null
     }
   },
@@ -33,11 +33,11 @@
       "event_id": "event_001",
       "context_revision": 1,
       "decision": {
+        "decision": "CALL",
         "skill": "MOVE_TO",
         "args": {
           "location_id": "study_top_right"
-        },
-        "decision": "CALL"
+        }
       },
       "result": {
         "status": "SUCCESS",
@@ -54,26 +54,35 @@
       "event_id": "event_002",
       "context_revision": 2,
       "decision": {
+        "decision": "CALL",
         "skill": "OBSERVE",
         "args": {
-          "view_id": "view_study_top_right_overview",
-          "field": "visible_items"
-        },
-        "decision": "CALL"
+          "target": {
+            "ref": "视野内所有人",
+            "selection": "ALL_MATCHES"
+          },
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query_type": "PEOPLE_COUNT"
+        }
       },
       "result": {
         "status": "SUCCESS",
         "data": {
           "location_id": "study_top_right",
-          "view_id": "view_study_top_right_overview",
-          "field": "visible_items",
-          "value": [
-            "书",
-            "台灯",
-            "杯子"
-          ],
-          "question": "书桌上有哪些清楚可见的物品？",
-          "summary": "书桌上看到了书、台灯、杯子。"
+          "target": {
+            "ref": "视野内所有人",
+            "selection": "ALL_MATCHES"
+          },
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query_type": "PEOPLE_COUNT",
+          "resolution": "RESOLVED",
+          "value": 2,
+          "question": "当前指定视野中，视野内所有人有多少人？",
+          "summary": "右上书房的当前指定视野里看到了2个人。"
         },
         "robot_state": {
           "current_location_id": "study_top_right",
@@ -85,42 +94,24 @@
       "event_id": "event_003",
       "context_revision": 3,
       "decision": {
-        "decision": "CALL",
-        "skill": "SAY",
-        "args": {
-          "text": "书桌上看到了书、台灯、杯子。"
-        }
-      },
-      "result": {
-        "status": "SUCCESS",
-        "data": {
-          "spoken_text": "书桌上看到了书、台灯、杯子。"
-        },
-        "robot_state": {
-          "current_location_id": "study_top_right",
-          "motion_status": "stopped"
-        }
-      }
-    },
-    {
-      "event_id": "event_004",
-      "context_revision": 4,
-      "decision": {
         "decision": "ASK",
-        "question": "还需要我查看厨房操作台吗？",
+        "question": "你希望我跟随谁？",
         "reply_spec": {
-          "kind": "CONTINUE_OR_STOP"
+          "kind": "TARGET_REF"
         }
       },
       "result": {
         "status": "SUCCESS",
         "data": {
-          "question": "还需要我查看厨房操作台吗？",
+          "question": "你希望我跟随谁？",
           "reply_spec": {
-            "kind": "CONTINUE_OR_STOP"
+            "kind": "TARGET_REF"
           },
-          "raw_text": "需要，继续看看厨房。",
-          "value": "CONTINUE"
+          "raw_text": "跟着穿红衣服的人。",
+          "raw_turns": [
+            "跟着穿红衣服的人。"
+          ],
+          "value": "穿红衣服的人"
         },
         "robot_state": {
           "current_location_id": "study_top_right",

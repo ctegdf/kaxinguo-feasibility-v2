@@ -1,0 +1,2561 @@
+{
+  "test_id": "episode_022",
+  "original_instruction": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_006",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [
+          {
+            "mention": "书房",
+            "location_id": "study_top_right"
+          },
+          {
+            "mention": "厨房",
+            "location_id": "kitchen_left_upper"
+          },
+          {
+            "mention": "客厅",
+            "location_id": "living_room_bottom_center"
+          }
+        ],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": false
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中没有看到人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有没有人？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": false
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中没有看到人。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 5,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "living_room_bottom_center"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "living_room_bottom_center"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "living_room_bottom_center"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 6,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "两处都没人，已返回客厅。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "两处都没人，已返回客厅。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "两处都没人，已返回客厅。"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "两处都没人，已返回客厅。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "两处都没人，已返回客厅。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 7,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "两处都没人，已返回客厅。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "两处都没人，已返回客厅。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 7,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_006",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "先去厨房，再去书房，分别看看当前视野里有没有人。只有一处有人，就在有人的那一处说“会议开始了”；两处都有人，就问我选择哪一处播报，等我回答后去选定地点播报；两处都没人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有没有人？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "两处都没人，已返回客厅。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "两处都没人，已返回客厅。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 8,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

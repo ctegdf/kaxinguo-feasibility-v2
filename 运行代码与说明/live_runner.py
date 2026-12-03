@@ -16,19 +16,19 @@ from uuid import uuid4
 
 from adapters import (make_bt_input, make_step_input, make_request,
                       accept_step_output, append_completed_event)
-from protocol import execute_tree, validate, PlanError, OutOfScopeInput, VERSION
+from protocol import execute_tree, validate, PlanError, OutOfScopeInput, PendingEvent, VERSION
 from verify_release import SemanticOracle
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "数据集及参考计划"
 CONFIG_DIR = ROOT / "提示词与接口配置"
-SCHEMA_VERSION = "live_run_trajectory_v1"
+SCHEMA_VERSION = "live_run_trajectory_v3"
 CRITERIA = (
     "structure_and_arguments", "required_observation_evidence",
     "correct_branch", "all_required_actions", "constraints_respected",
     "completion_at_correct_time",
 )
-SKILLS = ("MOVE_TO", "OBSERVE", "FOLLOW", "SAY")
+SKILLS = ("MOVE_TO", "OBSERVE", "FOLLOW", "MOVE_RELATIVE", "SAY", "WAIT")
 
 
 def read_json(path):
@@ -226,13 +226,27 @@ def environment_event(trajectory, turn, decision, environment_step):
         trajectory["terminal_decision"] = deepcopy(decision)
     try:
         result = environment_step(decision)
+    except PendingEvent:
+        turn["environment_call"]["pending"] = True
+        trajectory["outcome"] = "WAITING_EVENT"
+        return None
     except (PlanError, OutOfScopeInput) as exc:
         turn["environment_call"]["error"] = str(exc)
         failure(trajectory, turn, "ENVIRONMENT_REJECTED", "oracle_step", exc)
         return None
     turn["environment_call"]["actual_result"] = deepcopy(result)
-    trajectory["final_robot_state"] = deepcopy(result["robot_state"])
     return result
+
+
+def record_completion(trajectory, decision, result):
+    trajectory["turns"][-1]["environment_call"]["completed"] = True
+    trajectory["final_robot_state"] = deepcopy(result["robot_state"])
+    counters = trajectory["counters"]
+    if decision["decision"] == "ASK":
+        counters["clarification_turn_count"] += len(result["data"]["raw_turns"])
+        counters["ask_completed_count"] += 1
+    if decision["decision"] == "CALL" and decision["skill"] == "WAIT":
+        counters["wait_elapsed_seconds"] += result["data"]["elapsed_seconds"]
 
 
 def run_episode(public_case, architecture, config, shared, transport, model,
@@ -249,9 +263,14 @@ def run_episode(public_case, architecture, config, shared, transport, model,
         "error_phase": None, "error_detail": None,
         "final_robot_state": deepcopy(public_case["payload"]["Robot_State"]),
         "terminal_decision": None,
+        "metadata": deepcopy(public_case.get("metadata", {})),
+        "model_called": False,
+        "evaluation": None,
         "counters": {
             "model_calls": 0, "decisions_accepted": 0,
             "skill_calls": dict.fromkeys(SKILLS, 0), "ask_count": 0,
+            "ask_completed_count": 0, "clarification_turn_count": 0,
+            "wait_elapsed_seconds": 0.0,
             "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0,
             "usage_missing_calls": 0, "model_latency_seconds": 0.0,
             "elapsed_seconds": 0.0,
@@ -262,6 +281,10 @@ def run_episode(public_case, architecture, config, shared, transport, model,
     limit = shared["Shared_Protocol"]["max_decisions_per_episode"]
     runner = None
     try:
+        if (architecture == "bt"
+                and trajectory["metadata"].get("architecture_support") == "STEP_ONLY"):
+            trajectory["outcome"] = "ARCHITECTURE_UNSUPPORTED"
+            return trajectory
         if architecture == "bt":
             turn = new_turn(trajectory)
             plan = get_output(trajectory, turn, make_bt_input(public_case),
@@ -293,6 +316,7 @@ def run_episode(public_case, architecture, config, shared, transport, model,
                     decision = runner.send(result)
                 except StopIteration:
                     if previous["decision"] == "FINISH":
+                        record_completion(trajectory, previous, result)
                         trajectory["outcome"] = "FINISHED"
                     else:
                         protocol_failure(trajectory, turn, "bt_runtime", PlanError("MISSING_FINISH"))
@@ -300,9 +324,11 @@ def run_episode(public_case, architecture, config, shared, transport, model,
                 except (PlanError, OutOfScopeInput) as exc:
                     protocol_failure(trajectory, turn, "bt_runtime", exc)
                     break
+                record_completion(trajectory, previous, result)
                 turn = new_turn(trajectory)  # Execution-only turn; no model call.
         else:
             context = make_step_input(public_case)
+            trajectory["final_robot_state"] = deepcopy(context["robot_state"])
             while True:
                 turn = new_turn(trajectory)
                 if len(context["events"]) >= limit:
@@ -325,6 +351,7 @@ def run_episode(public_case, architecture, config, shared, transport, model,
                 except (PlanError, OutOfScopeInput) as exc:
                     protocol_failure(trajectory, turn, "step_append", exc)
                     break
+                record_completion(trajectory, decision, result)
                 if decision["decision"] == "FINISH":
                     trajectory["outcome"] = "FINISHED"
                     break
@@ -333,6 +360,8 @@ def run_episode(public_case, architecture, config, shared, transport, model,
         if runner is not None:
             runner.close()
         trajectory["counters"]["elapsed_seconds"] = time.perf_counter() - started
+        trajectory["model_called"] = (not trajectory["is_mock_endpoint"]
+                                      and trajectory["counters"]["model_calls"] > 0)
 
 
 def make_environment_step(hidden_case, payload, shared):
@@ -358,9 +387,11 @@ def main():
     parser.add_argument("--transport", choices=("sdk", "http"), default="http")
     parser.add_argument("--out-dir", type=Path, default=None)
     parser.add_argument("--mock", action="store_true")
+    parser.add_argument("--split", choices=("development", "heldout", "regression", "extension", "all"),
+                        default="development", help="Split for --all (default: development); explicit IDs are unaffected")
     parser.add_argument("--max-decisions", type=int)
     args = parser.parse_args()
-    out_dir = args.out_dir or (ROOT / "运行结果" / ("mock_runs" if args.mock else "live_runs"))
+    out_dir = args.out_dir or (ROOT / "运行结果" / ("mock_runs_v3" if args.mock else "live_runs_v3"))
 
     config = read_json(CONFIG_DIR / "release_config.json")
     shared = read_json(CONFIG_DIR / "shared_context.json")
@@ -390,13 +421,19 @@ def main():
 
     public_cases = read_json(DATA_DIR / "test_inputs.json")["cases"]
     cases = public_cases if args.all else [c for c in public_cases if c["test_id"] == args.test_id]
+    if args.all and args.split != "all":
+        cases = [case for case in cases if case.get("metadata", {}).get("split") == args.split]
     if not cases:
-        parser.error("Unknown --test-id")
+        parser.error("No scenarios match --test-id or --split")
     hidden_cases = {c["test_id"]: c for c in read_json(DATA_DIR / "validation_data.json")["cases"]}
 
     # Preflight configuration before opening a client or making any API call.
     for architecture in architectures:
-        dynamic = make_bt_input(cases[0]) if architecture == "bt" else make_step_input(cases[0])
+        eligible = [case for case in cases if architecture != "bt" or
+                    case.get("metadata", {}).get("architecture_support") != "STEP_ONLY"]
+        if not eligible:
+            continue
+        dynamic = make_bt_input(eligible[0]) if architecture == "bt" else make_step_input(eligible[0])
         public_request(args.model, architecture, dynamic, config, args.transport)
 
     try:
@@ -409,10 +446,21 @@ def main():
     try:
         for architecture in architectures:
             for case in cases:
+                hidden_case = hidden_cases[case["test_id"]]
                 environment_step = make_environment_step(
-                    hidden_cases[case["test_id"]], case["payload"], shared)
+                    hidden_case, case["payload"], shared)
                 trajectory = run_episode(case, architecture, config, shared, transport,
                                          args.model, environment_step, cache, args.mock)
+                trajectory["metadata"] = deepcopy(hidden_case.get("metadata", case.get("metadata", {})))
+                if trajectory["outcome"] != "ARCHITECTURE_UNSUPPORTED":
+                    # Evaluation is downstream of requests and only sees completed events.
+                    from single_task_evaluation import assess_trace
+                    trace = [{"decision": turn["environment_call"]["decision"],
+                              "feedback": turn["environment_call"]["actual_result"]}
+                             for turn in trajectory["turns"]
+                             if (turn.get("environment_call") or {}).get("completed")]
+                    trajectory["evaluation"] = assess_trace(trace, hidden_case, shared)
+                    trajectory["evaluation"]["goal_feasible"] = hidden_case["expected"].get("goal_feasible")
                 path = out_dir / f'{case["test_id"]}_{architecture}_{trajectory["run_id"]}.json'
                 path.write_text(json.dumps(trajectory, ensure_ascii=False, indent=2) + "\n",
                                 encoding="utf-8")

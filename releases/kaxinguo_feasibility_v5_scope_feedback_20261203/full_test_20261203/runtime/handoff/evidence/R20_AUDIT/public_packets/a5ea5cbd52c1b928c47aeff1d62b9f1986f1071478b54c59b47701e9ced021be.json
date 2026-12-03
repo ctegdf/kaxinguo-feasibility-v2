@@ -1,0 +1,296 @@
+{
+  "test_id": "episode_032",
+  "original_instruction": "去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_009",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [
+          {
+            "mention": "书房",
+            "location_id": "study_top_right"
+          },
+          {
+            "mention": "厨房",
+            "location_id": "kitchen_left_upper"
+          },
+          {
+            "mention": "客厅",
+            "location_id": "living_room_bottom_center"
+          }
+        ],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_009",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_009",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_009",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_009",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "书房",
+                "location_id": "study_top_right"
+              },
+              {
+                "mention": "厨房",
+                "location_id": "kitchen_left_upper"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_009",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上有没有“请勿打扰”标识？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "标识",
+              "ref": "请勿打扰",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "UnifiedObserveError",
+        "message": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_ENTITY_REFERENCE"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 2,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

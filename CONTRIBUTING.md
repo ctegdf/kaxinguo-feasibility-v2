@@ -4,22 +4,22 @@ This repository has two very different kinds of content, and they are governed
 by different rules. Read the root `README.md` / `README_zh.md` first for the
 overall layout; this file only covers process.
 
-## 1. The frozen dataset and protocol (do not edit in place)
+## 1. The versioned dataset and protocol (do not edit released versions in place)
 
 Everything under `数据集及参考计划/`, `提示词与接口配置/`, and the pre-existing
 scripts in `运行代码与说明/` (`adapters.py`, `protocol.py`,
 `observation_render.py`, `generate_schemas.py`, `build_reference_plans.py`,
-`verify_release.py`, and `verification_report.json`) is the **frozen**
+`build_single_task_suite.py`, `verify_release.py`, and `verification_report.json`) is the **versioned**
 release, identified by two separate fields in
 `提示词与接口配置/release_config.json`: `protocol_version`
-(`kaxinguo_feasibility_v1`) and `dataset_id`
-(`home_branch_planning_dataset_v3`). They are independent identifiers, not
+(`kaxinguo_feasibility_v3`) and `dataset_id`
+(`home_branch_planning_dataset_v6`). They are independent identifiers, not
 two names for the same thing — a fix might need to bump one, the other, or
 both, depending on what changed.
 
-- If you believe something in this frozen set is *wrong* (a scenario, a
-  schema, a prompt, a reference plan), open an issue describing the problem
-  and why it's wrong. Do not send a PR that edits the frozen files directly.
+- If a released scenario, schema, prompt, or reference plan is wrong, explain
+  the defect and publish the fix with a new internally consistent version.
+  Do not silently change the meaning of an already released version pair.
 - Any accepted fix to frozen content must ship as a **new, internally
   consistent version** — not a single-field edit. In particular,
   `live_runner.py` hard-fails if `release_config.json`'s `protocol_version`
@@ -31,8 +31,9 @@ both, depending on what changed.
   hardcoded literals, not one shared import, so updating only `protocol.py`
   and re-running `generate_schemas.py` silently regenerates schemas that
   still embed the old version — then regenerate the schemas
-  (`generate_schemas.py`) and reference plans
-  (`build_reference_plans.py`) so their embedded `protocol_version` values
+  (`generate_schemas.py`), extension cases (`build_single_task_suite.py`),
+  reference plans (`build_reference_plans.py`), and request examples
+  (`generate_examples.py`) so their embedded `protocol_version` values
   agree, update every data file that embeds the old value, bump
   `release_config.json`, regenerate `运行代码与说明/release_manifest.json`,
   and add a `CHANGELOG.md` entry describing exactly what changed and why.
@@ -45,7 +46,13 @@ both, depending on what changed.
   without going through the coordinated bump above will be asked to do so
   before merge.
 
-## 2. The tooling (`live_runner.py`, `mock_server.py`, `summarize_results.py`)
+The current v3 protocol is still a development contract. Test-design revision 2
+changes public defaults and the authored dataset to v6 without redefining the
+six skill parameter shapes. Do not equate a test-design revision with a protocol
+release. Preserve backups and migration evidence, and regenerate all dependent
+artifacts together.
+
+## 2. The tooling (`live_runner.py`, `mock_server.py`, `verify_full_mock.py`, `summarize_results.py`)
 
 This is ordinary, evolvable code, not frozen data. Bug reports, flag
 additions, and refactors are welcome as normal PRs.
@@ -57,10 +64,10 @@ additions, and refactors are welcome as normal PRs.
 - Keep stdlib-only by default (`http` transport). If a change needs a new
   third-party dependency, call it out explicitly in the PR description and
   in `requirements.txt` — don't add a silent import.
-- Any change to the on-disk trajectory schema (`schema_version:
-  "live_run_trajectory_v1"`) or the CSV columns `summarize_results.py`
-  writes is a breaking change for anyone with existing run data; bump the
-  schema version string rather than changing the shape of existing fields.
+- Any incompatible change to existing trajectory fields requires a trajectory
+  schema bump. Compression of the same JSON content does not change its schema.
+  CSV reports are derived artifacts: record column additions in the changelog,
+  group by dataset/settings, and use fresh output directories across revisions.
 
 ## 3. Reporting issues
 
@@ -77,3 +84,17 @@ Changes to `README.md` / `README_zh.md` or the stage-output docs
 language versions structurally matched (same sections, not a line-by-line
 translation). If you add a real command-output excerpt, it must be copied
 from an actual run — never hand-authored and labeled as program output.
+
+## 5. Catalog coverage and evaluation
+
+Each claimed rule or branch needs actual case IDs, independent assertions and
+run evidence. Keep original regression IDs and source replies, and report any
+semantic migration explicitly. Core quotas, fixed extensions, prior extensions,
+protocol negatives, mutations and snapshots are distinct counting units.
+
+Do not construct oracle outcomes from expected/reference decisions. Keep
+identical public goals on one BT and grouping component; do not split family,
+contrast or paraphrase relations across development and heldout. Preserve
+legitimate short circuits, independent observation orders and unresolved free
+text review rather than enforcing one reference wording. Never infer model
+quality from mock or transport completion.

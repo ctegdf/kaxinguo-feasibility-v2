@@ -1,0 +1,300 @@
+{
+  "version": "20261111-step-v5-fixed302-r4-p05-offline-revision-r3",
+  "source_rows": {
+    "original_fixed302": 302,
+    "in_scope": 294
+  },
+  "automatic": {
+    "r4": {
+      "pass": 98,
+      "target_completed": 98,
+      "correct_blocked": 0,
+      "classification_counts": {
+        "GOAL_COMPLETED": 98,
+        "SEMANTIC_REVIEW": 19,
+        "MODEL_ERROR": 134,
+        "ENVIRONMENT_OR_PARSER": 43
+      }
+    },
+    "P05": {
+      "pass": 98,
+      "target_completed": 98,
+      "correct_blocked": 0,
+      "classification_counts": {
+        "GOAL_COMPLETED": 98,
+        "ENVIRONMENT_OR_PARSER": 44,
+        "SEMANTIC_REVIEW": 21,
+        "MODEL_ERROR": 131
+      }
+    }
+  },
+  "revised_review": {
+    "r4": {
+      "classification_counts": {
+        "GOAL_COMPLETED": 114,
+        "MODEL_ERROR": 139,
+        "SEMANTIC_REVIEW": 9,
+        "ENVIRONMENT_OR_PARSER": 28,
+        "CORRECT_BLOCKED": 4
+      },
+      "target_completed": 114,
+      "correct_blocked": 4,
+      "strategy_correct": 118,
+      "semantic_review": 9
+    },
+    "P05": {
+      "classification_counts": {
+        "GOAL_COMPLETED": 134,
+        "ENVIRONMENT_OR_PARSER": 36,
+        "MODEL_ERROR": 109,
+        "SEMANTIC_REVIEW": 12,
+        "CORRECT_BLOCKED": 3
+      },
+      "target_completed": 134,
+      "correct_blocked": 3,
+      "strategy_correct": 137,
+      "semantic_review": 12
+    }
+  },
+  "automatic_vs_revised_review": {
+    "r4": {
+      "primary_classification_disagreement_arm_cases": 57,
+      "primary_classification_disagreement_unique_ids": 57,
+      "completion_disagreement_arm_cases": 22,
+      "completion_disagreement_unique_ids": 22
+    },
+    "P05": {
+      "primary_classification_disagreement_arm_cases": 80,
+      "primary_classification_disagreement_unique_ids": 80,
+      "completion_disagreement_arm_cases": 46,
+      "completion_disagreement_unique_ids": 46
+    },
+    "both_versions_union": {
+      "primary_classification_disagreement_unique_ids": 100,
+      "completion_disagreement_unique_ids": 56
+    }
+  },
+  "paired_completion_transitions": {
+    "previous_review_gains": {
+      "count": 53,
+      "ids": [
+        "episode_010",
+        "episode_011",
+        "episode_012",
+        "episode_013",
+        "episode_027",
+        "episode_028",
+        "episode_031",
+        "episode_032",
+        "episode_041",
+        "episode_043",
+        "episode_044",
+        "S04-01",
+        "S04-02",
+        "S04-03",
+        "S04-04",
+        "S04-05",
+        "S04-06",
+        "S04-07",
+        "S05-01",
+        "S05-03",
+        "S05-04",
+        "S05-06",
+        "S05-07",
+        "S05-08",
+        "S06-01",
+        "S06-02",
+        "S06-03",
+        "S06-04",
+        "S06-05",
+        "S07-01",
+        "S07-02",
+        "S07-03",
+        "B02-01",
+        "B02-03",
+        "B02-05",
+        "B02-06",
+        "B02-07",
+        "B03-05",
+        "B04-04",
+        "B04-05",
+        "B05-03",
+        "B08-03",
+        "B09-02",
+        "B10-02",
+        "B10-05",
+        "B12-02",
+        "A01-05",
+        "A03-05",
+        "A04-02",
+        "A07-05",
+        "A09-09",
+        "A10-09",
+        "A10-11"
+      ]
+    },
+    "previous_review_losses": {
+      "count": 19,
+      "ids": [
+        "episode_003",
+        "episode_018",
+        "episode_026",
+        "S01-06",
+        "S02-05",
+        "S02-10",
+        "S08-01",
+        "S08-02",
+        "S08-04",
+        "B01-01",
+        "B02-10",
+        "B02-11",
+        "B06-05",
+        "B06-07",
+        "B11-01",
+        "B11-03",
+        "A02-01",
+        "A04-01",
+        "A04-08"
+      ]
+    },
+    "revised_gains": {
+      "count": 45,
+      "ids": [
+        "episode_010",
+        "episode_011",
+        "episode_012",
+        "episode_013",
+        "episode_028",
+        "episode_031",
+        "episode_032",
+        "episode_041",
+        "episode_044",
+        "S04-01",
+        "S04-02",
+        "S04-03",
+        "S04-04",
+        "S04-05",
+        "S04-06",
+        "S04-07",
+        "S05-01",
+        "S05-04",
+        "S05-06",
+        "S05-08",
+        "S06-01",
+        "S06-02",
+        "S06-03",
+        "S06-04",
+        "S06-05",
+        "S07-01",
+        "S07-02",
+        "S07-03",
+        "B02-01",
+        "B02-03",
+        "B02-05",
+        "B02-06",
+        "B02-07",
+        "B05-03",
+        "B08-03",
+        "B10-02",
+        "B10-05",
+        "B12-02",
+        "A01-05",
+        "A03-05",
+        "A04-02",
+        "A07-05",
+        "A08-03",
+        "A09-09",
+        "A10-09"
+      ]
+    },
+    "revised_losses": {
+      "count": 25,
+      "ids": [
+        "episode_003",
+        "episode_018",
+        "episode_023",
+        "episode_024",
+        "episode_025",
+        "episode_026",
+        "episode_030",
+        "S01-06",
+        "S02-05",
+        "S02-10",
+        "S08-01",
+        "S08-02",
+        "S08-04",
+        "B01-01",
+        "B02-08",
+        "B02-10",
+        "B02-11",
+        "B06-05",
+        "B06-07",
+        "B11-01",
+        "B11-03",
+        "A02-01",
+        "A04-01",
+        "A04-08",
+        "A10-11"
+      ]
+    },
+    "net_completion_gain": 20,
+    "net_percentage_points": 6.8027,
+    "gain_ids_changed": [
+      "A08-03",
+      "A10-11",
+      "B03-05",
+      "B04-04",
+      "B04-05",
+      "B09-02",
+      "S05-03",
+      "S05-07",
+      "episode_027",
+      "episode_043"
+    ],
+    "loss_ids_changed": [
+      "A10-11",
+      "B02-08",
+      "episode_023",
+      "episode_024",
+      "episode_025",
+      "episode_030"
+    ],
+    "old_19_loss_revised_classifications": {
+      "ENVIRONMENT_OR_PARSER": 5,
+      "MODEL_ERROR": 14
+    },
+    "old_53_gain_ids_covered_by_independent_review": 53,
+    "old_19_loss_ids_covered_by_independent_review": 19,
+    "old_auto_review_completion_disagreement_unique_ids": 67,
+    "old_auto_review_completion_disagreement_ids_covered": 67
+  },
+  "independent_coverage": {
+    "priority_unique_ids": 100,
+    "priority_arm_case_records": 196,
+    "priority_records_independently_reviewed": 196,
+    "priority_records_missing": [],
+    "total_independent_arm_case_records": 206,
+    "total_independent_unique_ids": 103,
+    "independent_records_by_source": {
+      "independent_A.json": 26,
+      "independent_S.json": 60,
+      "independent_episodes.json": 60,
+      "independent_B_priority.json": 60
+    },
+    "supplemental_records_outside_priority": 10,
+    "reviewer_note": "Independent agent evidence review; no human expert sign-off; automatic scores and original reviewed labels retained in source columns."
+  },
+  "source_hashes": {
+    "reports/paired_results_302_reviewed.csv": "025c8cabc411081e224dce03ab8c6bf6fdf8932f109a94550e025f174fb97a30",
+    "reports/paired_results_302.csv": "a539122ea3015878732775758694b405247b35c5485838cac4c819ca2c54d2ef",
+    "offline_revision_r2/priority_manifest.json": "fe774380e8edeab6be57f2065a4bc82d7c2e31d76174436a885b4cfca3409ee4",
+    "freeze_manifest.json": "f353a7f8d03523b9b2a2bd3db667fef36f559dfa0389a2de6e2a620a8bb70424",
+    "reports/trajectory_index_588.csv": "558c19533ce33669ff21a261105855a855bc0051e7f62a7d5e123d89db392ce2",
+    "reports/call_ledger_2079.csv": "aba0fb7fc3e81c3e29829a1d58c17fb59946b101c19a02a7875cdff20dcffb0f",
+    "offline_revision_r3/scripts/build_revision.py": "c4a7d0d3afb2206ea8a82670493f03d7ca0c4002ff24f815d06806896a372be0",
+    "offline_revision_r2/reviews/independent_A.json": "354eceaec8e8a5c8cb71ab62503e8b0c9774b37780f95829ccdc8089e5f75adb",
+    "offline_revision_r2/reviews/independent_S.json": "6148411044fbb5c9c4124ec9159dedec7f6f6e24320a506a98405a5c196c1113",
+    "offline_revision_r2/reviews/independent_episodes.json": "81b3c05c6840063e8a9b8b920e33babbdbb3783a40601631b125fb55ec93d94e",
+    "offline_revision_r2/reviews/independent_B_priority.json": "59d0ef2ddfb2c5bfe4f2f4f1c46b843c3684301aaf3c7eb830abb96c937e97ca"
+  }
+}

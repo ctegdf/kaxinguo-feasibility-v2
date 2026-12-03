@@ -1,0 +1,2999 @@
+{
+  "updated_at": "2026-12-03T06:40:18+00:00",
+  "dataset": "fixed294-scope-exec-r1",
+  "protocol_version": "kaxinguo_feasibility_v5_scope_exec_r1",
+  "source_commit": "0961d906bac04caa8e7880d39aefa9e40770a108",
+  "model_id": "qwen3.6-35b-a3b",
+  "started_at": "2026-12-03T06:31:42+00:00",
+  "workers": 12,
+  "fixture_sha256": "b998129f1f6cf8be94f2345c2227bb6cc629ee86a74b7fba7331df938daf6bdf",
+  "expected_episodes": 294,
+  "recorded_episodes": 294,
+  "finished_episodes": 247,
+  "complete": true,
+  "counts": {
+    "GOAL_COMPLETED": 122,
+    "SEMANTIC_REVIEW": 63,
+    "MODEL_ERROR": 105,
+    "CORRECT_BLOCKED": 4
+  },
+  "goal_completed_rate": 0.41496598639455784,
+  "verified_task_correct_rate": 0.42857142857142855,
+  "finish_outcomes": {
+    "completed": 241,
+    "NO_FINISH": 47,
+    "blocked": 6
+  },
+  "by_split": {
+    "development": {
+      "SEMANTIC_REVIEW": 28,
+      "GOAL_COMPLETED": 69,
+      "MODEL_ERROR": 53,
+      "CORRECT_BLOCKED": 2
+    },
+    "heldout": {
+      "GOAL_COMPLETED": 33,
+      "MODEL_ERROR": 43,
+      "SEMANTIC_REVIEW": 16,
+      "CORRECT_BLOCKED": 2
+    },
+    "regression": {
+      "GOAL_COMPLETED": 20,
+      "SEMANTIC_REVIEW": 19,
+      "MODEL_ERROR": 9
+    }
+  },
+  "by_category": {
+    "A": {
+      "GOAL_COMPLETED": 33,
+      "SEMANTIC_REVIEW": 10,
+      "MODEL_ERROR": 38,
+      "CORRECT_BLOCKED": 1
+    },
+    "B": {
+      "GOAL_COMPLETED": 46,
+      "CORRECT_BLOCKED": 3,
+      "MODEL_ERROR": 47,
+      "SEMANTIC_REVIEW": 38
+    },
+    "S": {
+      "GOAL_COMPLETED": 43,
+      "MODEL_ERROR": 20,
+      "SEMANTIC_REVIEW": 15
+    }
+  },
+  "model_usage": {
+    "model_calls": 1289,
+    "model_responses_with_usage": 1289,
+    "prompt_tokens": 17063017,
+    "completion_tokens": 84528,
+    "total_tokens": 17147545
+  },
+  "error_families": [
+    {
+      "stage": "accept",
+      "reason": "SEMANTIC_REVIEW_REQUIRED",
+      "count": 16
+    },
+    {
+      "stage": "execute",
+      "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+      "count": 16
+    },
+    {
+      "stage": "execute",
+      "reason": "QUESTION_INTENT_OR_OPTIONS_MISMATCH",
+      "count": 4
+    },
+    {
+      "stage": "accept",
+      "reason": "CONTRACT_ERROR",
+      "count": 3
+    },
+    {
+      "stage": "accept",
+      "reason": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+      "count": 3
+    },
+    {
+      "stage": "execute",
+      "reason": "CONTRACT_ERROR",
+      "count": 3
+    },
+    {
+      "stage": "execute",
+      "reason": "QUESTION_REQUESTS_KNOWN_OR_UNNEEDED_FIELD",
+      "count": 1
+    },
+    {
+      "stage": "limit",
+      "reason": "DECISION_LIMIT",
+      "count": 1
+    }
+  ],
+  "pending_ids": [],
+  "unreadable_episodes": {},
+  "episodes": {
+    "A01-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A01-01.json.gz"
+    },
+    "A01-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A01-02.json.gz"
+    },
+    "A01-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A01-03.json.gz"
+    },
+    "A01-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A01-04.json.gz"
+    },
+    "A01-05": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: INDEPENDENT_QUERY_CLAUSES"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A01-05.json.gz"
+    },
+    "A01-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A01-06.json.gz"
+    },
+    "A02-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A02-01.json.gz"
+    },
+    "A02-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "execute",
+        "reason": "QUESTION_INTENT_OR_OPTIONS_MISMATCH",
+        "detail": "QUESTION_INTENT_OR_OPTIONS_MISMATCH"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A02-02.json.gz"
+    },
+    "A02-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A02-03.json.gz"
+    },
+    "A02-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A02-04.json.gz"
+    },
+    "A02-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A02-05.json.gz"
+    },
+    "A02-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A02-06.json.gz"
+    },
+    "A03-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A03-01.json.gz"
+    },
+    "A03-02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PENDING_SEMANTIC_REVIEW",
+      "record": "episodes/A03-02.json.gz"
+    },
+    "A03-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A03-03.json.gz"
+    },
+    "A03-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A03-04.json.gz"
+    },
+    "A03-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A03-05.json.gz"
+    },
+    "A03-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A03-06.json.gz"
+    },
+    "A03-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A03-07.json.gz"
+    },
+    "A03-08": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A03-08.json.gz"
+    },
+    "A04-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A04-01.json.gz"
+    },
+    "A04-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A04-02.json.gz"
+    },
+    "A04-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A04-03.json.gz"
+    },
+    "A04-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "QUESTION_INTENT_OR_OPTIONS_MISMATCH",
+        "detail": "QUESTION_INTENT_OR_OPTIONS_MISMATCH"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A04-04.json.gz"
+    },
+    "A04-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "QUESTION_REQUESTS_KNOWN_OR_UNNEEDED_FIELD",
+        "detail": "QUESTION_REQUESTS_KNOWN_OR_UNNEEDED_FIELD"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A04-05.json.gz"
+    },
+    "A04-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A04-06.json.gz"
+    },
+    "A04-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A04-07.json.gz"
+    },
+    "A04-08": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A04-08.json.gz"
+    },
+    "A05-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A05-01.json.gz"
+    },
+    "A05-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A05-02.json.gz"
+    },
+    "A05-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A05-03.json.gz"
+    },
+    "A05-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A05-04.json.gz"
+    },
+    "A05-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "QUESTION_INTENT_OR_OPTIONS_MISMATCH",
+        "detail": "QUESTION_INTENT_OR_OPTIONS_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A05-05.json.gz"
+    },
+    "A05-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A05-06.json.gz"
+    },
+    "A05-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "QUESTION_INTENT_OR_OPTIONS_MISMATCH",
+        "detail": "QUESTION_INTENT_OR_OPTIONS_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A05-07.json.gz"
+    },
+    "A05-08": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A05-08.json.gz"
+    },
+    "A06-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A06-01.json.gz"
+    },
+    "A06-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A06-02.json.gz"
+    },
+    "A06-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A06-03.json.gz"
+    },
+    "A06-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A06-04.json.gz"
+    },
+    "A06-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A06-05.json.gz"
+    },
+    "A06-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A06-06.json.gz"
+    },
+    "A07-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A07-01.json.gz"
+    },
+    "A07-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 41,
+        "stage": "limit",
+        "reason": "DECISION_LIMIT",
+        "detail": "尚未结束，已达到公开协议的决策上限"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A07-02.json.gz"
+    },
+    "A07-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 3,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A07-03.json.gz"
+    },
+    "A07-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 4,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A07-04.json.gz"
+    },
+    "A07-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A07-05.json.gz"
+    },
+    "A07-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A07-06.json.gz"
+    },
+    "A07-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A07-07.json.gz"
+    },
+    "A07-08": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A07-08.json.gz"
+    },
+    "A08-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A08-01.json.gz"
+    },
+    "A08-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A08-02.json.gz"
+    },
+    "A08-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/A08-03.json.gz"
+    },
+    "A08-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A08-04.json.gz"
+    },
+    "A08-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A08-05.json.gz"
+    },
+    "A08-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A08-06.json.gz"
+    },
+    "A08-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A08-07.json.gz"
+    },
+    "A08-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A08-08.json.gz"
+    },
+    "A09-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-01.json.gz"
+    },
+    "A09-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-02.json.gz"
+    },
+    "A09-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-03.json.gz"
+    },
+    "A09-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-04.json.gz"
+    },
+    "A09-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-05.json.gz"
+    },
+    "A09-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A09-06.json.gz"
+    },
+    "A09-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-07.json.gz"
+    },
+    "A09-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-08.json.gz"
+    },
+    "A09-09": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A09-09.json.gz"
+    },
+    "A09-10": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A09-10.json.gz"
+    },
+    "A10-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A10-01.json.gz"
+    },
+    "A10-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-02.json.gz"
+    },
+    "A10-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A10-03.json.gz"
+    },
+    "A10-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-04.json.gz"
+    },
+    "A10-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-05.json.gz"
+    },
+    "A10-06": {
+      "classification": "CORRECT_BLOCKED",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A10-06.json.gz"
+    },
+    "A10-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-07.json.gz"
+    },
+    "A10-08": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-08.json.gz"
+    },
+    "A10-09": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A10-09.json.gz"
+    },
+    "A10-10": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 4,
+        "stage": "accept",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: QUESTION_SUBJECT_CATEGORY_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "A",
+      "review_status": null,
+      "record": "episodes/A10-10.json.gz"
+    },
+    "A10-11": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/A10-11.json.gz"
+    },
+    "A10-12": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "FAIL",
+      "record": "episodes/A10-12.json.gz"
+    },
+    "B01-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B01-01.json.gz"
+    },
+    "B01-02": {
+      "classification": "CORRECT_BLOCKED",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B01-02.json.gz"
+    },
+    "B01-03": {
+      "classification": "CORRECT_BLOCKED",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B01-03.json.gz"
+    },
+    "B01-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B01-04.json.gz"
+    },
+    "B01-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B01-05.json.gz"
+    },
+    "B01-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B01-06.json.gz"
+    },
+    "B01-07": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B01-07.json.gz"
+    },
+    "B01-08": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B01-08.json.gz"
+    },
+    "B02-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B02-01.json.gz"
+    },
+    "B02-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B02-02.json.gz"
+    },
+    "B02-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B02-03.json.gz"
+    },
+    "B02-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/B02-04.json.gz"
+    },
+    "B02-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B02-05.json.gz"
+    },
+    "B02-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/B02-06.json.gz"
+    },
+    "B02-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B02-07.json.gz"
+    },
+    "B02-08": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/B02-08.json.gz"
+    },
+    "B02-09": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B02-09.json.gz"
+    },
+    "B02-10": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B02-10.json.gz"
+    },
+    "B02-11": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B02-11.json.gz"
+    },
+    "B02-12": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/B02-12.json.gz"
+    },
+    "B03-01": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: INDEPENDENT_QUERY_CLAUSES"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B03-01.json.gz"
+    },
+    "B03-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B03-02.json.gz"
+    },
+    "B03-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B03-03.json.gz"
+    },
+    "B03-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 3,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:和"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B03-04.json.gz"
+    },
+    "B03-05": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B03-05.json.gz"
+    },
+    "B03-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/B03-06.json.gz"
+    },
+    "B03-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B03-07.json.gz"
+    },
+    "B03-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B03-08.json.gz"
+    },
+    "B04-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B04-01.json.gz"
+    },
+    "B04-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: UNUSED_SUBJECT_CONSTRAINT"
+      },
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B04-02.json.gz"
+    },
+    "B04-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B04-03.json.gz"
+    },
+    "B04-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B04-04.json.gz"
+    },
+    "B04-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B04-05.json.gz"
+    },
+    "B04-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B04-06.json.gz"
+    },
+    "B04-07": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:外观和"
+      },
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B04-07.json.gz"
+    },
+    "B04-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B04-08.json.gz"
+    },
+    "B05-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-01.json.gz"
+    },
+    "B05-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-02.json.gz"
+    },
+    "B05-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-03.json.gz"
+    },
+    "B05-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-04.json.gz"
+    },
+    "B05-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-05.json.gz"
+    },
+    "B05-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B05-06.json.gz"
+    },
+    "B06-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B06-01.json.gz"
+    },
+    "B06-02": {
+      "classification": "CORRECT_BLOCKED",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B06-02.json.gz"
+    },
+    "B06-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B06-03.json.gz"
+    },
+    "B06-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B06-04.json.gz"
+    },
+    "B06-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B06-05.json.gz"
+    },
+    "B06-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B06-07.json.gz"
+    },
+    "B06-08": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "blocked",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B06-08.json.gz"
+    },
+    "B07-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B07-01.json.gz"
+    },
+    "B07-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+        "detail": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B07-02.json.gz"
+    },
+    "B07-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B07-03.json.gz"
+    },
+    "B07-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B07-04.json.gz"
+    },
+    "B07-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B07-05.json.gz"
+    },
+    "B08-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B08-01.json.gz"
+    },
+    "B08-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B08-02.json.gz"
+    },
+    "B08-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B08-03.json.gz"
+    },
+    "B08-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B08-04.json.gz"
+    },
+    "B09-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B09-01.json.gz"
+    },
+    "B09-02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B09-02.json.gz"
+    },
+    "B09-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B09-03.json.gz"
+    },
+    "B09-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B09-04.json.gz"
+    },
+    "B09-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B09-05.json.gz"
+    },
+    "B09-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B09-06.json.gz"
+    },
+    "B10-01": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B10-01.json.gz"
+    },
+    "B10-02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B10-02.json.gz"
+    },
+    "B10-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B10-03.json.gz"
+    },
+    "B10-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B10-04.json.gz"
+    },
+    "B10-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B10-05.json.gz"
+    },
+    "B10-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/B10-06.json.gz"
+    },
+    "B11-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B11-01.json.gz"
+    },
+    "B11-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B11-02.json.gz"
+    },
+    "B11-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B11-03.json.gz"
+    },
+    "B11-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B11-04.json.gz"
+    },
+    "B12-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+        "detail": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+      },
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/B12-01.json.gz"
+    },
+    "B12-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B12-02.json.gz"
+    },
+    "B12-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/B12-03.json.gz"
+    },
+    "B12-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/B12-04.json.gz"
+    },
+    "S01-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-01.json.gz"
+    },
+    "S01-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-02.json.gz"
+    },
+    "S01-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-03.json.gz"
+    },
+    "S01-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-04.json.gz"
+    },
+    "S01-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-05.json.gz"
+    },
+    "S01-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S01-06.json.gz"
+    },
+    "S01-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-07.json.gz"
+    },
+    "S01-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S01-08.json.gz"
+    },
+    "S02-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-01.json.gz"
+    },
+    "S02-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-02.json.gz"
+    },
+    "S02-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-03.json.gz"
+    },
+    "S02-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-04.json.gz"
+    },
+    "S02-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S02-05.json.gz"
+    },
+    "S02-06": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+        "detail": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S02-06.json.gz"
+    },
+    "S02-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S02-07.json.gz"
+    },
+    "S02-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-08.json.gz"
+    },
+    "S02-09": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-09.json.gz"
+    },
+    "S02-10": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S02-10.json.gz"
+    },
+    "S02-11": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-11.json.gz"
+    },
+    "S02-12": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S02-12.json.gz"
+    },
+    "S03-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S03-01.json.gz"
+    },
+    "S03-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "execute",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: ANSWER_TYPE_SEMANTICS_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S03-02.json.gz"
+    },
+    "S03-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "execute",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: ANSWER_TYPE_SEMANTICS_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S03-03.json.gz"
+    },
+    "S03-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S03-04.json.gz"
+    },
+    "S03-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: ANSWER_TYPE_SEMANTICS_MISMATCH"
+      },
+      "split": "development",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S03-05.json.gz"
+    },
+    "S03-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S03-06.json.gz"
+    },
+    "S03-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "accept",
+        "reason": "CONTRACT_ERROR",
+        "detail": "CONTRACT_ERROR: UNUSED_SUBJECT_CONSTRAINT"
+      },
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S03-07.json.gz"
+    },
+    "S03-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S03-08.json.gz"
+    },
+    "S04-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S04-01.json.gz"
+    },
+    "S04-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S04-02.json.gz"
+    },
+    "S04-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S04-03.json.gz"
+    },
+    "S04-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S04-04.json.gz"
+    },
+    "S04-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S04-05.json.gz"
+    },
+    "S04-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S04-06.json.gz"
+    },
+    "S04-07": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S04-07.json.gz"
+    },
+    "S04-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S04-08.json.gz"
+    },
+    "S05-01": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/S05-01.json.gz"
+    },
+    "S05-02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+      },
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": null,
+      "record": "episodes/S05-02.json.gz"
+    },
+    "S05-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S05-03.json.gz"
+    },
+    "S05-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S05-04.json.gz"
+    },
+    "S05-05": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S05-05.json.gz"
+    },
+    "S05-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S05-06.json.gz"
+    },
+    "S05-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S05-07.json.gz"
+    },
+    "S05-08": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S05-08.json.gz"
+    },
+    "S06-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S06-01.json.gz"
+    },
+    "S06-02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S06-02.json.gz"
+    },
+    "S06-03": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S06-03.json.gz"
+    },
+    "S06-04": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S06-04.json.gz"
+    },
+    "S06-05": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S06-05.json.gz"
+    },
+    "S06-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S06-06.json.gz"
+    },
+    "S06-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S06-07.json.gz"
+    },
+    "S06-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S06-08.json.gz"
+    },
+    "S07-01": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/S07-01.json.gz"
+    },
+    "S07-02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/S07-02.json.gz"
+    },
+    "S07-03": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S07-03.json.gz"
+    },
+    "S07-04": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S07-04.json.gz"
+    },
+    "S07-05": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S07-05.json.gz"
+    },
+    "S07-06": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S07-06.json.gz"
+    },
+    "S08-01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S08-01.json.gz"
+    },
+    "S08-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-02.json.gz"
+    },
+    "S08-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-03.json.gz"
+    },
+    "S08-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-04.json.gz"
+    },
+    "S08-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-06.json.gz"
+    },
+    "S08-07": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S08-07.json.gz"
+    },
+    "S08-09": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-09.json.gz"
+    },
+    "S08-10": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "heldout",
+      "main_category": "S",
+      "review_status": "FAIL",
+      "record": "episodes/S08-10.json.gz"
+    },
+    "S08-11": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-11.json.gz"
+    },
+    "S08-12": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S08-12.json.gz"
+    },
+    "S09-01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-01.json.gz"
+    },
+    "S09-02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-02.json.gz"
+    },
+    "S09-03": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-03.json.gz"
+    },
+    "S09-04": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-04.json.gz"
+    },
+    "S09-05": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-05.json.gz"
+    },
+    "S09-06": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-06.json.gz"
+    },
+    "S09-07": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-07.json.gz"
+    },
+    "S09-08": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-08.json.gz"
+    },
+    "S09-09": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PASS",
+      "record": "episodes/S09-09.json.gz"
+    },
+    "S09-10": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "S",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/S09-10.json.gz"
+    },
+    "X-C01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/X-C01.json.gz"
+    },
+    "X-C02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": null,
+      "first_error": {
+        "step": 1,
+        "stage": "execute",
+        "reason": "UNNECESSARY_QUESTION_NO_MISSING_SLOT",
+        "detail": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/X-C02.json.gz"
+    },
+    "X-NE01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/X-NE01.json.gz"
+    },
+    "X-NE02": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "A",
+      "review_status": "PASS",
+      "record": "episodes/X-NE02.json.gz"
+    },
+    "X-NO01": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": null,
+      "first_error": {
+        "step": 2,
+        "stage": "accept",
+        "reason": "SEMANTIC_REVIEW_REQUIRED",
+        "detail": "SEMANTIC_REVIEW_REQUIRED: UNPARSED_QUESTION"
+      },
+      "split": "development",
+      "main_category": "B",
+      "review_status": null,
+      "record": "episodes/X-NO01.json.gz"
+    },
+    "X-PR01": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/X-PR01.json.gz"
+    },
+    "X-PR02": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/X-PR02.json.gz"
+    },
+    "X-RE01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/X-RE01.json.gz"
+    },
+    "X-TX01": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/X-TX01.json.gz"
+    },
+    "X-TX02": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "development",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/X-TX02.json.gz"
+    },
+    "episode_001": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_001.json.gz"
+    },
+    "episode_002": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_002.json.gz"
+    },
+    "episode_003": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_003.json.gz"
+    },
+    "episode_004": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_004.json.gz"
+    },
+    "episode_005": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_005.json.gz"
+    },
+    "episode_006": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_006.json.gz"
+    },
+    "episode_007": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_007.json.gz"
+    },
+    "episode_008": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_008.json.gz"
+    },
+    "episode_009": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_009.json.gz"
+    },
+    "episode_010": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_010.json.gz"
+    },
+    "episode_011": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_011.json.gz"
+    },
+    "episode_012": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_012.json.gz"
+    },
+    "episode_013": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_013.json.gz"
+    },
+    "episode_014": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_014.json.gz"
+    },
+    "episode_015": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_015.json.gz"
+    },
+    "episode_016": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_016.json.gz"
+    },
+    "episode_017": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_017.json.gz"
+    },
+    "episode_018": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_018.json.gz"
+    },
+    "episode_019": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_019.json.gz"
+    },
+    "episode_020": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_020.json.gz"
+    },
+    "episode_021": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_021.json.gz"
+    },
+    "episode_022": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_022.json.gz"
+    },
+    "episode_023": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_023.json.gz"
+    },
+    "episode_024": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_024.json.gz"
+    },
+    "episode_025": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_025.json.gz"
+    },
+    "episode_026": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_026.json.gz"
+    },
+    "episode_027": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_027.json.gz"
+    },
+    "episode_028": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_028.json.gz"
+    },
+    "episode_029": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_029.json.gz"
+    },
+    "episode_030": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_030.json.gz"
+    },
+    "episode_031": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_031.json.gz"
+    },
+    "episode_032": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_032.json.gz"
+    },
+    "episode_033": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_033.json.gz"
+    },
+    "episode_034": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_034.json.gz"
+    },
+    "episode_035": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_035.json.gz"
+    },
+    "episode_036": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_036.json.gz"
+    },
+    "episode_037": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_037.json.gz"
+    },
+    "episode_038": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_SCOPE_OR_ASK_REVIEW",
+      "record": "episodes/episode_038.json.gz"
+    },
+    "episode_039": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_039.json.gz"
+    },
+    "episode_040": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_040.json.gz"
+    },
+    "episode_041": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_041.json.gz"
+    },
+    "episode_042": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_042.json.gz"
+    },
+    "episode_043": {
+      "classification": "MODEL_ERROR",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "FAIL",
+      "record": "episodes/episode_043.json.gz"
+    },
+    "episode_044": {
+      "classification": "GOAL_COMPLETED",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PASS",
+      "record": "episodes/episode_044.json.gz"
+    },
+    "episode_045": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_045.json.gz"
+    },
+    "episode_046": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_046.json.gz"
+    },
+    "episode_047": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_047.json.gz"
+    },
+    "episode_048": {
+      "classification": "SEMANTIC_REVIEW",
+      "last_outcome": "completed",
+      "first_error": null,
+      "split": "regression",
+      "main_category": "B",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "record": "episodes/episode_048.json.gz"
+    }
+  }
+}

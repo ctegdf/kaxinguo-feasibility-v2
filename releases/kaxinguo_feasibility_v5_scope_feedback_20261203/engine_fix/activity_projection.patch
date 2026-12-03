@@ -1,0 +1,25 @@
+--- a/handoff/project/01_数据集与评测环境/S00范围适配源/运行代码与说明/unified_observe.py
++++ b/handoff/project/01_数据集与评测环境/S00范围适配源/运行代码与说明/unified_observe.py
+@@ -206,6 +206,22 @@
+         names.add(s['name'])
+     cap=_check_scope(args,shared)
+     q=normalize(query['question'])
++    # In a list of current activities, 分别 distributes the predicate across
++    # the people in the set. It is not a modifier of the entity reference.
++    if '分别' in q and query['answer_type'] == 'LIST' and len(subjects) <= 1:
++        match = re.fullmatch(
++            r'(?:(?P<place>[一-龥]{1,16}?)(?:里|内|中)的)?'
++            r'(?P<group>(?:人|孩子|儿童|女性|男性|男孩|女孩|访客)们?)'
++            r'分别在(?:做|干|忙)什么[。？?！!]*', q)
++        if match:
++            room_id = cap['location_id']
++            room = next(item for item in shared['Semantic_Map']['locations'] if item['location_id'] == room_id)
++            places = {room['name'], *room['aliases'], '当前视野', '当前范围'}
++            group = match['group']
++            refs = {group} | {place + connector + group for place in places for connector in ('里的', '内的', '中的')}
++            subject_ok = not subjects or (subjects[0]['binding'] == 'SET' and subjects[0]['ref'] in refs)
++            if subject_ok and (match['place'] is None or match['place'] in places):
++                q = q.replace('分别', '各自', 1)
+     if re.search(FORBIDDEN,q):fail('CONTRACT_ERROR: UNSUPPORTED_CAPABILITY')
+     body=re.sub(r'^(?:按当前观察视角|按当前视角|请告诉我|当前指定范围内|当前视野内|当前范围内)[，,]','',q)
+     q=body

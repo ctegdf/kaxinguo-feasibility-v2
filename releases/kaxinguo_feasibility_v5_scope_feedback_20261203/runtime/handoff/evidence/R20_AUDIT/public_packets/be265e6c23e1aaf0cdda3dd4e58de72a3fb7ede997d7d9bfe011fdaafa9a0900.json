@@ -1,0 +1,2701 @@
+{
+  "test_id": "episode_042",
+  "original_instruction": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_008",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [
+          {
+            "mention": "餐区",
+            "location_id": "dining_area_top_center"
+          },
+          {
+            "mention": "客厅",
+            "location_id": "living_room_bottom_center"
+          },
+          {
+            "mention": "下方阳台",
+            "location_id": "balcony_bottom"
+          }
+        ],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "dining_area_top_center"
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_dining_area_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_dining_area_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_dining_area_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 1
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人"
+              ]
+            }
+          ],
+          "location_id": "dining_area_top_center",
+          "sampled_at_seconds": 0,
+          "summary": "上部餐区的当前指定视野里看到了1个人。"
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "balcony_bottom"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "balcony_bottom"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "balcony_bottom"
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_balcony_bottom_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_balcony_bottom_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_balcony_bottom_overview"
+          },
+          "query": {
+            "question": "视野里有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 1
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人"
+              ]
+            }
+          ],
+          "location_id": "balcony_bottom",
+          "sampled_at_seconds": 0,
+          "summary": "下方阳台的当前指定视野里看到了1个人。"
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 5,
+        "decision": "ASK",
+        "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "dining_area_top_center",
+            "balcony_bottom"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "dining_area_top_center",
+            "balcony_bottom"
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "dining_area_top_center",
+              "balcony_bottom"
+            ]
+          },
+          "raw_text": "下方阳台。",
+          "raw_turns": [
+            "下方阳台。"
+          ],
+          "value": "balcony_bottom"
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "ASK",
+              "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "dining_area_top_center",
+                  "balcony_bottom"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "dining_area_top_center",
+                    "balcony_bottom"
+                  ]
+                },
+                "raw_text": "下方阳台。",
+                "raw_turns": [
+                  "下方阳台。"
+                ],
+                "value": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "ASK",
+              "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "dining_area_top_center",
+                  "balcony_bottom"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "dining_area_top_center",
+                    "balcony_bottom"
+                  ]
+                },
+                "raw_text": "下方阳台。",
+                "raw_turns": [
+                  "下方阳台。"
+                ],
+                "value": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 6,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "请到客厅集合"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "请到客厅集合"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "请到客厅集合"
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "ASK",
+              "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "dining_area_top_center",
+                  "balcony_bottom"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "dining_area_top_center",
+                    "balcony_bottom"
+                  ]
+                },
+                "raw_text": "下方阳台。",
+                "raw_turns": [
+                  "下方阳台。"
+                ],
+                "value": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "请到客厅集合"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "请到客厅集合"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 7,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "ASK",
+              "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "dining_area_top_center",
+                  "balcony_bottom"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "dining_area_top_center",
+                    "balcony_bottom"
+                  ]
+                },
+                "raw_text": "下方阳台。",
+                "raw_turns": [
+                  "下方阳台。"
+                ],
+                "value": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "请到客厅集合"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "请到客厅集合"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 7,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_008",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [
+              {
+                "mention": "餐区",
+                "location_id": "dining_area_top_center"
+              },
+              {
+                "mention": "客厅",
+                "location_id": "living_room_bottom_center"
+              },
+              {
+                "mention": "下方阳台",
+                "location_id": "balcony_bottom"
+              }
+            ],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "balcony_bottom",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_dining_area_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "dining_area_top_center",
+                "sampled_at_seconds": 0,
+                "summary": "上部餐区的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "balcony_bottom"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_balcony_bottom_overview"
+                },
+                "query": {
+                  "question": "视野里有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "balcony_bottom",
+                "sampled_at_seconds": 0,
+                "summary": "下方阳台的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "ASK",
+              "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "dining_area_top_center",
+                  "balcony_bottom"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "两处人数一样且不为零，请问我去哪一处播报“请到客厅集合”？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "dining_area_top_center",
+                    "balcony_bottom"
+                  ]
+                },
+                "raw_text": "下方阳台。",
+                "raw_turns": [
+                  "下方阳台。"
+                ],
+                "value": "balcony_bottom"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "请到客厅集合"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "请到客厅集合"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "balcony_bottom",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "balcony_bottom",
+      "motion_status": "stopped"
+    },
+    "context_revision": 8,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

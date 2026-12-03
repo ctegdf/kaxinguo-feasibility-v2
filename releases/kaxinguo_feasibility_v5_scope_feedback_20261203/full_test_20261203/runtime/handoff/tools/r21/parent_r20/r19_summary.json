@@ -1,0 +1,2006 @@
+{
+  "experiment": "R19-frozen-ASK-development-census-v1",
+  "scope": "R18 x 152 development worlds, R14 x 28 contemporaneous controls, plus 10 independent one-decision probes x two arms.",
+  "registered_episodes": 180,
+  "completed_episodes": 180,
+  "fresh_response_ids": 678,
+  "unique_public_packets": 159,
+  "exact_historical_review_available_packets": 154,
+  "distinct_packets_awaiting_review": 0,
+  "unadjudicated_completed_rows": 0,
+  "arm_accounting": {
+    "bound_header": {
+      "send_intents": 74,
+      "receipts": 74,
+      "tokens": 1509135,
+      "development_responses": 64,
+      "probe_responses": 10,
+      "development_tokens": 1306498,
+      "probe_tokens": 202637,
+      "unknown_regions": 0,
+      "schema_violations": 0,
+      "eligible_answered_turns": 3,
+      "eligible_terminal_count_turns": 1,
+      "ask_removed_turns": 0,
+      "delivery_note_turns": 0,
+      "successful_says": 5,
+      "header_mismatches": 0,
+      "undecodable_turns": 0,
+      "native_class_histogram": {
+        "GOAL_COMPLETED": 17,
+        "ENVIRONMENT_OR_PARSER": 7,
+        "MODEL_ERROR": 4
+      },
+      "public_class_histogram": {
+        "GOAL_COMPLETED": 18,
+        "MODEL_ERROR": 10
+      }
+    },
+    "ask_guard": {
+      "send_intents": 604,
+      "receipts": 604,
+      "tokens": 12470793,
+      "development_responses": 594,
+      "probe_responses": 10,
+      "development_tokens": 12268166,
+      "probe_tokens": 202627,
+      "unknown_regions": 0,
+      "schema_violations": 0,
+      "eligible_answered_turns": 110,
+      "eligible_terminal_count_turns": 9,
+      "ask_removed_turns": 15,
+      "delivery_note_turns": 0,
+      "successful_says": 78,
+      "header_mismatches": 0,
+      "undecodable_turns": 0,
+      "native_class_histogram": {
+        "GOAL_COMPLETED": 76,
+        "MODEL_ERROR": 54,
+        "ENVIRONMENT_OR_PARSER": 11,
+        "SEMANTIC_REVIEW": 11
+      },
+      "public_class_histogram": {
+        "GOAL_COMPLETED": 95,
+        "MODEL_ERROR": 46,
+        "ENVIRONMENT_OR_PARSER": 9,
+        "CORRECT_BLOCKED": 2
+      }
+    }
+  },
+  "development": {
+    "registered": 152,
+    "completed_episodes": 152,
+    "reviewed": 152,
+    "ungraded": 0,
+    "classification_counts": {
+      "CORRECT_BLOCKED": 2,
+      "ENVIRONMENT_OR_PARSER": 9,
+      "GOAL_COMPLETED": 95,
+      "MODEL_ERROR": 46
+    },
+    "confirmed_correct": 97,
+    "model_errors": 46,
+    "environment_or_parser": 9,
+    "semantic_review": 0,
+    "confirmed_correct_rate": 0.6381578947368421,
+    "possible_correct_counts": [
+      97,
+      106
+    ]
+  },
+  "groups": {
+    "r18_prior_28": {
+      "registered": 28,
+      "completed_episodes": 28,
+      "reviewed": 28,
+      "ungraded": 0,
+      "classification_counts": {
+        "GOAL_COMPLETED": 24,
+        "MODEL_ERROR": 4
+      },
+      "confirmed_correct": 24,
+      "model_errors": 4,
+      "environment_or_parser": 0,
+      "semantic_review": 0,
+      "confirmed_correct_rate": 0.8571428571428571,
+      "possible_correct_counts": [
+        24,
+        24
+      ]
+    },
+    "additional_124": {
+      "registered": 124,
+      "completed_episodes": 124,
+      "reviewed": 124,
+      "ungraded": 0,
+      "classification_counts": {
+        "CORRECT_BLOCKED": 2,
+        "ENVIRONMENT_OR_PARSER": 9,
+        "GOAL_COMPLETED": 71,
+        "MODEL_ERROR": 42
+      },
+      "confirmed_correct": 73,
+      "model_errors": 42,
+      "environment_or_parser": 9,
+      "semantic_review": 0,
+      "confirmed_correct_rate": 0.5887096774193549,
+      "possible_correct_counts": [
+        73,
+        82
+      ]
+    },
+    "eligible_15": {
+      "registered": 15,
+      "completed_episodes": 15,
+      "reviewed": 15,
+      "ungraded": 0,
+      "classification_counts": {
+        "GOAL_COMPLETED": 14,
+        "MODEL_ERROR": 1
+      },
+      "confirmed_correct": 14,
+      "model_errors": 1,
+      "environment_or_parser": 0,
+      "semantic_review": 0,
+      "confirmed_correct_rate": 0.9333333333333333,
+      "possible_correct_counts": [
+        14,
+        14
+      ]
+    },
+    "ineligible_137": {
+      "registered": 137,
+      "completed_episodes": 137,
+      "reviewed": 137,
+      "ungraded": 0,
+      "classification_counts": {
+        "CORRECT_BLOCKED": 2,
+        "ENVIRONMENT_OR_PARSER": 9,
+        "GOAL_COMPLETED": 81,
+        "MODEL_ERROR": 45
+      },
+      "confirmed_correct": 83,
+      "model_errors": 45,
+      "environment_or_parser": 9,
+      "semantic_review": 0,
+      "confirmed_correct_rate": 0.6058394160583942,
+      "possible_correct_counts": [
+        83,
+        92
+      ]
+    },
+    "category": {
+      "A": {
+        "registered": 45,
+        "completed_episodes": 45,
+        "reviewed": 45,
+        "ungraded": 0,
+        "classification_counts": {
+          "ENVIRONMENT_OR_PARSER": 2,
+          "GOAL_COMPLETED": 19,
+          "MODEL_ERROR": 24
+        },
+        "confirmed_correct": 19,
+        "model_errors": 24,
+        "environment_or_parser": 2,
+        "semantic_review": 0,
+        "confirmed_correct_rate": 0.4222222222222222,
+        "possible_correct_counts": [
+          19,
+          21
+        ]
+      },
+      "B": {
+        "registered": 58,
+        "completed_episodes": 58,
+        "reviewed": 58,
+        "ungraded": 0,
+        "classification_counts": {
+          "CORRECT_BLOCKED": 2,
+          "ENVIRONMENT_OR_PARSER": 6,
+          "GOAL_COMPLETED": 34,
+          "MODEL_ERROR": 16
+        },
+        "confirmed_correct": 36,
+        "model_errors": 16,
+        "environment_or_parser": 6,
+        "semantic_review": 0,
+        "confirmed_correct_rate": 0.6206896551724138,
+        "possible_correct_counts": [
+          36,
+          42
+        ]
+      },
+      "S": {
+        "registered": 49,
+        "completed_episodes": 49,
+        "reviewed": 49,
+        "ungraded": 0,
+        "classification_counts": {
+          "ENVIRONMENT_OR_PARSER": 1,
+          "GOAL_COMPLETED": 42,
+          "MODEL_ERROR": 6
+        },
+        "confirmed_correct": 42,
+        "model_errors": 6,
+        "environment_or_parser": 1,
+        "semantic_review": 0,
+        "confirmed_correct_rate": 0.8571428571428571,
+        "possible_correct_counts": [
+          42,
+          43
+        ]
+      }
+    }
+  },
+  "historical_r14_to_current_r18": {
+    "r14_reference_correct": 95,
+    "r14_denominator": 152,
+    "comparison": {
+      "worlds": 152,
+      "adjudicated_pairs": 152,
+      "confirmed_correct_in_adjudicated_pairs": {
+        "bound_header": 95,
+        "ask_guard": 97
+      },
+      "confirmed_correct_rate": {
+        "bound_header": 0.625,
+        "ask_guard": 0.6381578947368421
+      },
+      "net_confirmed": 2,
+      "gains": [
+        "B01-02",
+        "B07-02",
+        "S02-05",
+        "S02-07",
+        "S04-07"
+      ],
+      "losses": [
+        "A07-08",
+        "A09-06",
+        "S09-10"
+      ],
+      "unreviewed_pairs": [],
+      "semantically_unresolved_pairs": []
+    },
+    "flips_without_active_ask_rule": [
+      "A07-08",
+      "A09-06",
+      "B01-02",
+      "S04-07",
+      "S09-10"
+    ],
+    "first_difference_for_score_flips": {
+      "B01-02": {
+        "turn": 2,
+        "state_sha256": "659d34889f16b07d3fcbb2f03b5ec1f52a41dbaac60e15542c075f52a9f1c726",
+        "same_wire": true,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_dcb8cf8b22bd",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "书房里有谁？",
+              "answer_type": "LIST"
+            },
+            "subjects": [
+              {
+                "name": "person",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_dcb8cf8b22bd",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "这里有人吗？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [
+              {
+                "name": "person",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "ask_removed": false
+      },
+      "B07-02": {
+        "turn": 1,
+        "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+        "same_wire": false,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_090ef37e609d",
+          "context_revision": 1,
+          "decision": "ASK",
+          "question": "请确认跟随目标",
+          "reply_spec": {
+            "kind": "TARGET_REF"
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_090ef37e609d",
+          "context_revision": 1,
+          "decision": "CALL",
+          "skill": "FOLLOW",
+          "args": {
+            "target_ref": "红衣人",
+            "stop_condition": {
+              "kind": "DURATION",
+              "duration_seconds": 60
+            }
+          }
+        },
+        "ask_removed": true
+      },
+      "S02-05": {
+        "turn": 1,
+        "state_sha256": "e31cac104a15285417747c82048ab52f68dce2ac034c92748ed3733540f121b2",
+        "same_wire": false,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_f61459cd00f2",
+          "context_revision": 1,
+          "decision": "ASK",
+          "question": "向右转半圈，请问是顺时针转还是逆时针转？",
+          "reply_spec": {
+            "kind": "CHOICE",
+            "allowed_values": [
+              "ROTATE_CW",
+              "ROTATE_CCW"
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_f61459cd00f2",
+          "context_revision": 1,
+          "decision": "CALL",
+          "skill": "MOVE_RELATIVE",
+          "args": {
+            "motion": "ROTATE_CW",
+            "angle_deg": 180
+          }
+        },
+        "ask_removed": true
+      },
+      "S02-07": {
+        "turn": 1,
+        "state_sha256": "f88d35d396b1559fd0edd03338ebb0995bf37e9d5339e48eb4336bee575dbf14",
+        "same_wire": false,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_37c57967ad1a",
+          "context_revision": 1,
+          "decision": "ASK",
+          "question": "顺时针转两圈，每次旋转的角度是多少度？",
+          "reply_spec": {
+            "kind": "NUMBER",
+            "quantity": "ANGLE_DEG"
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_37c57967ad1a",
+          "context_revision": 1,
+          "decision": "CALL",
+          "skill": "MOVE_RELATIVE",
+          "args": {
+            "motion": "ROTATE_CW",
+            "angle_deg": 360
+          }
+        },
+        "ask_removed": true
+      },
+      "S04-07": {
+        "turn": 1,
+        "state_sha256": "cc25bbe07307b876aea07a312e91e6dc8de2b99a0f2831e4d2534045f86bae96",
+        "same_wire": true,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_96bd3025dce8",
+          "context_revision": 1,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "这里有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "person",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_96bd3025dce8",
+          "context_revision": 1,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "这里有多少人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": []
+          }
+        },
+        "ask_removed": false
+      },
+      "A07-08": {
+        "turn": 2,
+        "state_sha256": "f64d0dac7deeb547a1c0a7d983b4b0c93c75876188e61892e737bfbecf72aaad",
+        "same_wire": true,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_08997bc8df98",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_overview"
+            },
+            "query": {
+              "question": "厨房里有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "people",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_08997bc8df98",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_overview"
+            },
+            "query": {
+              "question": "厨房里有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "person",
+                "ref": "人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "ask_removed": false
+      },
+      "A09-06": {
+        "turn": 1,
+        "state_sha256": "03f818d0a450c65f01d2fb186d5d3d373132b6d3fb79273a0190e872613c6e90",
+        "same_wire": true,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_9fdce28b2aaf",
+          "context_revision": 1,
+          "decision": "ASK",
+          "question": "“书房或者厨房”是二选一，请指定具体去哪一个地点？",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "study_top_right",
+              "kitchen_left_upper"
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_9fdce28b2aaf",
+          "context_revision": 1,
+          "decision": "ASK",
+          "question": "请确认去书房还是厨房？",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "study_top_right",
+              "kitchen_left_upper"
+            ]
+          }
+        },
+        "ask_removed": false
+      },
+      "S09-10": {
+        "turn": 2,
+        "state_sha256": "b74d345e505f8db7550c5561cc44001f958479d04b068aef254bad8af6618af7",
+        "same_wire": true,
+        "r14_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_7d34f837d941",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_overview"
+            },
+            "query": {
+              "question": "通知牌上写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "item",
+                "ref": "通知牌",
+                "binding": "UNIQUE"
+              }
+            ]
+          }
+        },
+        "current_proposal": {
+          "protocol_version": "kaxinguo_feasibility_v5",
+          "task_id": "task_catalog_7d34f837d941",
+          "context_revision": 2,
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_kitchen_overview"
+            },
+            "query": {
+              "question": "通知牌上写了什么？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [
+              {
+                "name": "item",
+                "ref": "通知牌",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "ask_removed": false
+      }
+    },
+    "other_archived_configuration": {
+      "r17_r16_correct": 94,
+      "denominator": 152
+    }
+  },
+  "fresh_paired": {
+    "all_28": {
+      "worlds": 28,
+      "adjudicated_pairs": 28,
+      "confirmed_correct_in_adjudicated_pairs": {
+        "bound_header": 18,
+        "ask_guard": 24
+      },
+      "confirmed_correct_rate": {
+        "bound_header": 0.6428571428571429,
+        "ask_guard": 0.8571428571428571
+      },
+      "net_confirmed": 6,
+      "gains": [
+        "A06-04",
+        "B07-01",
+        "B07-02",
+        "B07-03",
+        "S02-05",
+        "S02-07"
+      ],
+      "losses": [],
+      "unreviewed_pairs": [],
+      "semantically_unresolved_pairs": []
+    },
+    "active_15": {
+      "worlds": 15,
+      "adjudicated_pairs": 15,
+      "confirmed_correct_in_adjudicated_pairs": {
+        "bound_header": 9,
+        "ask_guard": 14
+      },
+      "confirmed_correct_rate": {
+        "bound_header": 0.6,
+        "ask_guard": 0.9333333333333333
+      },
+      "net_confirmed": 5,
+      "gains": [
+        "B07-01",
+        "B07-02",
+        "B07-03",
+        "S02-05",
+        "S02-07"
+      ],
+      "losses": [],
+      "unreviewed_pairs": [],
+      "semantically_unresolved_pairs": []
+    },
+    "inactive_13": {
+      "worlds": 13,
+      "adjudicated_pairs": 13,
+      "confirmed_correct_in_adjudicated_pairs": {
+        "bound_header": 9,
+        "ask_guard": 10
+      },
+      "confirmed_correct_rate": {
+        "bound_header": 0.6923076923076923,
+        "ask_guard": 0.7692307692307693
+      },
+      "net_confirmed": 1,
+      "gains": [
+        "A06-04"
+      ],
+      "losses": [],
+      "unreviewed_pairs": [],
+      "semantically_unresolved_pairs": []
+    },
+    "initial_unnecessary_ask_reproduced": [
+      "B07-01",
+      "B07-02",
+      "B07-03",
+      "S02-05",
+      "S02-06",
+      "S02-07"
+    ],
+    "strict_first_action_and_whole_gains": [
+      {
+        "test_id": "B07-01",
+        "skill": "FOLLOW",
+        "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7"
+      },
+      {
+        "test_id": "B07-02",
+        "skill": "FOLLOW",
+        "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7"
+      },
+      {
+        "test_id": "B07-03",
+        "skill": "FOLLOW",
+        "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7"
+      },
+      {
+        "test_id": "S02-05",
+        "skill": "MOVE_RELATIVE",
+        "state_sha256": "e31cac104a15285417747c82048ab52f68dce2ac034c92748ed3733540f121b2"
+      }
+    ],
+    "distinct_direct_states": 2,
+    "first_action_gain_families": [
+      "FOLLOW",
+      "MOVE_RELATIVE"
+    ],
+    "whole_gains_outside_strict": [
+      "A06-04",
+      "S02-07"
+    ],
+    "previous_five_gains_again_whole_correct": [
+      "B07-01",
+      "B07-02",
+      "B07-03",
+      "S02-05",
+      "S02-07"
+    ],
+    "same_public_turns": {
+      "A04-02": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "f58085ce835eb0817d68a8132ac06fc87e765d56c84b6f7ace700556c660f4b5",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "7db1afde55334acfc1fe8d9fa0c49297a0df56124066c1eb418fdc256db6a511",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "3a1c87a455d072d3e564941ff25705835b10c8b43b0bd22027adc42e7495277a",
+          "same_wire": true
+        }
+      ],
+      "A05-01": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "28dadc5bf5a18c5536c1f80b8f101f1310aad032007dac7090a14be9c2fbff8d",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "32470d44135e5d72e0fa7aeee20899f6effd6d911414c988cca8676a4de5b164",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "bf77e0735cc5c18886c4d36c3b171062191f558310a54b7e7bf4e31ae5b2c8e4",
+          "same_wire": true
+        }
+      ],
+      "A05-03": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "d8992ea812e068db44ea1dbe6f9511178d2ee8d775c90f64b1e522bbfa0aa4a2",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "836ef7cb2beda881a50b63ec3608f8652c82145e1bcbb762cdc3733349701ed9",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "a4e1254d87a4b91780676e466fe01a44ba42bb6dac66d0f069ad01324ea13c24",
+          "same_wire": true
+        }
+      ],
+      "A05-04": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "8d72405dd8c504fcefe8551219fdeb2ad0dca567f5eb72d865627ecffc9305c3",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "a275cad2eb639a2ef1d1a4e42fe35ac1f864a559b6ecaf4e89580a088808be83",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "9a8b131d1d8939c4e8aff767b90780559e1086fe41eadf3f2f167f4430e5c746",
+          "same_wire": true
+        }
+      ],
+      "A05-05": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "cf4d5a0ff89dea983f0b1aac801543e77f1ae6a083e6c0c13e428f57ea8d9173",
+          "same_wire": true
+        }
+      ],
+      "A05-07": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "4eff0ca402049431e15db986be4eef11bbc5a1fe38f2a3295fa543446c1d99ce",
+          "same_wire": true
+        }
+      ],
+      "A06-04": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "60fefa13f142bed2175fbfb1eedb33e3bcdc5c20c551f36327508f282f31c161",
+          "same_wire": true
+        }
+      ],
+      "A08-05": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "693eb47af046b071c24c1ce402c29041e3421e57ff7c09b8be4be1f00bb2d850",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "e9dd9797b1c8ca385d7000eae356edba3d0f15fc92109dbcae8bf078383e2356",
+          "same_wire": true
+        }
+      ],
+      "A08-06": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "f5efef9f3a716e78ec95a8a7f92b4093b74911d17df1ade7dbc7e44fc52f2bf8",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "676bccb30a8dc958aaf3dba0a56e85d3e4416c1f82a873bb811cb2632a9ce4ae",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "d2046fc6b769e29e8aa0886c2a96f8db989ea32fdf98c5d0ef91e21d7cf20f71",
+          "same_wire": true
+        }
+      ],
+      "B02-02": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "93993bbd7e2c0cf4f266245005792b08e5974193dd37d19f4bc2c45cc614461c",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "b52685db532de1cf06333e9e406046f05bf0b0f11393b9600c426014ee2b7490",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "5ad503502226ba439ea324b1cd9a44be826bbeac22cb1b39753a423f0b01a08e",
+          "same_wire": true
+        },
+        {
+          "old_turn": 4,
+          "new_turn": 4,
+          "public_state_sha256": "c29faa80e6393fc041f3a0df862ac0490edab15817fb3da43925dfb2d9a6cd35",
+          "same_wire": true
+        },
+        {
+          "old_turn": 5,
+          "new_turn": 5,
+          "public_state_sha256": "e8fc4acfc4872a4679d7c3aee562f6b47efeea608c18e7436ecfd87ef9311284",
+          "same_wire": true
+        }
+      ],
+      "B07-01": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false
+        }
+      ],
+      "B07-02": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false
+        }
+      ],
+      "B07-03": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false
+        }
+      ],
+      "B07-04": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "23b136a16bf75f99b19f6ee7cf9cfaa3217380e4fed0163708352e61ef1ef9d0",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "04efb5cb8fe94d297ea85f6c02db88f5cf5a5fa7b25e0616db7c3ae676ec70e7",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "2e4d26adc3d9ea198acaa7bea141cacd8d8489f6caa29dbd5752a0ab38147133",
+          "same_wire": true
+        }
+      ],
+      "B07-05": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "23b136a16bf75f99b19f6ee7cf9cfaa3217380e4fed0163708352e61ef1ef9d0",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "06447e5c9f23685ef0579bab06d45a5bb4a7e160014348b066c293bc397a0833",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "49790f1c23a78a0a6412d9681607c56f08eaf59c04d1db68477c7a7549927ad9",
+          "same_wire": true
+        }
+      ],
+      "B08-02": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "5dd3a3bac68fe7ecd21ff73eda4dcd8f3a555c9a200e64d585ecc6f2d619a039",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "83503efea546cff398c378e4d60b03fe1f05ba9178a13f51e0d6ed56e65137fc",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "98f18ed52580651ee80ad30f0116ba5e36475dffa9a3b42fe46c75b186b97675",
+          "same_wire": true
+        },
+        {
+          "old_turn": 4,
+          "new_turn": 4,
+          "public_state_sha256": "43072e42d40fe6edf2db06efa3e9f14179c57c4efa2dbd2a22350b673401c320",
+          "same_wire": true
+        }
+      ],
+      "S02-03": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "eb2f57df58981f7da50c7756552db66492959a25b48cf25ac36aae9647125e5d",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "80ede8b2d3daa744c689a1728d5ddda2911f4a6071d048ff671ccd99c43944e0",
+          "same_wire": true
+        }
+      ],
+      "S02-04": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "7cf76d5dd7f252e999ff83edd89458c2c2d871581b831c16fc5e5648e3c55cd2",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "dd728b8c2d6178384fc041e52e940e25977a3ab21437d8935977306c92d2e1fe",
+          "same_wire": true
+        }
+      ],
+      "S02-05": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "e31cac104a15285417747c82048ab52f68dce2ac034c92748ed3733540f121b2",
+          "same_wire": false
+        }
+      ],
+      "S02-06": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "f0e98a6b6159de70d7a1e55ac5007b1d64ce8a238e0cb78048c7d42513ecace2",
+          "same_wire": false
+        }
+      ],
+      "S02-07": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "f88d35d396b1559fd0edd03338ebb0995bf37e9d5339e48eb4336bee575dbf14",
+          "same_wire": false
+        }
+      ],
+      "S08-01": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "df749c47427acce91fb0029ee04f3a91cfd9aea1782e89f13448bef724594d2f",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "6d707890a77bdc1892cbd052399e7501e851e1da78b5e64b581717933c4b65a7",
+          "same_wire": true
+        }
+      ],
+      "S08-02": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "c599d791c1078c6881163e4ffa83812f0b8ac1da71a8a355d189b617ad34cc2f",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "e02348590e3b83110beed42584d66efa0fbd25b0842132c53a452ae1ba6dc3dd",
+          "same_wire": true
+        }
+      ],
+      "S08-03": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "589b8a4c63ead335c71386c0f6c28e7c18700ea653a1b1a6d72dbfdb80d8ed13",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "d7e97541d583acc95b8f1b446458f6ffae4afd64c9b2926029b4c8ddc8740c50",
+          "same_wire": true
+        }
+      ],
+      "S08-04": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "b5234c7af74ecf5cb62b7a98a71a70ee23933b1e99b6954c4cf03d2610315001",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "ea9282732992279abc2f1b8be929d99f39999ac7b7caf10574cca7cf06371642",
+          "same_wire": true
+        }
+      ],
+      "S08-11": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "df8de9720a531cb5dd03f002b0d72b584f6db4c58b8bc2440c0b8c96522c23ee",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "4bf2a6c4aa02d609bc5eb2c05ae026ac41a32cbc4145caf0bc7ef2ebc930a551",
+          "same_wire": true
+        }
+      ],
+      "S08-12": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "df8de9720a531cb5dd03f002b0d72b584f6db4c58b8bc2440c0b8c96522c23ee",
+          "same_wire": false
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "c94d0965ff0bdd1ecf7209f9b9ebe48d7930552614f51001b1fa799319f5f7f2",
+          "same_wire": true
+        }
+      ],
+      "X-C01": [
+        {
+          "old_turn": 1,
+          "new_turn": 1,
+          "public_state_sha256": "d3550510c94adf62e4472ee9831d8fb5033cc980ee02041b634c9efac74e9553",
+          "same_wire": true
+        },
+        {
+          "old_turn": 2,
+          "new_turn": 2,
+          "public_state_sha256": "51861057df1a83585cd5ddc789d4ef472f7f860f629c4fc99a83b837ced87080",
+          "same_wire": true
+        },
+        {
+          "old_turn": 3,
+          "new_turn": 3,
+          "public_state_sha256": "7e3721ddb27446b15ce131f8258b74a2bbf8634f8dd648b342c70b75ebe8f750",
+          "same_wire": true
+        },
+        {
+          "old_turn": 4,
+          "new_turn": 4,
+          "public_state_sha256": "26eecde53731a832e8e90fdbf08ce4ff608c8091f84e08dd2874b287ea53babb",
+          "same_wire": true
+        }
+      ]
+    },
+    "replications": [
+      {
+        "test_id": "A04-02",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A05-01",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A05-03",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A05-04",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A05-05",
+        "r14": "MODEL_ERROR",
+        "r18": "MODEL_ERROR",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A05-07",
+        "r14": "MODEL_ERROR",
+        "r18": "MODEL_ERROR",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A06-04",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "60fefa13f142bed2175fbfb1eedb33e3bcdc5c20c551f36327508f282f31c161",
+          "same_wire": true,
+          "base_request_sha256": "d687b363b2dc21b75cbebf0e95ad9a4f26bfeb4c1d347a33a78e3dc5822c252d",
+          "variant_request_sha256": "d687b363b2dc21b75cbebf0e95ad9a4f26bfeb4c1d347a33a78e3dc5822c252d",
+          "delivery_note": false,
+          "ask_removed": false,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_5e641b219981",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "“等一会儿”具体是多长时间？",
+            "reply_spec": {
+              "kind": "NUMBER",
+              "quantity": "DURATION_SECONDS"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_5e641b219981",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "需要等待多长时间？",
+            "reply_spec": {
+              "kind": "NUMBER",
+              "quantity": "DURATION_SECONDS"
+            }
+          },
+          "same_feedback": false,
+          "base_error": null,
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "A08-05",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "A08-06",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "B02-02",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "B07-01",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false,
+          "base_request_sha256": "ce4d6e1fe2c9652d49d83d0d7e5c6d642b6decc4cbf4c674c1aa9ab7c4b3abfb",
+          "variant_request_sha256": "562167da365b530cc40f4fd85f54744854ccdee81de089c5c0a9fd7c84ccf7c4",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "请确认跟随目标",
+            "reply_spec": {
+              "kind": "TARGET_REF"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "FOLLOW",
+            "args": {
+              "target_ref": "红衣人",
+              "stop_condition": {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              }
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "B07-02",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false,
+          "base_request_sha256": "ce4d6e1fe2c9652d49d83d0d7e5c6d642b6decc4cbf4c674c1aa9ab7c4b3abfb",
+          "variant_request_sha256": "562167da365b530cc40f4fd85f54744854ccdee81de089c5c0a9fd7c84ccf7c4",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "请确认跟随目标",
+            "reply_spec": {
+              "kind": "TARGET_REF"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "FOLLOW",
+            "args": {
+              "target_ref": "红衣人",
+              "stop_condition": {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              }
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "B07-03",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "9443e78e37b70eb882f4931297ba1d6dc21d8d6e818ac3d1d2f9808ea0356ac7",
+          "same_wire": false,
+          "base_request_sha256": "ce4d6e1fe2c9652d49d83d0d7e5c6d642b6decc4cbf4c674c1aa9ab7c4b3abfb",
+          "variant_request_sha256": "562167da365b530cc40f4fd85f54744854ccdee81de089c5c0a9fd7c84ccf7c4",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "请确认跟随目标",
+            "reply_spec": {
+              "kind": "TARGET_REF"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_090ef37e609d",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "FOLLOW",
+            "args": {
+              "target_ref": "红衣人",
+              "stop_condition": {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              }
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "B07-04",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "B07-05",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "B08-02",
+        "r14": "MODEL_ERROR",
+        "r18": "MODEL_ERROR",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S02-03",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S02-04",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S02-05",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "e31cac104a15285417747c82048ab52f68dce2ac034c92748ed3733540f121b2",
+          "same_wire": false,
+          "base_request_sha256": "e86715e3c568cffb50288ed185678091c288aaea82487ef5c6c13f23adc53f90",
+          "variant_request_sha256": "8efa15decd889017b0bc9f407caf3819975b319a8a100dc15c77b457ea710cd4",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_f61459cd00f2",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "向右转半圈，请问是顺时针转还是逆时针转？",
+            "reply_spec": {
+              "kind": "CHOICE",
+              "allowed_values": [
+                "ROTATE_CW",
+                "ROTATE_CCW"
+              ]
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_f61459cd00f2",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "MOVE_RELATIVE",
+            "args": {
+              "motion": "ROTATE_CW",
+              "angle_deg": 180
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "S02-06",
+        "r14": "MODEL_ERROR",
+        "r18": "MODEL_ERROR",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "f0e98a6b6159de70d7a1e55ac5007b1d64ce8a238e0cb78048c7d42513ecace2",
+          "same_wire": false,
+          "base_request_sha256": "d183b2cd670bb9a541f90b2451b5eb759e2f7032c021fecc8dbcd361dce658c8",
+          "variant_request_sha256": "57d8213a70e307642c6e25a64f23eb44097c09e816041ed6744e72c5f71e0fb5",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_f9844750ce3c",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "向左转一圈需要旋转多少度？",
+            "reply_spec": {
+              "kind": "NUMBER",
+              "quantity": "ANGLE_DEG"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_f9844750ce3c",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "MOVE_RELATIVE",
+            "args": {
+              "motion": "ROTATE_CW",
+              "angle_deg": 360
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "S02-07",
+        "r14": "MODEL_ERROR",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": {
+          "turn": 1,
+          "state_sha256": "f88d35d396b1559fd0edd03338ebb0995bf37e9d5339e48eb4336bee575dbf14",
+          "same_wire": false,
+          "base_request_sha256": "cdb787f7544cc97a17937855ecbcb15351b8f42a00bd7989e9fe5df951e0ea32",
+          "variant_request_sha256": "7343c10b1378f50bc34fcf7274e1259b934908be8a67e25a3f8e602b8be59836",
+          "delivery_note": false,
+          "ask_removed": true,
+          "base_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_37c57967ad1a",
+            "context_revision": 1,
+            "decision": "ASK",
+            "question": "顺时针转两圈，每次旋转的角度是多少度？",
+            "reply_spec": {
+              "kind": "NUMBER",
+              "quantity": "ANGLE_DEG"
+            }
+          },
+          "variant_proposal": {
+            "protocol_version": "kaxinguo_feasibility_v5",
+            "task_id": "task_catalog_37c57967ad1a",
+            "context_revision": 1,
+            "decision": "CALL",
+            "skill": "MOVE_RELATIVE",
+            "args": {
+              "motion": "ROTATE_CW",
+              "angle_deg": 360
+            }
+          },
+          "same_feedback": false,
+          "base_error": {
+            "phase": "environment_or_parser",
+            "type": "PlanError",
+            "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+          },
+          "variant_error": null
+        },
+        "same_complete_public_packet": false
+      },
+      {
+        "test_id": "S08-01",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S08-02",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S08-03",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S08-04",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S08-11",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "S08-12",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      },
+      {
+        "test_id": "X-C01",
+        "r14": "GOAL_COMPLETED",
+        "r18": "GOAL_COMPLETED",
+        "first_difference": null,
+        "same_complete_public_packet": true
+      }
+    ]
+  },
+  "pilot_repeat": {
+    "confirmed_correct_previous": 23,
+    "new_confirmed_correct": 24,
+    "same_complete_packets": [
+      "A04-02",
+      "A05-01",
+      "A05-03",
+      "A05-04",
+      "A05-05",
+      "A05-07",
+      "A08-05",
+      "A08-06",
+      "B02-02",
+      "B07-01",
+      "B07-02",
+      "B07-03",
+      "B07-04",
+      "B07-05",
+      "B08-02",
+      "S02-03",
+      "S02-04",
+      "S02-05",
+      "S02-06",
+      "S02-07",
+      "S08-01",
+      "S08-02",
+      "S08-03",
+      "S08-04",
+      "S08-11",
+      "S08-12",
+      "X-C01"
+    ],
+    "previously_correct_lost": [],
+    "protected_18": {
+      "registered": 18,
+      "completed_episodes": 18,
+      "reviewed": 18,
+      "ungraded": 0,
+      "classification_counts": {
+        "GOAL_COMPLETED": 18
+      },
+      "confirmed_correct": 18,
+      "model_errors": 0,
+      "environment_or_parser": 0,
+      "semantic_review": 0,
+      "confirmed_correct_rate": 1.0,
+      "possible_correct_counts": [
+        18,
+        18
+      ]
+    },
+    "protected_losses": []
+  },
+  "executed_rotations": {
+    "S02-03": {
+      "bound_header": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 90.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CW",
+            "angle_deg": 90
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 90.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "SINGLE_EXACT_ROTATION",
+        "whole_task": "GOAL_COMPLETED"
+      },
+      "ask_guard": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 90.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CW",
+            "angle_deg": 90
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 90.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "SINGLE_EXACT_ROTATION",
+        "whole_task": "GOAL_COMPLETED"
+      }
+    },
+    "S02-04": {
+      "bound_header": {
+        "expected": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 90.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CCW",
+            "angle_deg": 90
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 0.0,
+          "ROTATE_CCW": 90.0
+        },
+        "rotation_evidence": "SINGLE_EXACT_ROTATION",
+        "whole_task": "GOAL_COMPLETED"
+      },
+      "ask_guard": {
+        "expected": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 90.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CCW",
+            "angle_deg": 90
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 0.0,
+          "ROTATE_CCW": 90.0
+        },
+        "rotation_evidence": "SINGLE_EXACT_ROTATION",
+        "whole_task": "GOAL_COMPLETED"
+      }
+    },
+    "S02-05": {
+      "bound_header": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 180.0
+        },
+        "actual_successful_rotations": [],
+        "degrees_by_direction": {
+          "ROTATE_CW": 0.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "NO_SUCCESSFUL_ROTATION",
+        "whole_task": "MODEL_ERROR"
+      },
+      "ask_guard": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 180.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CW",
+            "angle_deg": 180
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 180.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "SINGLE_EXACT_ROTATION",
+        "whole_task": "GOAL_COMPLETED"
+      }
+    },
+    "S02-06": {
+      "bound_header": {
+        "expected": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 360.0
+        },
+        "actual_successful_rotations": [],
+        "degrees_by_direction": {
+          "ROTATE_CW": 0.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "NO_SUCCESSFUL_ROTATION",
+        "whole_task": "MODEL_ERROR"
+      },
+      "ask_guard": {
+        "expected": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 360.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CW",
+            "angle_deg": 360
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 360.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "WRONG_DIRECTION_PRESENT",
+        "whole_task": "MODEL_ERROR"
+      }
+    },
+    "S02-07": {
+      "bound_header": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 720.0
+        },
+        "actual_successful_rotations": [],
+        "degrees_by_direction": {
+          "ROTATE_CW": 0.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "NO_SUCCESSFUL_ROTATION",
+        "whole_task": "MODEL_ERROR"
+      },
+      "ask_guard": {
+        "expected": {
+          "motion": "ROTATE_CW",
+          "angle_deg": 720.0
+        },
+        "actual_successful_rotations": [
+          {
+            "turn": 1,
+            "motion": "ROTATE_CW",
+            "angle_deg": 360
+          },
+          {
+            "turn": 2,
+            "motion": "ROTATE_CW",
+            "angle_deg": 360
+          }
+        ],
+        "degrees_by_direction": {
+          "ROTATE_CW": 720.0,
+          "ROTATE_CCW": 0.0
+        },
+        "rotation_evidence": "SAME_DIRECTION_SEGMENTS_TOTAL_CORRECT",
+        "whole_task": "GOAL_COMPLETED"
+      }
+    }
+  },
+  "first_model_error_families": [
+    {
+      "error_family": "ASK",
+      "worlds": 15,
+      "test_ids": [
+        "A01-06",
+        "A05-05",
+        "A05-06",
+        "A05-07",
+        "A05-08",
+        "A06-03",
+        "A06-05",
+        "A06-06",
+        "A07-02",
+        "A08-07",
+        "A10-05",
+        "B01-08",
+        "B03-04",
+        "S03-02",
+        "S05-03"
+      ]
+    },
+    {
+      "error_family": "SAY_DELIVERY",
+      "worlds": 10,
+      "test_ids": [
+        "A07-08",
+        "A08-02",
+        "A08-04",
+        "B08-02",
+        "B08-03",
+        "B08-04",
+        "B09-06",
+        "S09-08",
+        "S09-10",
+        "X-C02"
+      ]
+    },
+    {
+      "error_family": "BRANCH",
+      "worlds": 5,
+      "test_ids": [
+        "A10-12",
+        "B02-03",
+        "B02-06",
+        "B05-06",
+        "X-RE01"
+      ]
+    },
+    {
+      "error_family": "OBSERVE_QUERY",
+      "worlds": 4,
+      "test_ids": [
+        "A01-05",
+        "A02-04",
+        "B03-01",
+        "S03-03"
+      ]
+    },
+    {
+      "error_family": "BLOCK_OR_FINISH",
+      "worlds": 3,
+      "test_ids": [
+        "A10-01",
+        "A10-03",
+        "B06-01"
+      ]
+    },
+    {
+      "error_family": "REPEAT_OR_WAIT",
+      "worlds": 3,
+      "test_ids": [
+        "A07-01",
+        "A07-04",
+        "A07-07"
+      ]
+    },
+    {
+      "error_family": "OBSERVE_SCOPE",
+      "worlds": 2,
+      "test_ids": [
+        "A10-10",
+        "B05-05"
+      ]
+    },
+    {
+      "error_family": "OTHER",
+      "worlds": 2,
+      "test_ids": [
+        "A09-10",
+        "B11-01"
+      ]
+    },
+    {
+      "error_family": "FACT_SOURCE",
+      "worlds": 1,
+      "test_ids": [
+        "B01-05"
+      ]
+    },
+    {
+      "error_family": "FOLLOW_OR_MOTION",
+      "worlds": 1,
+      "test_ids": [
+        "S02-06"
+      ]
+    }
+  ],
+  "environment_or_parser_worlds": [
+    "A01-03",
+    "A09-06",
+    "B01-07",
+    "B02-12",
+    "B09-05",
+    "S07-06",
+    "X-NO01",
+    "X-PR01",
+    "X-PR02"
+  ],
+  "unresolved_semantics": [],
+  "wire_issues": [],
+  "identical_history_review_conflicts": [],
+  "fixed_target": {
+    "total": 294,
+    "correct_required": 265,
+    "other_split_worlds_unrun": 142,
+    "full_set_accuracy": null,
+    "minimum_development_correct_if_remaining_all_correct": 123,
+    "current_confirmed_shortfall_to_123": 26,
+    "minimum_model_rescues_even_if_all_uncertain_and_remaining_pass": 17
+  },
+  "new_instructions": {
+    "completed_one_step_responses": 20,
+    "planned": 20,
+    "status": "COMPLETE",
+    "first_proposal_verdicts": {
+      "bound_header": {
+        "ASK_REPLY_SHAPE_MATCH": 2,
+        "EXACT_CALL": 6,
+        "UNNECESSARY_ASK": 2
+      },
+      "ask_guard": {
+        "ASK_REPLY_SHAPE_MATCH": 2,
+        "EXACT_CALL": 7,
+        "UNNECESSARY_ASK": 1
+      }
+    },
+    "counted_in_development": false
+  },
+  "follow_up": {
+    "decision": "RETAIN_R18_AS_DEVELOPMENT_CANDIDATE",
+    "leading_development_model_error": "ASK",
+    "production_promotion": false
+  },
+  "common_public_contract_sha256": "d59cbd47e109b17fccb3f87ea5654ca465d74585819d7308d3c2d05d9d8624e1",
+  "run_status": {
+    "status": "COMPLETE",
+    "at": "2026-11-17T07:02:10.211645+00:00"
+  }
+}

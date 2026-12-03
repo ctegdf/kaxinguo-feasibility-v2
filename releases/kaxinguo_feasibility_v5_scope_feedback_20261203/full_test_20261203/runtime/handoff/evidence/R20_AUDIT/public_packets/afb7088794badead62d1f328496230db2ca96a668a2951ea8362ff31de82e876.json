@@ -1,0 +1,130 @@
+{
+  "test_id": "S03-07",
+  "original_instruction": "说“杯子有三个，碗有两个”",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_fbde1615837e",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "说“杯子有三个，碗有两个”",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fbde1615837e",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "说“杯子有三个，碗有两个”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fbde1615837e",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "需要统计杯子和碗的数量，请问是在哪个区域或地点进行观察？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "living_room_bottom_center",
+            "dining_area_top_center",
+            "kitchen_left_upper",
+            "study_top_right",
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "bedroom_bottom_left",
+            "balcony_left",
+            "balcony_bottom",
+            "home_entry_right",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "需要统计杯子和碗的数量，请问是在哪个区域或地点进行观察？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "living_room_bottom_center",
+            "dining_area_top_center",
+            "kitchen_left_upper",
+            "study_top_right",
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "bedroom_bottom_left",
+            "balcony_left",
+            "balcony_bottom",
+            "home_entry_right",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower"
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

@@ -2,7 +2,8 @@
 from copy import deepcopy
 from pathlib import Path
 import json
-from protocol import VERSION, PlanError, validate, compile_decision, check_result
+import math
+from protocol import VERSION, PlanError, validate, compile_decision, check_result, accumulate_reply
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_DIR = ROOT / '提示词与接口配置'
@@ -24,6 +25,21 @@ def make_step_input(case):
                                'resolved_entities': task['resolved_entities']},
               'robot_state': source['Robot_State'], 'events': [],
               'runtime': {'state': 'DECIDING', 'active_call_id': None}}
+    initial_events = deepcopy(case.get('initial_events', []))
+    if initial_events:
+        shared = json.loads((CONFIG_DIR / 'shared_context.json').read_text(encoding='utf-8'))
+    for event in initial_events:
+        expected_number = len(result['events']) + 1
+        if (event.get('event_id') != f'event_{expected_number:03d}'
+                or event.get('context_revision') != expected_number
+                or event.get('decision', {}).get('decision') == 'FINISH'):
+            raise PlanError('INVALID_INITIAL_EVENT_HISTORY')
+        compile_decision(event['decision'], {}, shared, result['robot_state'])
+        check_result(event['decision'], event['result'], result['robot_state'], shared,
+                     result['task_id'], event['event_id'])
+        result['events'].append(event)
+        result['robot_state'] = deepcopy(event['result']['robot_state'])
+        result['context_revision'] += 1
     validate('step_input', result)
     return result
 
@@ -48,11 +64,12 @@ def accept_step_output(context, output, shared):
 
 
 def append_completed_event(pending, decision, actual_result, shared):
-    if pending['runtime']['state'] not in {'EXECUTING', 'WAITING_USER'}:
+    if pending.get('_completed') or pending['runtime']['state'] not in {'EXECUTING', 'WAITING_USER'}:
         raise PlanError('NO_PENDING_CALL')
     if decision != pending.get('_pending_decision'):
         raise PlanError('PENDING_DECISION_MISMATCH')
-    check_result(decision, actual_result, pending['robot_state'], shared)
+    check_result(decision, actual_result, pending['robot_state'], shared,
+                 task_id=pending['task_id'], call_id=pending['runtime']['active_call_id'])
     result = deepcopy(pending)
     result.pop('_pending_decision')
     result['events'].append({'event_id': pending['runtime']['active_call_id'],
@@ -63,7 +80,154 @@ def append_completed_event(pending, decision, actual_result, shared):
     result['runtime'] = {'state': 'FINISHED' if decision['decision'] == 'FINISH' else 'DECIDING', 'active_call_id': None}
     if result['runtime']['state'] == 'DECIDING':
         validate('step_input', result)
+    pending['_completed'] = True
     return result
+
+
+def collect_ask_reply(pending, raw_text, shared):
+    """Collect a user turn without advancing the planner until its ASK is complete."""
+    if (pending.get('_completed') or pending['runtime']['state'] != 'WAITING_USER'
+            or pending.get('_pending_decision', {}).get('decision') != 'ASK'):
+        raise PlanError('NO_PENDING_ASK')
+    result = deepcopy(pending)
+    turns = result.setdefault('_raw_turns', [])
+    turns.append(raw_text)
+    decision = result['_pending_decision']
+    value = accumulate_reply(turns, decision['reply_spec'], shared)
+    if value is None:
+        kind = decision['reply_spec']['kind']
+        if kind == 'FOLLOW_PARAMS':
+            missing = set(decision['reply_spec']['requested_fields'])
+            for text in turns:
+                try:
+                    from protocol import normalize_reply
+                    missing -= set(normalize_reply(text, decision['reply_spec'], shared))
+                except ValueError:
+                    pass
+            result['_clarification_question'] = ('请明确跟随对象。' if missing == {'target_ref'}
+                                                 else '请明确跟随停止条件。' if missing == {'stop_condition'}
+                                                 else '请明确跟随对象和停止条件。')
+        elif kind == 'OBSERVE_PARAMS':
+            result['_clarification_question'] = '请补充尚未明确的观察对象、范围或内容；已确认的信息保持不变。'
+        else:
+            result['_clarification_question'] = ('请给出明确的数值和所问单位。' if kind == 'NUMBER'
+                                                 else '请明确选择一个允许的选项。')
+        return result, None
+    data = {'question': decision['question'], 'reply_spec': deepcopy(decision['reply_spec']),
+            'raw_text': raw_text, 'raw_turns': deepcopy(turns), 'value': value}
+    feedback = {'status': 'SUCCESS', 'data': data, 'robot_state': deepcopy(result['robot_state'])}
+    result.pop('_raw_turns', None)
+    result.pop('_clarification_question', None)
+    completed = append_completed_event(result, decision, feedback, shared)
+    pending['_completed'] = True
+    return completed, feedback
+
+
+class ActiveWait:
+    """One downstream WAIT call: acknowledgements and absent events do not finish it."""
+
+    def __init__(self, pending, shared):
+        decision = pending.get('_pending_decision', {})
+        if (pending.get('_completed') or pending.get('runtime', {}).get('state') != 'EXECUTING'
+                or decision.get('decision') != 'CALL' or decision.get('skill') != 'WAIT'):
+            raise PlanError('NO_ACTIVE_WAIT')
+        self.pending = pending
+        self.shared = shared
+        self.completed = False
+
+    def receive(self, event):
+        if self.completed:
+            raise PlanError('WAIT_ALREADY_COMPLETED')
+        if event is None:
+            return None
+        pending = self.pending
+        if (event.get('task_id') != pending['task_id']
+                or event.get('call_id') != pending['runtime']['active_call_id']
+                or event.get('context_revision') != pending['context_revision']):
+            raise PlanError('WAIT_EVENT_ATTRIBUTION_MISMATCH')
+        if event.get('kind') in {'ACCEPTED', 'ACK'}:
+            return None
+        if event.get('kind') != 'DURATION_ELAPSED':
+            raise PlanError('INVALID_WAIT_EVENT')
+        feedback = {'status': 'SUCCESS', 'data': {
+            'elapsed_seconds': event.get('elapsed_seconds'), 'completion_reason': 'DURATION_ELAPSED'},
+            'robot_state': deepcopy(event.get('robot_state', pending['robot_state']))}
+        context = append_completed_event(pending, pending['_pending_decision'], feedback, self.shared)
+        self.completed = True
+        return context, feedback
+
+
+class ActiveFollow:
+    """In-memory event boundary for one accepted FOLLOW; no event means no success."""
+
+    def __init__(self, pending, shared):
+        decision = pending.get('_pending_decision', {})
+        if (pending.get('runtime', {}).get('state') != 'EXECUTING'
+                or decision.get('decision') != 'CALL' or decision.get('skill') != 'FOLLOW'):
+            raise PlanError('NO_ACTIVE_FOLLOW')
+        self.pending = pending
+        self.shared = shared
+        self.completed = False
+
+    def receive(self, event):
+        if self.completed:
+            raise PlanError('FOLLOW_ALREADY_COMPLETED')
+        pending = self.pending
+        task_id, call_id = pending['task_id'], pending['runtime']['active_call_id']
+        if event.get('task_id') != task_id or event.get('call_id') != call_id:
+            raise PlanError('STOP_EVENT_ATTRIBUTION_MISMATCH')
+        decision = pending['_pending_decision']
+        stop = decision['args']['stop_condition']
+        conditions = stop['conditions'] if stop['kind'] == 'ANY_OF' else [stop]
+        kind = event.get('kind')
+        index = next((i for i, part in enumerate(conditions) if part['kind'] == kind), None)
+        if index is None:
+            raise PlanError('FOLLOW_EVENT_NOT_REQUESTED')
+        condition = conditions[index]
+        data = {'followed_target_ref': decision['args']['target_ref'],
+                'triggered_condition_index': index}
+        state = deepcopy(pending['robot_state'])
+        if kind == 'REACH_LOCATION':
+            if event.get('location_id') != condition['location_id']:
+                raise PlanError('FOLLOW_ARRIVAL_MISMATCH')
+            state['current_location_id'] = condition['location_id']
+            data.update(completion_reason='REACHED_LOCATION', arrived_location_id=condition['location_id'])
+        elif kind == 'DURATION':
+            elapsed = event.get('elapsed_seconds')
+            if type(elapsed) not in (int, float) or elapsed < condition['duration_seconds']:
+                raise PlanError('FOLLOW_DURATION_MISMATCH')
+            state['current_location_id'] = event.get('end_location_id', 'UNLOCALIZED')
+            data.update(completion_reason='DURATION_ELAPSED', elapsed_seconds=elapsed)
+        else:
+            if event.get('source') != 'TASK_USER':
+                raise PlanError('STOP_EVENT_SOURCE_MISMATCH')
+            raw = event.get('raw_text')
+            if not isinstance(raw, str) or not raw.strip():
+                raise PlanError('STOP_TEXT_REQUIRED')
+            state['current_location_id'] = event.get('end_location_id', 'UNLOCALIZED')
+            data.update(completion_reason='USER_STOP', stop_event={
+                'task_id': task_id, 'call_id': call_id, 'source': 'TASK_USER', 'raw_text': raw})
+        feedback = {'status': 'SUCCESS', 'data': data, 'robot_state': state}
+        context = append_completed_event(pending, decision, feedback, self.shared)
+        self.completed = True
+        return context, feedback
+
+    def receive_events(self, events):
+        """Resolve a timestamped batch; equal-time triggers use condition order."""
+        if self.completed:
+            raise PlanError('FOLLOW_ALREADY_COMPLETED')
+        if not events:
+            return None
+        stop = self.pending['_pending_decision']['args']['stop_condition']
+        conditions = stop['conditions'] if stop['kind'] == 'ANY_OF' else [stop]
+        rank = {part['kind']: index for index, part in enumerate(conditions)}
+        for event in events:
+            timestamp = event.get('time_seconds')
+            if (type(timestamp) not in (int, float) or not math.isfinite(timestamp)
+                    or timestamp < 0 or event.get('kind') not in rank):
+                raise PlanError('INVALID_FOLLOW_EVENT_BATCH')
+        chosen = min(events, key=lambda event: (event['time_seconds'], rank[event['kind']]))
+        return self.receive(chosen)
 
 
 def make_request(model_name, architecture, dynamic_input, max_tokens=None, transport='sdk'):

@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "kaxinguo_feasibility_v1:bt_input",
+  "title": "kaxinguo_feasibility_v3:bt_input",
   "type": "object",
   "properties": {
     "protocol_version": {
-      "const": "kaxinguo_feasibility_v1"
+      "const": "kaxinguo_feasibility_v3"
     },
     "Task": {
       "type": "object",
@@ -18,7 +18,8 @@
         },
         "instruction": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "pattern": "\\S"
         },
         "resolved_entities": {
           "$ref": "#/$defs/resolved_entities"
@@ -27,7 +28,8 @@
           "type": "array",
           "items": {
             "type": "string",
-            "minLength": 1
+            "minLength": 1,
+            "pattern": "\\S"
           },
           "minItems": 0
         },
@@ -35,7 +37,8 @@
           "anyOf": [
             {
               "type": "string",
-              "minLength": 1
+              "minLength": 1,
+              "pattern": "\\S"
             },
             {
               "type": "null"
@@ -78,7 +81,8 @@
             "properties": {
               "mention": {
                 "type": "string",
-                "minLength": 1
+                "minLength": 1,
+                "pattern": "\\S"
               },
               "location_id": {
                 "type": "string",
@@ -136,7 +140,8 @@
           "anyOf": [
             {
               "type": "string",
-              "minLength": 1
+              "minLength": 1,
+              "pattern": "\\S"
             },
             {
               "type": "null"
@@ -169,7 +174,8 @@
             "central_hall_center",
             "living_room_bottom_center",
             "balcony_bottom",
-            "home_entry_right"
+            "home_entry_right",
+            "UNLOCALIZED"
           ]
         },
         "motion_status": {

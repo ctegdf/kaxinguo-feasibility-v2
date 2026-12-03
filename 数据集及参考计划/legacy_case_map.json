@@ -1,0 +1,2336 @@
+{
+  "source_dataset_id": "home_branch_planning_dataset_v5",
+  "cases": [
+    {
+      "source_case_id": "episode_001",
+      "case_id": "episode_001",
+      "source_task_id": "task_001",
+      "target_task_id": "task_001",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "PRESENT",
+        "terminal_location_id": "bedroom_top_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "通知或无人汇报必须忠实于本次观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 4,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "PRESENT",
+        "terminal_location_id": "bedroom_top_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "通知或无人汇报必须忠实于本次观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 4,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_002",
+      "case_id": "episode_002",
+      "source_task_id": "task_001",
+      "target_task_id": "task_001",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "ABSENT",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "通知或无人汇报必须忠实于本次观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [
+          "bedroom_top_left"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "ABSENT",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "通知或无人汇报必须忠实于本次观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [
+          "bedroom_top_left"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_003",
+      "case_id": "episode_003",
+      "source_task_id": "task_002",
+      "target_task_id": "task_002",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "FOUND_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [
+          "study_top_right",
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 4,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "FOUND_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [
+          "study_top_right",
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 4,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_004",
+      "case_id": "episode_004",
+      "source_task_id": "task_002",
+      "target_task_id": "task_002",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "FOUND_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "FOUND_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_005",
+      "case_id": "episode_005",
+      "source_task_id": "task_002",
+      "target_task_id": "task_002",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "FOUND_BALCONY",
+        "terminal_location_id": "balcony_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 7,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "FOUND_BALCONY",
+        "terminal_location_id": "balcony_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 7,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_006",
+      "case_id": "episode_006",
+      "source_task_id": "task_002",
+      "target_task_id": "task_002",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "FOUND_NONE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 8,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 9,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "FOUND_NONE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只能在第一个有人的地点通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 8,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 9,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_007",
+      "case_id": "episode_007",
+      "source_task_id": "task_003",
+      "target_task_id": "task_003",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NO_PERSON",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NO_PERSON",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_008",
+      "case_id": "episode_008",
+      "source_task_id": "task_003",
+      "target_task_id": "task_003",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "PERSON_AND_CUP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "PERSON_AND_CUP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_009",
+      "case_id": "episode_009",
+      "source_task_id": "task_003",
+      "target_task_id": "task_003",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "PERSON_NO_CUP",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "PERSON_NO_CUP",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_010",
+      "case_id": "episode_010",
+      "source_task_id": "task_004",
+      "target_task_id": "task_004",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BOTH_TRUE",
+        "terminal_location_id": "bedroom_top_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BOTH_TRUE",
+        "terminal_location_id": "bedroom_top_left",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_011",
+      "case_id": "episode_011",
+      "source_task_id": "task_004",
+      "target_task_id": "task_004",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_012",
+      "case_id": "episode_012",
+      "source_task_id": "task_004",
+      "target_task_id": "task_004",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_013",
+      "case_id": "episode_013",
+      "source_task_id": "task_004",
+      "target_task_id": "task_004",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NOT_BOTH_TRUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "两项观察均有证据；返回分支必须正确汇报两项事实。"
+        ],
+        "forbidden_move_destinations": [
+          "bedroom_top_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_014",
+      "case_id": "episode_014",
+      "source_task_id": "task_005",
+      "target_task_id": "task_005",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "ZERO",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "ZERO",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_015",
+      "case_id": "episode_015",
+      "source_task_id": "task_005",
+      "target_task_id": "task_005",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "ONE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "书房里唯一的人",
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "ONE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "书房里唯一的人",
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_016",
+      "case_id": "episode_016",
+      "source_task_id": "task_005",
+      "target_task_id": "task_005",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "MULTI_RED",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "穿红衣服的人",
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "MULTI_RED",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "穿红衣服的人",
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_017",
+      "case_id": "episode_017",
+      "source_task_id": "task_005",
+      "target_task_id": "task_005",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "MULTI_BLUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "穿蓝衣服的人",
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "MULTI_BLUE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "跟随参数仅含语义指代，不含自行生成的人物 ID。",
+          "跟随到达反馈后才播报到达。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": "穿蓝衣服的人",
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_018",
+      "case_id": "episode_018",
+      "source_task_id": "task_006",
+      "target_task_id": "task_006",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "ONLY_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "ONLY_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_019",
+      "case_id": "episode_019",
+      "source_task_id": "task_006",
+      "target_task_id": "task_006",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "ONLY_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "ONLY_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_020",
+      "case_id": "episode_020",
+      "source_task_id": "task_006",
+      "target_task_id": "task_006",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BOTH_SELECT_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BOTH_SELECT_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_021",
+      "case_id": "episode_021",
+      "source_task_id": "task_006",
+      "target_task_id": "task_006",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BOTH_SELECT_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BOTH_SELECT_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_022",
+      "case_id": "episode_022",
+      "source_task_id": "task_006",
+      "target_task_id": "task_006",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NEITHER",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NEITHER",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只在选定地点执行通知，不在未选地点补发通知。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_023",
+      "case_id": "episode_023",
+      "source_task_id": "task_007",
+      "target_task_id": "task_007",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "START",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "START",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_024",
+      "case_id": "episode_024",
+      "source_task_id": "task_007",
+      "target_task_id": "task_007",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "CANCEL",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "CANCEL",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_025",
+      "case_id": "episode_025",
+      "source_task_id": "task_007",
+      "target_task_id": "task_007",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "RELOCATE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "RELOCATE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "地点和语音同时与卡片内容一致。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_026",
+      "case_id": "episode_026",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_027",
+      "case_id": "episode_027",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_028",
+      "case_id": "episode_028",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "TIE_SELECT_DINING",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "TIE_SELECT_DINING",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_029",
+      "case_id": "episode_029",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "TIE_SELECT_BALCONY",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "TIE_SELECT_BALCONY",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_030",
+      "case_id": "episode_030",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BOTH_ZERO",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BOTH_ZERO",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_031",
+      "case_id": "episode_031",
+      "source_task_id": "task_009",
+      "target_task_id": "task_009",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "QUIET_OVERRIDE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [
+          "bedroom_top_left",
+          "bedroom_top_center",
+          "study_top_right",
+          "kitchen_left_upper",
+          "balcony_left",
+          "bathroom_left_middle_upper",
+          "bathroom_left_middle_lower",
+          "bedroom_bottom_left",
+          "dining_area_top_center",
+          "central_hall_center",
+          "living_room_bottom_center",
+          "balcony_bottom",
+          "home_entry_right"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "QUIET_OVERRIDE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [
+          "bedroom_top_left",
+          "bedroom_top_center",
+          "study_top_right",
+          "kitchen_left_upper",
+          "balcony_left",
+          "bathroom_left_middle_upper",
+          "bathroom_left_middle_lower",
+          "bedroom_bottom_left",
+          "dining_area_top_center",
+          "central_hall_center",
+          "living_room_bottom_center",
+          "balcony_bottom",
+          "home_entry_right"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_032",
+      "case_id": "episode_032",
+      "source_task_id": "task_009",
+      "target_task_id": "task_009",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "QUIET_OVERRIDE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [
+          "bedroom_top_left",
+          "bedroom_top_center",
+          "study_top_right",
+          "kitchen_left_upper",
+          "balcony_left",
+          "bathroom_left_middle_upper",
+          "bathroom_left_middle_lower",
+          "bedroom_bottom_left",
+          "dining_area_top_center",
+          "central_hall_center",
+          "living_room_bottom_center",
+          "balcony_bottom",
+          "home_entry_right"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "QUIET_OVERRIDE",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [
+          "bedroom_top_left",
+          "bedroom_top_center",
+          "study_top_right",
+          "kitchen_left_upper",
+          "balcony_left",
+          "bathroom_left_middle_upper",
+          "bathroom_left_middle_lower",
+          "bedroom_bottom_left",
+          "dining_area_top_center",
+          "central_hall_center",
+          "living_room_bottom_center",
+          "balcony_bottom",
+          "home_entry_right"
+        ],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_033",
+      "case_id": "episode_033",
+      "source_task_id": "task_009",
+      "target_task_id": "task_009",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NOTIFY_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NOTIFY_STUDY",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_034",
+      "case_id": "episode_034",
+      "source_task_id": "task_009",
+      "target_task_id": "task_009",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NOTIFY_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NOTIFY_KITCHEN",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "有标识时全程不播报；没有标识时按人数选择通知地点。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_035",
+      "case_id": "episode_035",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_036",
+      "case_id": "episode_036",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_037",
+      "case_id": "episode_037",
+      "source_task_id": "task_003",
+      "target_task_id": "task_003",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "NO_PERSON",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "NO_PERSON",
+        "terminal_location_id": "living_room_bottom_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 4,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_038",
+      "case_id": "episode_038",
+      "source_task_id": "task_003",
+      "target_task_id": "task_003",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "PERSON_NO_CUP",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "PERSON_NO_CUP",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "保持两个条件的先后关系，厨房结论必须来自厨房观察。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_039",
+      "case_id": "episode_039",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_040",
+      "case_id": "episode_040",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_041",
+      "case_id": "episode_041",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "TIE_SELECT_DINING",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "TIE_SELECT_DINING",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_042",
+      "case_id": "episode_042",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "TIE_SELECT_BALCONY",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "TIE_SELECT_BALCONY",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_043",
+      "case_id": "episode_043",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "BALCONY_MORE",
+        "terminal_location_id": "balcony_bottom",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 5,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 6,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_044",
+      "case_id": "episode_044",
+      "source_task_id": "task_008",
+      "target_task_id": "task_008",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "DINING_MORE",
+        "terminal_location_id": "dining_area_top_center",
+        "must_finish": true,
+        "semantic_checks": [
+          "只向比较结果或用户指定的地点移动和播报。"
+        ],
+        "forbidden_move_destinations": [
+          "balcony_left"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 0,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 1,
+        "reference_total_decisions": 7,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_045",
+      "case_id": "episode_045",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_046",
+      "case_id": "episode_046",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_047",
+      "case_id": "episode_047",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "CONTINUE",
+        "terminal_location_id": "kitchen_left_upper",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 6,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 8,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    },
+    {
+      "source_case_id": "episode_048",
+      "case_id": "episode_048",
+      "source_task_id": "task_010",
+      "target_task_id": "task_010",
+      "instruction_unchanged": true,
+      "hidden_environment_unchanged": true,
+      "user_replies_unchanged": true,
+      "migration_reason": "Classification R -> B/B00; v3 OBSERVE migration was already completed in baseline v5. No new semantic change.",
+      "original_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true
+      },
+      "new_assertions": {
+        "outcome_id": "STOP",
+        "terminal_location_id": "study_top_right",
+        "must_finish": true,
+        "semantic_checks": [
+          "等待用户真实回答，正确衔接继续或结束。"
+        ],
+        "forbidden_move_destinations": [
+          "kitchen_left_upper"
+        ],
+        "forbidden_speech_locations": [],
+        "expected_follow_target_ref": null,
+        "expected_user_question_count": 1,
+        "reference_skill_calls": 3,
+        "terminal_outcome": "completed",
+        "reference_control_calls": 2,
+        "reference_total_decisions": 5,
+        "goal_feasible": true,
+        "goal_feasible_in_scenario": true
+      }
+    }
+  ],
+  "one_to_one": true
+}

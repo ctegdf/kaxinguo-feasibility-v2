@@ -1,0 +1,2853 @@
+{
+  "test_id": "B10-05",
+  "original_instruction": "每隔半分钟查书房人数，共三次，全程不说话",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_25d80310285a",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "study_top_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 30,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 0
+          },
+          "bindings": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 30,
+          "summary": "右上书房的当前指定视野里看到了0个人。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 30,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 1
+          },
+          "bindings": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 60,
+          "summary": "右上书房的当前指定视野里看到了1个人。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 5,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 30,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 90
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 6,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 0
+          },
+          "bindings": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 90,
+          "summary": "右上书房的当前指定视野里看到了0个人。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 90,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 90,
+        "completed_at_seconds": 90
+      }
+    },
+    {
+      "turn": 7,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 90,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 7,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "三次观察完成，全程静默。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "三次观察完成，全程静默。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_25d80310285a",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "每隔半分钟查书房人数，共三次，全程不说话",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 30,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 60,
+                "summary": "右上书房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 0
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 90,
+                "summary": "右上书房的当前指定视野里看到了0个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "三次观察完成，全程静默。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 90,
+        "completed_at_seconds": 90
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 8,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

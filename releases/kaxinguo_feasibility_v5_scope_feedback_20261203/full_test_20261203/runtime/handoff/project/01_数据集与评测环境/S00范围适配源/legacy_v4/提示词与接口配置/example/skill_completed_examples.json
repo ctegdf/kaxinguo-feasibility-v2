@@ -1,0 +1,674 @@
+{
+  "MOVE_TO": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "MOVE_TO",
+      "args": {
+        "location_id": "bedroom_top_left"
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "arrived_location_id": "bedroom_top_left"
+      },
+      "robot_state": {
+        "current_location_id": "bedroom_top_left",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_NUMBER_RESOLVED": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "视野内所有人",
+          "selection": "ALL_MATCHES"
+        },
+        "scope": {
+          "view_id": "view_bedroom_top_left_overview"
+        },
+        "query": {
+          "question": "当前指定范围内，视野内所有人有多少人？",
+          "answer_type": "NUMBER"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "bedroom_top_left",
+        "target": {
+          "ref": "视野内所有人",
+          "selection": "ALL_MATCHES"
+        },
+        "scope": {
+          "view_id": "view_bedroom_top_left_overview"
+        },
+        "query": {
+          "question": "当前指定范围内，视野内所有人有多少人？",
+          "answer_type": "NUMBER"
+        },
+        "resolution": "RESOLVED",
+        "value": 1,
+        "summary": "左上卧室的当前指定视野里看到了1个人。"
+      },
+      "robot_state": {
+        "current_location_id": "bedroom_top_left",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "SAY": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "SAY",
+      "args": {
+        "text": "请到餐区吃饭"
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "spoken_text": "请到餐区吃饭"
+      },
+      "robot_state": {
+        "current_location_id": "bedroom_top_left",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_BOOLEAN_RESOLVED": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "杯子",
+          "selection": "ANY_MATCH"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在杯子？",
+          "answer_type": "BOOLEAN"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "杯子",
+          "selection": "ANY_MATCH"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在杯子？",
+          "answer_type": "BOOLEAN"
+        },
+        "resolution": "RESOLVED",
+        "value": true,
+        "summary": "当前指定视野中存在杯子。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "FOLLOW_REACH_LOCATION": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "FOLLOW",
+      "args": {
+        "target_ref": "书房里唯一的人",
+        "stop_condition": {
+          "kind": "REACH_LOCATION",
+          "location_id": "living_room_bottom_center"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "followed_target_ref": "书房里唯一的人",
+        "completion_reason": "REACHED_LOCATION",
+        "triggered_condition_index": 0,
+        "arrived_location_id": "living_room_bottom_center"
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_TEXT_RESOLVED": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "通知卡",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_kitchen_work_area"
+        },
+        "query": {
+          "question": "通知卡上写着什么文字？",
+          "answer_type": "TEXT"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "kitchen_left_upper",
+        "target": {
+          "ref": "通知卡",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_kitchen_work_area"
+        },
+        "query": {
+          "question": "通知卡上写着什么文字？",
+          "answer_type": "TEXT"
+        },
+        "resolution": "RESOLVED",
+        "value": "会议开始",
+        "summary": "通知卡写着“会议开始”。"
+      },
+      "robot_state": {
+        "current_location_id": "kitchen_left_upper",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_STRING_LIST_RESOLVED": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "物品",
+          "selection": "ALL_MATCHES"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内，物品有哪些种类？",
+          "answer_type": "STRING_LIST"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "物品",
+          "selection": "ALL_MATCHES"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内，物品有哪些种类？",
+          "answer_type": "STRING_LIST"
+        },
+        "resolution": "RESOLVED",
+        "value": [
+          "书",
+          "台灯",
+          "杯子"
+        ],
+        "summary": "当前指定区域的物品种类为书、台灯、杯子。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "FOLLOW_DURATION": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "FOLLOW",
+      "args": {
+        "target_ref": "那只狗",
+        "stop_condition": {
+          "kind": "DURATION",
+          "duration_seconds": 300
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "followed_target_ref": "那只狗",
+        "completion_reason": "DURATION_ELAPSED",
+        "triggered_condition_index": 0,
+        "elapsed_seconds": 300
+      },
+      "robot_state": {
+        "current_location_id": "UNLOCALIZED",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "FOLLOW_ANY_OF": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "FOLLOW",
+      "args": {
+        "target_ref": "穿红衣服的人",
+        "stop_condition": {
+          "kind": "ANY_OF",
+          "conditions": [
+            {
+              "kind": "REACH_LOCATION",
+              "location_id": "study_top_right"
+            },
+            {
+              "kind": "DURATION",
+              "duration_seconds": 300
+            }
+          ]
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "followed_target_ref": "穿红衣服的人",
+        "completion_reason": "REACHED_LOCATION",
+        "triggered_condition_index": 0,
+        "arrived_location_id": "study_top_right"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "MOVE_RELATIVE_FORWARD": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "FORWARD",
+        "distance_m": 1
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "motion": "FORWARD",
+        "distance_m": 1,
+        "completion_reason": "MOTION_COMPLETED"
+      },
+      "robot_state": {
+        "current_location_id": "UNLOCALIZED",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "MOVE_RELATIVE_BACKWARD": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "BACKWARD",
+        "distance_m": 0.5
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "motion": "BACKWARD",
+        "distance_m": 0.5,
+        "completion_reason": "MOTION_COMPLETED"
+      },
+      "robot_state": {
+        "current_location_id": "UNLOCALIZED",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "MOVE_RELATIVE_ROTATE_CW": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 90
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 90,
+        "completion_reason": "MOTION_COMPLETED"
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "MOVE_RELATIVE_ROTATE_CCW": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 180
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 180,
+        "completion_reason": "MOTION_COMPLETED"
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_ENTITY_DESCRIPTION_LIST_RESOLVED": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        },
+        "resolution": "RESOLVED",
+        "value": [
+          {
+            "target_ref": "孩子",
+            "description": "画画"
+          }
+        ],
+        "summary": "孩子：画画。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_ENTITY_DESCRIPTION_LIST_NOT_FOUND": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        },
+        "resolution": "NOT_FOUND",
+        "value": null,
+        "summary": "当前指定视野中未找到所指的孩子。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_ENTITY_DESCRIPTION_LIST_AMBIGUOUS": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "孩子现在在做什么？",
+          "answer_type": "ENTITY_DESCRIPTION_LIST"
+        },
+        "resolution": "AMBIGUOUS",
+        "value": null,
+        "summary": "当前指定视野中有多个匹配的孩子，需要明确具体对象。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "WAIT": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "WAIT",
+      "args": {
+        "duration_seconds": 1
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "elapsed_seconds": 1,
+        "completion_reason": "DURATION_ELAPSED"
+      },
+      "robot_state": {
+        "current_location_id": "living_room_bottom_center",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_BOOLEAN_AMBIGUOUS": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在孩子？",
+          "answer_type": "BOOLEAN"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "孩子",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在孩子？",
+          "answer_type": "BOOLEAN"
+        },
+        "resolution": "AMBIGUOUS",
+        "value": null,
+        "summary": "当前指定视野中有多个匹配的孩子，需要明确具体对象。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_BOOLEAN_NOT_FOUND": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "妈妈",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在妈妈？",
+          "answer_type": "BOOLEAN"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "study_top_right",
+        "target": {
+          "ref": "妈妈",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_study_top_right_overview"
+        },
+        "query": {
+          "question": "当前指定范围内是否存在妈妈？",
+          "answer_type": "BOOLEAN"
+        },
+        "resolution": "NOT_FOUND",
+        "value": null,
+        "summary": "当前指定视野中未找到所指的妈妈。"
+      },
+      "robot_state": {
+        "current_location_id": "study_top_right",
+        "motion_status": "stopped"
+      }
+    }
+  },
+  "OBSERVE_TEXT_NOT_FOUND": {
+    "decision": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "target": {
+          "ref": "通知卡",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_kitchen_work_area"
+        },
+        "query": {
+          "question": "通知卡上写着什么文字？",
+          "answer_type": "TEXT"
+        }
+      }
+    },
+    "completed_result": {
+      "status": "SUCCESS",
+      "data": {
+        "location_id": "kitchen_left_upper",
+        "target": {
+          "ref": "通知卡",
+          "selection": "SINGLE"
+        },
+        "scope": {
+          "view_id": "view_kitchen_work_area"
+        },
+        "query": {
+          "question": "通知卡上写着什么文字？",
+          "answer_type": "TEXT"
+        },
+        "resolution": "NOT_FOUND",
+        "value": null,
+        "summary": "当前指定视野中未找到所指的通知卡。"
+      },
+      "robot_state": {
+        "current_location_id": "kitchen_left_upper",
+        "motion_status": "stopped"
+      }
+    }
+  }
+}

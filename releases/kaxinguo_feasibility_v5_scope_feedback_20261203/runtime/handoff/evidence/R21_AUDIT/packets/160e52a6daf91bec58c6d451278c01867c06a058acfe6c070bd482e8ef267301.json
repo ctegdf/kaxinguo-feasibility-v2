@@ -1,0 +1,114 @@
+{
+  "test_id": "X-C02",
+  "original_instruction": "跟着红衣人一分钟，再右转九十度、前进半米，然后去书房看人数",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_d64e1b762a54",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "跟着红衣人一分钟，再右转九十度、前进半米，然后去书房看人数",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d64e1b762a54",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "跟着红衣人一分钟，再右转九十度、前进半米，然后去书房看人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_d64e1b762a54",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请指定跟随红衣人的停止条件：是到达指定地点、指定时长，还是两者的组合？",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "stop_condition"
+          ],
+          "known_values": {
+            "target_ref": "红衣人"
+          }
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请指定跟随红衣人的停止条件：是到达指定地点、指定时长，还是两者的组合？",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "stop_condition"
+          ],
+          "known_values": {
+            "target_ref": "红衣人"
+          }
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

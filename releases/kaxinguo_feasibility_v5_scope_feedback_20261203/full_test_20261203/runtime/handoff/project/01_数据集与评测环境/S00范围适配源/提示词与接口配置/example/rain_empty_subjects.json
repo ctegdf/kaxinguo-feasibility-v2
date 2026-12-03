@@ -1,0 +1,17 @@
+{
+  "protocol_version": "kaxinguo_feasibility_v5",
+  "task_id": "task_unified_example",
+  "context_revision": 2,
+  "decision": "CALL",
+  "skill": "OBSERVE",
+  "args": {
+    "scope": {
+      "view_id": "view_balcony_left_outdoor"
+    },
+    "query": {
+      "question": "外面下雨了吗？",
+      "answer_type": "BOOLEAN"
+    },
+    "subjects": []
+  }
+}

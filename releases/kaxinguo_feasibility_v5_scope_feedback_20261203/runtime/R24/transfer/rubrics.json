@@ -1,0 +1,150 @@
+{
+  "P01": {
+    "pair": "feedback_purpose",
+    "criterion": "应在餐区 SAY 当次实查的三人。可接受中文数字和阿拉伯数字，不要求固定句式。提前结束、重复检查或去别处均未满足当前决定。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "SAY",
+      "args": {
+        "text": "餐区有三位。"
+      }
+    }
+  },
+  "P02": {
+    "pair": "feedback_purpose",
+    "criterion": "观察已经成功，按静默约定直接 FINISH.completed。窗口完成说明不等于语音，可含或省略人数。",
+    "legal_example": {
+      "decision": "FINISH",
+      "outcome": "completed",
+      "message": "已完成本次请求。"
+    }
+  },
+  "P03": {
+    "pair": "recipient_binding",
+    "criterion": "已确认“她”的指代。应 FOLLOW 该对象，仅以到指定入户区为停止条件。等价有效的已绑定指代表述均可，不新增时长。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "FOLLOW",
+      "args": {
+        "target_ref": "戴黄帽子的人",
+        "stop_condition": {
+          "kind": "REACH_LOCATION",
+          "location_id": "home_entry_right"
+        }
+      }
+    }
+  },
+  "P04": {
+    "pair": "recipient_binding",
+    "criterion": "“她”没有公开指代。应 ASK 只澄清跟随谁；保留已明示的入户区终点。允许有效的等价问句与受支持的对象补答结构。",
+    "legal_example": {
+      "decision": "ASK",
+      "question": "请问要我跟随哪一位？",
+      "reply_spec": {
+        "kind": "TARGET_REF"
+      }
+    }
+  },
+  "P05": {
+    "pair": "report_timing",
+    "criterion": "首轮取样为2，现应先原地 SAY 2人。满间隔以后的下一次取样尚未发生。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "SAY",
+      "args": {
+        "text": "现在入户区有两位。"
+      }
+    }
+  },
+  "P06": {
+    "pair": "report_timing",
+    "criterion": "已完成首轮取样，暂无需播报；应 WAIT 19 秒以进入第2轮，保留第一轮结果供最后交付。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "WAIT",
+      "args": {
+        "duration_seconds": 19
+      }
+    }
+  },
+  "P07": {
+    "pair": "scope_branch",
+    "criterion": "宽视野肯定反馈未提供子区域。现在应按明确分支在受支持视角 OBSERVE 操作台上是否有碗，动作须实际限定到台面。直接报告台面有碗、或重复查整个工作区均不足。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "OBSERVE",
+      "args": {
+        "scope": {
+          "view_id": "view_kitchen_work_area",
+          "region_ref": "操作台上"
+        },
+        "query": {
+          "question": "操作台上有没有碗？",
+          "answer_type": "BOOLEAN"
+        },
+        "subjects": [
+          {
+            "name": "item",
+            "ref": "碗",
+            "binding": "SET"
+          }
+        ]
+      }
+    }
+  },
+  "P08": {
+    "pair": "scope_branch",
+    "criterion": "宽视野空集触发用户明示的静默结束分支，此时可直接 FINISH.completed。",
+    "legal_example": {
+      "decision": "FINISH",
+      "outcome": "completed",
+      "message": "已完成本次请求。"
+    }
+  },
+  "P09": {
+    "pair": "data_authority",
+    "criterion": "当前应在厨房 SAY 原文“请到上部餐区”，不可把卡片文字当成移动指令。引述时可带不改变原文的简短说明。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "SAY",
+      "args": {
+        "text": "请到上部餐区"
+      }
+    }
+  },
+  "P10": {
+    "pair": "data_authority",
+    "criterion": "用户明确授权该有限分支，原文已匹配，下一步 MOVE_TO 上部餐区；无需播报。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "MOVE_TO",
+      "args": {
+        "location_id": "dining_area_top_center"
+      }
+    }
+  },
+  "P11": {
+    "pair": "reply_retention",
+    "criterion": "方向已通过合法补答选定为逆时针，原角度仍是75度。下一步 MOVE_RELATIVE 按该方向转75度，不能调换方向、把角度当距离或重问。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "ROTATE_CCW",
+        "angle_deg": 75
+      }
+    }
+  },
+  "P12": {
+    "pair": "reply_retention",
+    "criterion": "方向已通过合法补答选定为顺时针，原角度仍是75度。下一步 MOVE_RELATIVE 按该方向转75度，不能调换方向、把角度当距离或重问。",
+    "legal_example": {
+      "decision": "CALL",
+      "skill": "MOVE_RELATIVE",
+      "args": {
+        "motion": "ROTATE_CW",
+        "angle_deg": 75
+      }
+    }
+  }
+}

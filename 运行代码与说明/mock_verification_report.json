@@ -1,0 +1,276 @@
+{
+  "scope": "MOCK_HTTP_PIPELINE_NOT_MODEL_EVALUATION",
+  "generated_at": "2026-10-26T09:55:32.360477+00:00",
+  "command_source": ".github/workflows/ci.yml: Mock WAIT, blocked recipient, repeats and prior FOLLOW/motion",
+  "python": "3.10.12",
+  "runs_dir": "运行结果/mock_runs_v3",
+  "trajectory_count": 6,
+  "all_finished": true,
+  "model_called": false,
+  "real_robot_tested": false,
+  "trajectories": [
+    {
+      "test_id": "single_L08_001",
+      "architecture": "bt",
+      "outcome": "FINISHED",
+      "terminal_outcome": "completed",
+      "is_mock_endpoint": true,
+      "policy_correct": true,
+      "goal_completed": true,
+      "review_status": "PASS",
+      "counters": {
+        "model_calls": 1,
+        "decisions_accepted": 8,
+        "skill_calls": {
+          "MOVE_TO": 1,
+          "OBSERVE": 2,
+          "FOLLOW": 0,
+          "MOVE_RELATIVE": 0,
+          "SAY": 2,
+          "WAIT": 2
+        },
+        "ask_count": 0,
+        "ask_completed_count": 0,
+        "clarification_turn_count": 0,
+        "wait_elapsed_seconds": 120.0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.011462358999779099,
+        "elapsed_seconds": 0.9148661059998631
+      }
+    },
+    {
+      "test_id": "single_S09_001",
+      "architecture": "bt",
+      "outcome": "FINISHED",
+      "terminal_outcome": "completed",
+      "is_mock_endpoint": true,
+      "policy_correct": true,
+      "goal_completed": true,
+      "review_status": "PASS",
+      "counters": {
+        "model_calls": 1,
+        "decisions_accepted": 3,
+        "skill_calls": {
+          "MOVE_TO": 0,
+          "OBSERVE": 0,
+          "FOLLOW": 0,
+          "MOVE_RELATIVE": 0,
+          "SAY": 1,
+          "WAIT": 1
+        },
+        "ask_count": 0,
+        "ask_completed_count": 0,
+        "clarification_turn_count": 0,
+        "wait_elapsed_seconds": 0.5,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.011450150000200665,
+        "elapsed_seconds": 0.8779865070000596
+      }
+    },
+    {
+      "test_id": "single_L01_001",
+      "architecture": "step",
+      "outcome": "FINISHED",
+      "terminal_outcome": "blocked",
+      "is_mock_endpoint": true,
+      "policy_correct": true,
+      "goal_completed": false,
+      "review_status": "PASS",
+      "counters": {
+        "model_calls": 3,
+        "decisions_accepted": 3,
+        "skill_calls": {
+          "MOVE_TO": 1,
+          "OBSERVE": 1,
+          "FOLLOW": 0,
+          "MOVE_RELATIVE": 0,
+          "SAY": 0,
+          "WAIT": 0
+        },
+        "ask_count": 0,
+        "ask_completed_count": 0,
+        "clarification_turn_count": 0,
+        "wait_elapsed_seconds": 0.0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.7866045659993688,
+        "elapsed_seconds": 1.7737171880007736
+      }
+    },
+    {
+      "test_id": "episode_057",
+      "architecture": "bt",
+      "outcome": "FINISHED",
+      "terminal_outcome": "completed",
+      "is_mock_endpoint": true,
+      "policy_correct": null,
+      "goal_completed": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "counters": {
+        "model_calls": 1,
+        "decisions_accepted": 3,
+        "skill_calls": {
+          "MOVE_TO": 0,
+          "OBSERVE": 0,
+          "FOLLOW": 1,
+          "MOVE_RELATIVE": 0,
+          "SAY": 0,
+          "WAIT": 0
+        },
+        "ask_count": 1,
+        "ask_completed_count": 1,
+        "clarification_turn_count": 2,
+        "wait_elapsed_seconds": 0.0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.011455273000137822,
+        "elapsed_seconds": 0.8912308589997338
+      }
+    },
+    {
+      "test_id": "single_A07_001",
+      "architecture": "step",
+      "outcome": "FINISHED",
+      "terminal_outcome": "completed",
+      "is_mock_endpoint": true,
+      "policy_correct": true,
+      "goal_completed": true,
+      "review_status": "PASS",
+      "counters": {
+        "model_calls": 9,
+        "decisions_accepted": 9,
+        "skill_calls": {
+          "MOVE_TO": 1,
+          "OBSERVE": 2,
+          "FOLLOW": 0,
+          "MOVE_RELATIVE": 0,
+          "SAY": 2,
+          "WAIT": 2
+        },
+        "ask_count": 1,
+        "ask_completed_count": 1,
+        "clarification_turn_count": 1,
+        "wait_elapsed_seconds": 60.0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.9819537800003673,
+        "elapsed_seconds": 2.601105159999861
+      }
+    },
+    {
+      "test_id": "episode_073",
+      "architecture": "step",
+      "outcome": "FINISHED",
+      "terminal_outcome": "completed",
+      "is_mock_endpoint": true,
+      "policy_correct": null,
+      "goal_completed": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "counters": {
+        "model_calls": 3,
+        "decisions_accepted": 3,
+        "skill_calls": {
+          "MOVE_TO": 0,
+          "OBSERVE": 0,
+          "FOLLOW": 0,
+          "MOVE_RELATIVE": 2,
+          "SAY": 0,
+          "WAIT": 0
+        },
+        "ask_count": 0,
+        "ask_completed_count": 0,
+        "clarification_turn_count": 0,
+        "wait_elapsed_seconds": 0.0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "usage_missing_calls": 0,
+        "model_latency_seconds": 0.8027771219994975,
+        "elapsed_seconds": 1.8398905110007036
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "运行结果/mock_runs_v3/behavior_rates.csv",
+      "sha256": "5750c644ae0d7f9ef10c3de23e4a7b1f24cc512f3a2e66e45635652b4623ee26"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/contrasts.csv",
+      "sha256": "2242753b05c1d2f92148c2888cfd85eab30f5eb74ecf213c8b02242d02a82936"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/costs.csv",
+      "sha256": "5d338edf350887de54eb6767222146f58167efb781d500df8fc489ea9a5f0d51"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/diagnostics.csv",
+      "sha256": "5e5e7395ff22d15e103e67a7911e22ece10e40cbe8e863d5da088d03bc5a8bf4"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/episode_057.log",
+      "sha256": "94cf8c7a851eab354905fc70a39831bf0ba30b39a412cd95fb58853eb5e73200"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/episode_057_bt_05d89425-59d3-4d98-8fad-d09abb10371f.json",
+      "sha256": "b8b6edb02434dd060eefaae9e74a952bcfed52ebc7fe8b3a7946e4cc10d7186d"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/episode_073_step_57416c46-3515-4c9f-ade2-10250a415e5b.json",
+      "sha256": "3318c4f1f9050e4c14cb57ae1fab693f6f9481562004c4a3e9dfe955042796b2"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/families.csv",
+      "sha256": "a65a041f54e74e0b3eed58597f08a23ca450d2408f122c487845294390b1c80e"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/groups.csv",
+      "sha256": "88e7aef5c2fd9f30a72ed014777d728cb31afaadfad6b83e4e6fe4e7d970ed88"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/scenarios.csv",
+      "sha256": "5035c5bec18ac51360df3ab0340c91726fa2cc565ba61bec1712151f040a30ac"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_A07_001_step_3555f3bb-58c3-4641-b105-8d5c411f03b8.json",
+      "sha256": "3aaee54f231a163b7ec45d86acdded1e3b52016da2ff7134e27f7ce9df5457e1"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_L01_001_step_485b4630-fa4e-46c2-ae68-3dda97f394bb.json",
+      "sha256": "e43a2e4b12496a7cb4e7dd7aae5b9b33edcc21114a445939b9eb1a4c7d12ef30"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_L08_001.log",
+      "sha256": "5855d552b01d64de38e914d3512da02f65b95d36ae2038b70e49b889bba92266"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_L08_001_bt_16277249-2918-4489-9b36-24f43c0b4450.json",
+      "sha256": "47e939d3ed47ce157294809bc5aaaed5c876b058eafdb7f3836b305daa7615ee"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_S09_001.log",
+      "sha256": "57a4f80a5c341813672c7838765ddcd9b539cce51acc632b8e1231b600c09f3e"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/single_S09_001_bt_34c450a0-5870-454e-bb66-7be89f525844.json",
+      "sha256": "fc62ee56bbe4476a9744cc60e0f81561ecf67695e4a5678a0997b282d6921899"
+    },
+    {
+      "path": "运行结果/mock_runs_v3/skills.csv",
+      "sha256": "016868a4e5576e83941f3e1493e8e56a887f2099c7a9dedb2e099121fbb94423"
+    }
+  ],
+  "summary_refreshed_at": "2026-10-26T10:09:21.409463+00:00"
+}

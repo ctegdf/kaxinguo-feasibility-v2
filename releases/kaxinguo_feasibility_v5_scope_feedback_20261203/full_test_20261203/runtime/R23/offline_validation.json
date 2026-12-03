@@ -1,0 +1,237 @@
+{
+  "status": "PASS",
+  "scope": "OFFLINE_R20_DEVELOPMENT_PUBLIC_REQUESTS_AND_SYNTHETIC_PUBLIC_INPUTS",
+  "new_model_calls": 0,
+  "r23_goal_completion": null,
+  "historical_archive_sha256": "e7898272b567f59a0f7c02a4d1800f325c0c70ca6dfe3b29e9b1269352fdd9f1",
+  "registration_sha256": "8a5c3c765fa092f80a4dcbfaef6b288882b65323e26a43c0fd3d3e563b11e675",
+  "development_worlds": 152,
+  "pilot_worlds": 12,
+  "request_byte_checks_by_model": {
+    "qwen36": {
+      "archived_dev_requests": 595,
+      "appended_system_note": 18,
+      "byte_identical_candidate": 577,
+      "pilot_archived_requests": 54,
+      "pilot_appended_system_note": 18
+    },
+    "qwen35": {
+      "archived_dev_requests": 556,
+      "appended_system_note": 20,
+      "byte_identical_candidate": 536,
+      "pilot_archived_requests": 51,
+      "pilot_appended_system_note": 20
+    }
+  },
+  "activated_historical_turns_by_model_and_world": {
+    "qwen36": {
+      "A08-07": [
+        1
+      ],
+      "B04-08": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "B05-04": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "B05-05": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "qwen35": {
+      "A08-07": [
+        1
+      ],
+      "B04-08": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "B05-04": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "B05-05": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "initial_state_counts_per_model": {
+    "qwen36": {
+      "unbound_known_start": 111,
+      "unbound_start_unlocalized": 3,
+      "bound_start_unlocalized": 1,
+      "bound_equals_known_start": 34,
+      "bound_differs_known_start": 3
+    },
+    "qwen35": {
+      "unbound_known_start": 111,
+      "unbound_start_unlocalized": 3,
+      "bound_start_unlocalized": 1,
+      "bound_equals_known_start": 34,
+      "bound_differs_known_start": 3
+    }
+  },
+  "initial_cross_model_pairs_per_variant": 152,
+  "public_request_contrasts": {
+    "valid_public_scenarios": {
+      "known_start_distinct_binding": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "second_distinct_binding": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "unknown_start_unknown_current": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "unknown_start_known_current": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "already_at_bound_return": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "missing_binding_unknown_start": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": false
+      },
+      "missing_binding_known_start": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": false
+      },
+      "binding_equals_start_current_elsewhere": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": false
+      },
+      "silent_branch": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "conditional_return": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "explicit_different_destination": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "quoted_return_speech_only": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true
+      },
+      "different_slot_still_open": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true,
+        "different_slot_typed_ASK_valid": true
+      },
+      "other_resolved_entities_without_return": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": false
+      },
+      "previous_return_answer_and_different_slot_open": {
+        "models_checked": [
+          "qwen36",
+          "qwen35"
+        ],
+        "system_note_appended": true,
+        "different_slot_typed_ASK_valid": true
+      }
+    },
+    "invalid_public_input_parity": {
+      "unmapped": {
+        "note_empty": true,
+        "matches_native_input_handling": true,
+        "native_input_outcome": "ValueError"
+      },
+      "unlocalized": {
+        "note_empty": true,
+        "matches_native_input_handling": true,
+        "native_input_outcome": "ValueError"
+      },
+      "wrong_type": {
+        "note_empty": true,
+        "matches_native_input_handling": true,
+        "native_input_outcome": "ValueError"
+      },
+      "omitted": {
+        "note_empty": true,
+        "matches_native_input_handling": true,
+        "native_input_outcome": "ValueError"
+      }
+    }
+  },
+  "interpretation": "Only request rendering, input validation and ASK availability were checked. Navigation, silence, ASK choice and goal completion require fresh outputs."
+}

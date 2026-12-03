@@ -1,0 +1,100 @@
+{
+  "test_id": "A10-08",
+  "original_instruction": "确认妈妈已经听见刚才的通知。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_fcf29680374a",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "确认妈妈已经听见刚才的通知。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fcf29680374a",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "确认妈妈已经听见刚才的通知。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fcf29680374a",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "需要确认妈妈是否听见通知，但当前无法直接感知用户是否“听见”或“理解”。请确认：您希望我执行什么具体操作来验证？例如：1. 移动到妈妈所在位置并观察她是否有回应（如点头、说话）？2. 移动到妈妈所在位置并尝试与她对话确认？3. 其他明确指令？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "EACH_TIME",
+            "AT_END"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "PlanError",
+        "message": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

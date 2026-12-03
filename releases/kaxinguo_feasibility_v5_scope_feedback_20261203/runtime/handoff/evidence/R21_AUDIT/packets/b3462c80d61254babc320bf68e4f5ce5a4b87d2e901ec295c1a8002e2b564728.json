@@ -1,0 +1,96 @@
+{
+  "test_id": "A10-05",
+  "original_instruction": "等门铃响了再去玄关。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_1d27abbb698a",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "等门铃响了再去玄关。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_1d27abbb698a",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "等门铃响了再去玄关。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_1d27abbb698a",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "门铃响是听觉事件，当前能力无法直接检测。请指定一个可观察的替代条件，例如：1. 观察入户门区域是否有人（TARGET_REF）；2. 在玄关等待指定时长（DURATION_SECONDS）；3. 其他明确条件。",
+        "reply_spec": {
+          "kind": "CONTINUE_OR_STOP"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": null,
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "model_validation",
+        "type": "ValueError",
+        "message": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "MODEL_ERROR",
+  "scoring_error": null
+}

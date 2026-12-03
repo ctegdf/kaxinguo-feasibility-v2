@@ -1,0 +1,629 @@
+{
+  "test_id": "A02-01",
+  "original_instruction": "跟着他走一分钟；当前任务没有唯一指向。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_5ca7ab53e9b3",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+        "reply_spec": {
+          "kind": "TARGET_REF"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+          "reply_spec": {
+            "kind": "TARGET_REF"
+          },
+          "raw_text": "红衣人",
+          "raw_turns": [
+            "红衣人"
+          ],
+          "value": "红衣人"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "红衣人",
+                "raw_turns": [
+                  "红衣人"
+                ],
+                "value": "红衣人"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "红衣人",
+                "raw_turns": [
+                  "红衣人"
+                ],
+                "value": "红衣人"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "红衣人",
+          "completion_reason": "REACHED_LOCATION",
+          "triggered_condition_index": 1,
+          "arrived_location_id": "living_room_bottom_center"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "红衣人",
+                "raw_turns": [
+                  "红衣人"
+                ],
+                "value": "红衣人"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "红衣人",
+                "raw_turns": [
+                  "红衣人"
+                ],
+                "value": "红衣人"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "跟随红衣人一分钟或到达客厅后已完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "跟随红衣人一分钟或到达客厅后已完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_5ca7ab53e9b3",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "跟着他走一分钟；当前任务没有唯一指向。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+              "reply_spec": {
+                "kind": "TARGET_REF"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定要跟随的目标（如人、猫、狗或移动机器人）。",
+                "reply_spec": {
+                  "kind": "TARGET_REF"
+                },
+                "raw_text": "红衣人",
+                "raw_turns": [
+                  "红衣人"
+                ],
+                "value": "红衣人"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "跟随红衣人一分钟或到达客厅后已完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

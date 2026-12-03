@@ -1,0 +1,1508 @@
+{
+  "test_id": "S09-10",
+  "original_instruction": "等三十秒再读厨房通知牌",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_7d34f837d941",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "等三十秒再读厨房通知牌",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "kitchen_left_upper",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "WAIT",
+        "args": {
+          "duration_seconds": 30
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "elapsed_seconds": 30,
+          "completion_reason": "DURATION_ELAPSED"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": [],
+          "answer_status": "REFERENT_NOT_FOUND",
+          "answer": {
+            "type": "TEXT",
+            "value": null
+          },
+          "bindings": [
+            {
+              "name": "subject",
+              "ref": "通知卡",
+              "binding": "UNIQUE",
+              "origin": "QUESTION",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 30,
+          "summary": "当前指定范围内未找到所需对象。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "厨房通知牌上写了什么？",
+            "answer_type": "TEXT"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "TEXT",
+            "value": "今晚吃面"
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "通知卡",
+              "binding": "UNIQUE",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "通知卡"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 30,
+          "summary": "通知卡写着“今晚吃面”。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "TEXT",
+                  "value": "今晚吃面"
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "通知卡"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "通知卡写着“今晚吃面”。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "TEXT",
+                  "value": "今晚吃面"
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "通知卡"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "通知卡写着“今晚吃面”。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房通知牌上写着：今晚吃面。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房通知牌上写着：今晚吃面。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "厨房通知牌上写着：今晚吃面。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "TEXT",
+                  "value": "今晚吃面"
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "通知卡"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "通知卡写着“今晚吃面”。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房通知牌上写着：今晚吃面。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房通知牌上写着：今晚吃面。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 30
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "TEXT",
+                  "value": "今晚吃面"
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "通知卡"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "通知卡写着“今晚吃面”。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房通知牌上写着：今晚吃面。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房通知牌上写着：今晚吃面。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 5,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_7d34f837d941",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "等三十秒再读厨房通知牌",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "kitchen_left_upper",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "WAIT",
+              "args": {
+                "duration_seconds": 30
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "elapsed_seconds": 30,
+                "completion_reason": "DURATION_ELAPSED"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "TEXT",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "当前指定范围内未找到所需对象。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "厨房通知牌上写了什么？",
+                  "answer_type": "TEXT"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "TEXT",
+                  "value": "今晚吃面"
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "通知卡",
+                    "binding": "UNIQUE",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "通知卡"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 30,
+                "summary": "通知卡写着“今晚吃面”。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房通知牌上写着：今晚吃面。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房通知牌上写着：今晚吃面。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 30,
+        "completed_at_seconds": 30
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 6,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

@@ -1,0 +1,58 @@
+{
+  "status": "OFFLINE_VALIDATED_REAL_INFERENCE_NOT_RUN",
+  "request_invariants": {
+    "kind": "OFFLINE_REQUEST_INVARIANTS",
+    "registered_episodes": 448,
+    "combined_development_per_model": 152,
+    "ablation_per_model_per_variant": 24,
+    "SAB_per_model": {
+      "S": 49,
+      "A": 45,
+      "B": 58
+    },
+    "request_comparisons": 1216,
+    "exact_R20_initial_requests": 304,
+    "only_system_text_changed": true,
+    "user_and_events_unchanged": true,
+    "schema_and_sampling_unchanged": true,
+    "models_differ_only_model_id": true,
+    "factor_composition": "PASS",
+    "fresh_model_calls": 0,
+    "model_accuracy": null
+  },
+  "pipeline": {
+    "kind": "SYNTHETIC_HTTP_INTEGRATION_ONLY",
+    "registered_closed_loops": 448,
+    "synthetic_responses": 504,
+    "resume_new_submissions": 0,
+    "actual_ASK_feedback_loop": "PASS",
+    "silent_fixture": "PASS",
+    "shared_review_eight_cells": "PASS",
+    "uncertain_submission_not_retried": "PASS",
+    "request_tampering_rejected": "PASS",
+    "packaging": "PASS",
+    "real_model_calls": 0,
+    "model_accuracy": null
+  },
+  "public_planner_boundary": {
+    "passed": true,
+    "forbidden_files": [
+      "panel_registry.json",
+      "prior_response_ids.json",
+      "private_fixtures.json",
+      "r20_development_reference.json",
+      "reference_reviews.json",
+      "registration.json",
+      "results.json"
+    ],
+    "files_read_count": 22
+  },
+  "shell_syntax": "PASS",
+  "checked_source_files": 84,
+  "kit_sha256": "1b9182aaf2b9d1d873ba10914d35672d0853fa9d7efc2b603fbeaee79028e30d",
+  "service_access_from_current_environment": {
+    "qwen36": "GET /models timeout",
+    "qwen35": "GET /models HTTP 502"
+  },
+  "model_accuracy": null
+}

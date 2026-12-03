@@ -1,5 +1,5 @@
 {
-  "protocol_version": "kaxinguo_feasibility_v1",
+  "protocol_version": "kaxinguo_feasibility_v3",
   "task_id": "task_001",
   "context_revision": 1,
   "current_goal": {

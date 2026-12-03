@@ -1,0 +1,17 @@
+{
+  "r20_return_sha256": "2515ca05d0455915d204ae5def22f11d6dfe7d34616974f215b945b97b5dde81",
+  "r20_reviewed_development": {
+    "qwen36": 102,
+    "qwen35": 91
+  },
+  "r20_reviewed_full": {
+    "qwen36": 188,
+    "qwen35": 177
+  },
+  "r20_development_denominator": 152,
+  "r20_full_denominator": 294,
+  "r20_common_contract_sha256": "0b222271539f44ee21e20b7470279b008be1abc5de41c7671ac552e2525ec14a",
+  "r20_review_csv_sha256": "0aaf045a822079d8e6a3501128f91d7960c319fac0afbc36e2e0eb7e401dd467",
+  "prior_response_id_count": 9226,
+  "frozen_parent_directory": "parent_r20"
+}

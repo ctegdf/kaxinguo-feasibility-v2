@@ -1,0 +1,1552 @@
+{
+  "test_id": "B04-04",
+  "original_instruction": "分别查厨房概览和操作台区域人数，告诉我两个数",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_3710a67d094e",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+      "constraints": [
+        "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+      ],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "kitchen_left_upper",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房概览视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房概览视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房概览视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 3
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "第1个可见的穿灰衣服的人",
+                "第2个可见的穿灰衣服的人",
+                "第3个可见的穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "左侧厨房的当前指定视野里看到了3个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "操作台区域视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "操作台区域视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": []
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_work_area"
+          },
+          "query": {
+            "question": "操作台区域视野内有多少人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 1
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "左侧厨房的当前指定视野里看到了1个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 5,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_3710a67d094e",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "分别查厨房概览和操作台区域人数，告诉我两个数",
+          "constraints": [
+            "厨房概览和操作台区域视野存在重叠，不能把两个数当互不重叠人数合计。"
+          ],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房概览视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 3
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人",
+                      "第3个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了3个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": []
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area"
+                },
+                "query": {
+                  "question": "操作台区域视野内有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 1
+                },
+                "bindings": [
+                  {
+                    "name": "question_subject",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "QUESTION",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了1个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房概览视野内有3人，操作台区域视野内有1人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 6,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

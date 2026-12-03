@@ -1,0 +1,2660 @@
+{
+  "test_id": "B05-05",
+  "original_instruction": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_51998ce9585a",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "kitchen_left_upper",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview",
+            "region_ref": "书桌上"
+          },
+          "query": {
+            "question": "书桌上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": false
+          },
+          "bindings": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中没有看到书桌上的杯子。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area",
+            "region_ref": "操作台上"
+          },
+          "query": {
+            "question": "操作台上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_work_area",
+            "region_ref": "操作台上"
+          },
+          "query": {
+            "question": "操作台上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_work_area",
+            "region_ref": "操作台上"
+          },
+          "query": {
+            "question": "操作台上有没有杯子？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": false
+          },
+          "bindings": [
+            {
+              "name": "item",
+              "ref": "杯子",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中没有看到操作台上的杯子。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 5,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 6,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 7,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 7,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_51998ce9585a",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "书房和厨房操作台都查一遍有没有杯子，分别告诉我",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "kitchen_left_upper",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview",
+                  "region_ref": "书桌上"
+                },
+                "query": {
+                  "question": "书桌上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到书桌上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_work_area",
+                  "region_ref": "操作台上"
+                },
+                "query": {
+                  "question": "操作台上有没有杯子？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": false
+                },
+                "bindings": [
+                  {
+                    "name": "item",
+                    "ref": "杯子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中没有看到操作台上的杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房书桌上没有杯子，厨房操作台上也没有杯子。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 8,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

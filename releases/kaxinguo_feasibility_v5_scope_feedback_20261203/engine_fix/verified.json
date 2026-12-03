@@ -1,0 +1,486 @@
+{
+  "scope": "R24 historical turn replay, no new inference",
+  "inputs_sha256": "1d0abb98d0c04963d2a756f3b5431c30ac7f4a6fb0b71dabadcbda8b85240dce",
+  "compiler_before_sha256": "e6563e5a2b4fea4626f70f084593f703a77b5e29c1bd83efb488b732bb98c816",
+  "registered_cases_by_split": {
+    "development": 152,
+    "heldout": 94,
+    "regression": 48
+  },
+  "registered_model_arms": 4,
+  "recorded_observe_turns": 1121,
+  "recorded_observe_by_split": {
+    "development": 506,
+    "heldout": 307,
+    "regression": 308
+  },
+  "changed_turns": [
+    [
+      "qwen35__base",
+      "S05-02",
+      "heldout",
+      2
+    ],
+    [
+      "qwen35__semantic_r24",
+      "S05-02",
+      "heldout",
+      2
+    ],
+    [
+      "qwen36__base",
+      "S05-02",
+      "heldout",
+      2
+    ],
+    [
+      "qwen36__semantic_r24",
+      "S05-02",
+      "heldout",
+      2
+    ]
+  ],
+  "unchanged_observe_turns": 1117,
+  "frozen_reference_scenarios": 294,
+  "frozen_reference_observe_proposals": 292,
+  "changed_reference_proposals": 0,
+  "focus_before": {
+    "qwen35__base": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别",
+      "turn": 2
+    },
+    "qwen35__semantic_r24": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别",
+      "turn": 2
+    },
+    "qwen36__base": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别",
+      "turn": 2
+    },
+    "qwen36__semantic_r24": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别",
+      "turn": 2
+    }
+  },
+  "focus_after": {
+    "qwen35__base": {
+      "turn": 2,
+      "receipt": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里的人分别在做什么？",
+            "answer_type": "LIST"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "LIST",
+            "value": [
+              {
+                "target_ref": "红衣人",
+                "description": "看书"
+              },
+              {
+                "target_ref": "蓝衣人",
+                "description": "整理书桌"
+              }
+            ],
+            "item_type": "RECORD"
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人",
+                "穿蓝衣服的人"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "红衣人：看书；蓝衣人：整理书桌。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_decision_state": "DECIDING",
+      "next_revision": 3,
+      "proposal_sha256": "e599f906f4dd8da44a1b2e3c6e1221cf5552bad72bc46b7296893665e21e3483"
+    },
+    "qwen35__semantic_r24": {
+      "turn": 2,
+      "receipt": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里的人分别在做什么",
+            "answer_type": "LIST"
+          },
+          "subjects": [],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "LIST",
+            "value": [
+              {
+                "target_ref": "红衣人",
+                "description": "看书"
+              },
+              {
+                "target_ref": "蓝衣人",
+                "description": "整理书桌"
+              }
+            ],
+            "item_type": "RECORD"
+          },
+          "bindings": [
+            {
+              "name": "question_subject",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "QUESTION",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人",
+                "穿蓝衣服的人"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "红衣人：看书；蓝衣人：整理书桌。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_decision_state": "DECIDING",
+      "next_revision": 3,
+      "proposal_sha256": "99726ed9318fce50b063be437c7ca105e895f58f915f1fcbfca590a4964b08d8"
+    },
+    "qwen36__base": {
+      "turn": 2,
+      "receipt": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里的人分别在做什么？",
+            "answer_type": "LIST"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "LIST",
+            "value": [
+              {
+                "target_ref": "红衣人",
+                "description": "看书"
+              },
+              {
+                "target_ref": "蓝衣人",
+                "description": "整理书桌"
+              }
+            ],
+            "item_type": "RECORD"
+          },
+          "bindings": [
+            {
+              "name": "person",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人",
+                "穿蓝衣服的人"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "红衣人：看书；蓝衣人：整理书桌。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_decision_state": "DECIDING",
+      "next_revision": 3,
+      "proposal_sha256": "45c9bc1dd48a13756b759b3554b19710b374d9e318048db877905749be93beb0"
+    },
+    "qwen36__semantic_r24": {
+      "turn": 2,
+      "receipt": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里的人分别在做什么",
+            "answer_type": "LIST"
+          },
+          "subjects": [
+            {
+              "name": "person_in_study",
+              "ref": "书房里的人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "LIST",
+            "value": [
+              {
+                "target_ref": "红衣人",
+                "description": "看书"
+              },
+              {
+                "target_ref": "蓝衣人",
+                "description": "整理书桌"
+              }
+            ],
+            "item_type": "RECORD"
+          },
+          "bindings": [
+            {
+              "name": "person_in_study",
+              "ref": "书房里的人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的人",
+                "穿蓝衣服的人"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "红衣人：看书；蓝衣人：整理书桌。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_decision_state": "DECIDING",
+      "next_revision": 3,
+      "proposal_sha256": "27985b77caef8a35a057f6b72d3f0bc3b1d3ae7ef5b88f59fa2c0fd144f28aa7"
+    }
+  },
+  "control_before": {
+    "two_kitchen": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "reverse_order": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "one_child_filtered": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "empty_room": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "living_room": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "colloquial_verb": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "wrong_room_in_question": {
+      "error": "CONTRACT_ERROR: QUESTION_SCOPE_LOCATION_MISMATCH"
+    },
+    "narrower_subject": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "wrong_room_in_subject": {
+      "error": "CONTRACT_ERROR: QUESTION_SCOPE_LOCATION_MISMATCH"
+    },
+    "explicit_unique": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "scalar": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "mixed_clause": {
+      "error": "CONTRACT_ERROR: ENTITY_CATEGORY_NOT_DECLARED"
+    },
+    "unseen_modifier": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:隐形分别"
+    },
+    "wrong_view": {
+      "error": "CONTRACT_ERROR: VIEW_NOT_AT_CURRENT_LOCATION"
+    },
+    "future": {
+      "error": "CONTRACT_ERROR: UNSUPPORTED_CAPABILITY"
+    },
+    "compound_subjects": {
+      "error": "CONTRACT_ERROR: UNUSED_SUBJECT_CONSTRAINT"
+    },
+    "already_supported": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          },
+          {
+            "target_ref": "绿衣大人",
+            "description": "看书"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    }
+  },
+  "control_after": {
+    "two_kitchen": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          },
+          {
+            "target_ref": "绿衣大人",
+            "description": "看书"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    },
+    "reverse_order": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "绿衣大人",
+            "description": "看书"
+          },
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    },
+    "one_child_filtered": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    },
+    "empty_room": {
+      "ok": {
+        "type": "LIST",
+        "value": [],
+        "item_type": "RECORD"
+      }
+    },
+    "living_room": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "绿衣大人",
+            "description": "看书"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    },
+    "colloquial_verb": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    },
+    "wrong_room_in_question": {
+      "error": "CONTRACT_ERROR: QUESTION_SCOPE_LOCATION_MISMATCH"
+    },
+    "narrower_subject": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "wrong_room_in_subject": {
+      "error": "CONTRACT_ERROR: QUESTION_SCOPE_LOCATION_MISMATCH"
+    },
+    "explicit_unique": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "scalar": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:分别"
+    },
+    "mixed_clause": {
+      "error": "CONTRACT_ERROR: ENTITY_CATEGORY_NOT_DECLARED"
+    },
+    "unseen_modifier": {
+      "error": "SEMANTIC_REVIEW_REQUIRED: UNSUPPORTED_REFERENCE_MODIFIER:隐形分别"
+    },
+    "wrong_view": {
+      "error": "CONTRACT_ERROR: VIEW_NOT_AT_CURRENT_LOCATION"
+    },
+    "future": {
+      "error": "CONTRACT_ERROR: UNSUPPORTED_CAPABILITY"
+    },
+    "compound_subjects": {
+      "error": "CONTRACT_ERROR: UNUSED_SUBJECT_CONSTRAINT"
+    },
+    "already_supported": {
+      "ok": {
+        "type": "LIST",
+        "value": [
+          {
+            "target_ref": "黄衣小朋友",
+            "description": "画画"
+          },
+          {
+            "target_ref": "绿衣大人",
+            "description": "看书"
+          }
+        ],
+        "item_type": "RECORD"
+      }
+    }
+  },
+  "new_model_calls": 0,
+  "continuation_after_repaired_turn": "not observed"
+}

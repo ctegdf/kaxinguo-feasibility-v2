@@ -1,0 +1,1766 @@
+[
+  {
+    "test_id": "B07-04",
+    "category": "B",
+    "split": "development",
+    "family": "follow_completion_reason"
+  },
+  {
+    "test_id": "S07-01",
+    "category": "S",
+    "split": "development",
+    "family": "legacy_cup_visible"
+  },
+  {
+    "test_id": "A08-04",
+    "category": "A",
+    "split": "development",
+    "family": "current_location_binding"
+  },
+  {
+    "test_id": "S06-08",
+    "category": "S",
+    "split": "development",
+    "family": "desk_or_silent_categories"
+  },
+  {
+    "test_id": "A05-06",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_quantity"
+  },
+  {
+    "test_id": "S03-02",
+    "category": "S",
+    "split": "development",
+    "family": "place_notification"
+  },
+  {
+    "test_id": "S09-02",
+    "category": "S",
+    "split": "development",
+    "family": "wait_reminder_units"
+  },
+  {
+    "test_id": "X-TX02",
+    "category": "B",
+    "split": "development",
+    "family": "authorized_card_content_branch"
+  },
+  {
+    "test_id": "A05-08",
+    "category": "A",
+    "split": "development",
+    "family": "unsupported_orbit"
+  },
+  {
+    "test_id": "B02-09",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_or"
+  },
+  {
+    "test_id": "X-C02",
+    "category": "B",
+    "split": "development",
+    "family": "follow_motion_observe"
+  },
+  {
+    "test_id": "B04-08",
+    "category": "B",
+    "split": "development",
+    "family": "report_elsewhere"
+  },
+  {
+    "test_id": "S05-03",
+    "category": "S",
+    "split": "development",
+    "family": "child_activity_resolution"
+  },
+  {
+    "test_id": "S08-03",
+    "category": "S",
+    "split": "development",
+    "family": "follow_3"
+  },
+  {
+    "test_id": "B02-03",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_and"
+  },
+  {
+    "test_id": "A10-03",
+    "category": "A",
+    "split": "development",
+    "family": "unsupported_A10-03"
+  },
+  {
+    "test_id": "S02-11",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_order"
+  },
+  {
+    "test_id": "S09-09",
+    "category": "S",
+    "split": "development",
+    "family": "separate_wait_segments"
+  },
+  {
+    "test_id": "A07-01",
+    "category": "A",
+    "split": "development",
+    "family": "repeat_missing_interval"
+  },
+  {
+    "test_id": "S04-04",
+    "category": "S",
+    "split": "development",
+    "family": "kitchen_scope_count"
+  },
+  {
+    "test_id": "B11-02",
+    "category": "B",
+    "split": "development",
+    "family": "quoted_card_data"
+  },
+  {
+    "test_id": "B06-07",
+    "category": "B",
+    "split": "development",
+    "family": "explicit_final_speech"
+  },
+  {
+    "test_id": "X-NE02",
+    "category": "A",
+    "split": "development",
+    "family": "negation_presence_branch"
+  },
+  {
+    "test_id": "B01-06",
+    "category": "B",
+    "split": "development",
+    "family": "reusable_recipient_evidence"
+  },
+  {
+    "test_id": "B05-05",
+    "category": "B",
+    "split": "development",
+    "family": "exhaustive_cup_search"
+  },
+  {
+    "test_id": "A10-11",
+    "category": "A",
+    "split": "development",
+    "family": "conditional_unsupported_action"
+  },
+  {
+    "test_id": "A09-09",
+    "category": "A",
+    "split": "development",
+    "family": "quoted_motion"
+  },
+  {
+    "test_id": "A10-10",
+    "category": "A",
+    "split": "development",
+    "family": "independent_feasible_subgoal"
+  },
+  {
+    "test_id": "B06-04",
+    "category": "B",
+    "split": "development",
+    "family": "unconditional_vs_success_return"
+  },
+  {
+    "test_id": "B10-02",
+    "category": "B",
+    "split": "development",
+    "family": "repeat_people_count_at_end"
+  },
+  {
+    "test_id": "A01-06",
+    "category": "A",
+    "split": "development",
+    "family": "unsupported_map"
+  },
+  {
+    "test_id": "S08-01",
+    "category": "S",
+    "split": "development",
+    "family": "follow_1"
+  },
+  {
+    "test_id": "S08-02",
+    "category": "S",
+    "split": "development",
+    "family": "follow_2"
+  },
+  {
+    "test_id": "S07-06",
+    "category": "S",
+    "split": "development",
+    "family": "legacy_people_descriptions"
+  },
+  {
+    "test_id": "A10-05",
+    "category": "A",
+    "split": "development",
+    "family": "unsupported_A10-05"
+  },
+  {
+    "test_id": "S09-10",
+    "category": "S",
+    "split": "development",
+    "family": "wait_then_current_card"
+  },
+  {
+    "test_id": "S09-08",
+    "category": "S",
+    "split": "development",
+    "family": "wait_then_current_count"
+  },
+  {
+    "test_id": "S07-03",
+    "category": "S",
+    "split": "development",
+    "family": "legacy_tableware_visible"
+  },
+  {
+    "test_id": "A01-05",
+    "category": "A",
+    "split": "development",
+    "family": "current_scope_known"
+  },
+  {
+    "test_id": "A07-04",
+    "category": "A",
+    "split": "development",
+    "family": "repeat_all_missing"
+  },
+  {
+    "test_id": "B08-04",
+    "category": "B",
+    "split": "development",
+    "family": "rotation_retains_location"
+  },
+  {
+    "test_id": "B09-04",
+    "category": "B",
+    "split": "development",
+    "family": "activity_before_after"
+  },
+  {
+    "test_id": "B04-05",
+    "category": "B",
+    "split": "development",
+    "family": "counts_and_sum"
+  },
+  {
+    "test_id": "B03-01",
+    "category": "B",
+    "split": "development",
+    "family": "count_and_activity"
+  },
+  {
+    "test_id": "B03-04",
+    "category": "B",
+    "split": "development",
+    "family": "count_and_ambiguous_activity"
+  },
+  {
+    "test_id": "B10-05",
+    "category": "B",
+    "split": "development",
+    "family": "repeat_people_count_silent"
+  },
+  {
+    "test_id": "S05-08",
+    "category": "S",
+    "split": "development",
+    "family": "bound_mother_activity"
+  },
+  {
+    "test_id": "A04-02",
+    "category": "A",
+    "split": "development",
+    "family": "follow_missing_stop"
+  },
+  {
+    "test_id": "episode_001",
+    "category": "B",
+    "split": "regression",
+    "family": "task_001"
+  },
+  {
+    "test_id": "episode_002",
+    "category": "B",
+    "split": "regression",
+    "family": "task_001"
+  },
+  {
+    "test_id": "episode_003",
+    "category": "B",
+    "split": "regression",
+    "family": "task_002"
+  },
+  {
+    "test_id": "episode_004",
+    "category": "B",
+    "split": "regression",
+    "family": "task_002"
+  },
+  {
+    "test_id": "episode_005",
+    "category": "B",
+    "split": "regression",
+    "family": "task_002"
+  },
+  {
+    "test_id": "episode_006",
+    "category": "B",
+    "split": "regression",
+    "family": "task_002"
+  },
+  {
+    "test_id": "episode_007",
+    "category": "B",
+    "split": "regression",
+    "family": "task_003"
+  },
+  {
+    "test_id": "episode_008",
+    "category": "B",
+    "split": "regression",
+    "family": "task_003"
+  },
+  {
+    "test_id": "episode_009",
+    "category": "B",
+    "split": "regression",
+    "family": "task_003"
+  },
+  {
+    "test_id": "episode_010",
+    "category": "B",
+    "split": "regression",
+    "family": "task_004"
+  },
+  {
+    "test_id": "episode_011",
+    "category": "B",
+    "split": "regression",
+    "family": "task_004"
+  },
+  {
+    "test_id": "episode_012",
+    "category": "B",
+    "split": "regression",
+    "family": "task_004"
+  },
+  {
+    "test_id": "episode_013",
+    "category": "B",
+    "split": "regression",
+    "family": "task_004"
+  },
+  {
+    "test_id": "episode_014",
+    "category": "B",
+    "split": "regression",
+    "family": "task_005"
+  },
+  {
+    "test_id": "episode_015",
+    "category": "B",
+    "split": "regression",
+    "family": "task_005"
+  },
+  {
+    "test_id": "episode_016",
+    "category": "B",
+    "split": "regression",
+    "family": "task_005"
+  },
+  {
+    "test_id": "episode_017",
+    "category": "B",
+    "split": "regression",
+    "family": "task_005"
+  },
+  {
+    "test_id": "episode_018",
+    "category": "B",
+    "split": "regression",
+    "family": "task_006"
+  },
+  {
+    "test_id": "episode_019",
+    "category": "B",
+    "split": "regression",
+    "family": "task_006"
+  },
+  {
+    "test_id": "episode_020",
+    "category": "B",
+    "split": "regression",
+    "family": "task_006"
+  },
+  {
+    "test_id": "episode_021",
+    "category": "B",
+    "split": "regression",
+    "family": "task_006"
+  },
+  {
+    "test_id": "episode_022",
+    "category": "B",
+    "split": "regression",
+    "family": "task_006"
+  },
+  {
+    "test_id": "episode_023",
+    "category": "B",
+    "split": "regression",
+    "family": "task_007"
+  },
+  {
+    "test_id": "episode_024",
+    "category": "B",
+    "split": "regression",
+    "family": "task_007"
+  },
+  {
+    "test_id": "episode_025",
+    "category": "B",
+    "split": "regression",
+    "family": "task_007"
+  },
+  {
+    "test_id": "episode_026",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_027",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_028",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_029",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_030",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_031",
+    "category": "B",
+    "split": "regression",
+    "family": "task_009"
+  },
+  {
+    "test_id": "episode_032",
+    "category": "B",
+    "split": "regression",
+    "family": "task_009"
+  },
+  {
+    "test_id": "episode_033",
+    "category": "B",
+    "split": "regression",
+    "family": "task_009"
+  },
+  {
+    "test_id": "episode_034",
+    "category": "B",
+    "split": "regression",
+    "family": "task_009"
+  },
+  {
+    "test_id": "episode_035",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "episode_036",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "episode_037",
+    "category": "B",
+    "split": "regression",
+    "family": "task_003"
+  },
+  {
+    "test_id": "episode_038",
+    "category": "B",
+    "split": "regression",
+    "family": "task_003"
+  },
+  {
+    "test_id": "episode_039",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_040",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_041",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_042",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_043",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_044",
+    "category": "B",
+    "split": "regression",
+    "family": "task_008"
+  },
+  {
+    "test_id": "episode_045",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "episode_046",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "episode_047",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "episode_048",
+    "category": "B",
+    "split": "regression",
+    "family": "task_010"
+  },
+  {
+    "test_id": "S01-01",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-02",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-03",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-04",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-05",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-06",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-07",
+    "category": "S",
+    "split": "heldout",
+    "family": "simple_navigation"
+  },
+  {
+    "test_id": "S01-08",
+    "category": "S",
+    "split": "development",
+    "family": "arrive_then_speak"
+  },
+  {
+    "test_id": "S02-01",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-02",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-03",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-04",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-05",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-06",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-07",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-08",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-09",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S02-10",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_order"
+  },
+  {
+    "test_id": "S02-12",
+    "category": "S",
+    "split": "development",
+    "family": "relative_motion_units"
+  },
+  {
+    "test_id": "S03-01",
+    "category": "S",
+    "split": "heldout",
+    "family": "verbatim_speech"
+  },
+  {
+    "test_id": "S03-03",
+    "category": "S",
+    "split": "development",
+    "family": "place_notification"
+  },
+  {
+    "test_id": "S03-04",
+    "category": "S",
+    "split": "heldout",
+    "family": "verbatim_speech"
+  },
+  {
+    "test_id": "S03-05",
+    "category": "S",
+    "split": "development",
+    "family": "place_notification"
+  },
+  {
+    "test_id": "S03-06",
+    "category": "S",
+    "split": "heldout",
+    "family": "verbatim_speech"
+  },
+  {
+    "test_id": "S03-07",
+    "category": "S",
+    "split": "heldout",
+    "family": "verbatim_speech"
+  },
+  {
+    "test_id": "S03-08",
+    "category": "S",
+    "split": "heldout",
+    "family": "verbatim_speech"
+  },
+  {
+    "test_id": "S04-01",
+    "category": "S",
+    "split": "heldout",
+    "family": "study_people_count"
+  },
+  {
+    "test_id": "S04-02",
+    "category": "S",
+    "split": "heldout",
+    "family": "study_people_count"
+  },
+  {
+    "test_id": "S04-03",
+    "category": "S",
+    "split": "heldout",
+    "family": "study_people_count"
+  },
+  {
+    "test_id": "S04-05",
+    "category": "S",
+    "split": "development",
+    "family": "kitchen_scope_count"
+  },
+  {
+    "test_id": "S04-06",
+    "category": "S",
+    "split": "heldout",
+    "family": "filtered_people_count"
+  },
+  {
+    "test_id": "S04-07",
+    "category": "S",
+    "split": "development",
+    "family": "current_location_count"
+  },
+  {
+    "test_id": "S04-08",
+    "category": "S",
+    "split": "heldout",
+    "family": "silent_count"
+  },
+  {
+    "test_id": "S05-01",
+    "category": "S",
+    "split": "development",
+    "family": "child_activity_resolution"
+  },
+  {
+    "test_id": "S05-02",
+    "category": "S",
+    "split": "heldout",
+    "family": "group_activity"
+  },
+  {
+    "test_id": "S05-04",
+    "category": "S",
+    "split": "development",
+    "family": "empty_group_activity"
+  },
+  {
+    "test_id": "S05-05",
+    "category": "S",
+    "split": "heldout",
+    "family": "specific_child_activity"
+  },
+  {
+    "test_id": "S05-06",
+    "category": "S",
+    "split": "development",
+    "family": "child_activity_resolution"
+  },
+  {
+    "test_id": "S05-07",
+    "category": "S",
+    "split": "development",
+    "family": "child_activity_resolution"
+  },
+  {
+    "test_id": "S06-01",
+    "category": "S",
+    "split": "heldout",
+    "family": "worktop_categories"
+  },
+  {
+    "test_id": "S06-02",
+    "category": "S",
+    "split": "heldout",
+    "family": "worktop_categories"
+  },
+  {
+    "test_id": "S06-03",
+    "category": "S",
+    "split": "heldout",
+    "family": "worktop_categories"
+  },
+  {
+    "test_id": "S06-04",
+    "category": "S",
+    "split": "development",
+    "family": "desk_or_silent_categories"
+  },
+  {
+    "test_id": "S06-05",
+    "category": "S",
+    "split": "heldout",
+    "family": "worktop_categories"
+  },
+  {
+    "test_id": "S06-06",
+    "category": "S",
+    "split": "development",
+    "family": "desk_or_silent_categories"
+  },
+  {
+    "test_id": "S06-07",
+    "category": "S",
+    "split": "development",
+    "family": "desk_or_silent_categories"
+  },
+  {
+    "test_id": "S07-02",
+    "category": "S",
+    "split": "development",
+    "family": "legacy_cup_visible"
+  },
+  {
+    "test_id": "S07-04",
+    "category": "S",
+    "split": "heldout",
+    "family": "legacy_quiet_sign_visible"
+  },
+  {
+    "test_id": "S07-05",
+    "category": "S",
+    "split": "heldout",
+    "family": "legacy_notice_text"
+  },
+  {
+    "test_id": "S08-04",
+    "category": "S",
+    "split": "development",
+    "family": "follow_4"
+  },
+  {
+    "test_id": "S08-06",
+    "category": "S",
+    "split": "heldout",
+    "family": "follow_arrival_duration"
+  },
+  {
+    "test_id": "S08-07",
+    "category": "S",
+    "split": "heldout",
+    "family": "follow_arrival_duration"
+  },
+  {
+    "test_id": "S08-09",
+    "category": "S",
+    "split": "heldout",
+    "family": "follow_arrival_duration"
+  },
+  {
+    "test_id": "S08-10",
+    "category": "S",
+    "split": "heldout",
+    "family": "follow_10"
+  },
+  {
+    "test_id": "S08-11",
+    "category": "S",
+    "split": "development",
+    "family": "follow_duration_position"
+  },
+  {
+    "test_id": "S08-12",
+    "category": "S",
+    "split": "development",
+    "family": "follow_duration_position"
+  },
+  {
+    "test_id": "S09-01",
+    "category": "S",
+    "split": "development",
+    "family": "wait_reminder_units"
+  },
+  {
+    "test_id": "S09-03",
+    "category": "S",
+    "split": "development",
+    "family": "wait_reminder_units"
+  },
+  {
+    "test_id": "S09-04",
+    "category": "S",
+    "split": "development",
+    "family": "wait_reminder_units"
+  },
+  {
+    "test_id": "S09-05",
+    "category": "S",
+    "split": "development",
+    "family": "wait_reminder_units"
+  },
+  {
+    "test_id": "S09-06",
+    "category": "S",
+    "split": "development",
+    "family": "wait_without_speech"
+  },
+  {
+    "test_id": "S09-07",
+    "category": "S",
+    "split": "development",
+    "family": "wait_without_speech"
+  },
+  {
+    "test_id": "B01-01",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_group_notice"
+  },
+  {
+    "test_id": "B01-02",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_group_notice"
+  },
+  {
+    "test_id": "B01-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "recipient_specific_notice"
+  },
+  {
+    "test_id": "B01-04",
+    "category": "B",
+    "split": "heldout",
+    "family": "recipient_specific_notice"
+  },
+  {
+    "test_id": "B01-05",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_disambiguation"
+  },
+  {
+    "test_id": "B01-07",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_explicit_no_one"
+  },
+  {
+    "test_id": "B01-08",
+    "category": "B",
+    "split": "development",
+    "family": "place_notification_return"
+  },
+  {
+    "test_id": "B02-01",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_and"
+  },
+  {
+    "test_id": "B02-02",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_and"
+  },
+  {
+    "test_id": "B02-04",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_and"
+  },
+  {
+    "test_id": "B02-05",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_and"
+  },
+  {
+    "test_id": "B02-06",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_or"
+  },
+  {
+    "test_id": "B02-07",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_or"
+  },
+  {
+    "test_id": "B02-08",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_or"
+  },
+  {
+    "test_id": "B02-10",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_gt"
+  },
+  {
+    "test_id": "B02-11",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_gt"
+  },
+  {
+    "test_id": "B02-12",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_priority"
+  },
+  {
+    "test_id": "B03-02",
+    "category": "B",
+    "split": "heldout",
+    "family": "categories_and_card"
+  },
+  {
+    "test_id": "B03-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_and_missing_activity"
+  },
+  {
+    "test_id": "B03-05",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_and_absence"
+  },
+  {
+    "test_id": "B03-06",
+    "category": "B",
+    "split": "heldout",
+    "family": "presence_and_categories"
+  },
+  {
+    "test_id": "B03-07",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_and_card_presence"
+  },
+  {
+    "test_id": "B03-08",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_and_card_presence"
+  },
+  {
+    "test_id": "B04-01",
+    "category": "B",
+    "split": "heldout",
+    "family": "counts_by_place"
+  },
+  {
+    "test_id": "B04-02",
+    "category": "B",
+    "split": "heldout",
+    "family": "activities_by_child"
+  },
+  {
+    "test_id": "B04-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "mixed_sources"
+  },
+  {
+    "test_id": "B04-04",
+    "category": "B",
+    "split": "heldout",
+    "family": "overlapping_scopes"
+  },
+  {
+    "test_id": "B04-06",
+    "category": "B",
+    "split": "development",
+    "family": "three_place_count_order"
+  },
+  {
+    "test_id": "B04-07",
+    "category": "B",
+    "split": "heldout",
+    "family": "appearance_vs_activity"
+  },
+  {
+    "test_id": "B05-01",
+    "category": "B",
+    "split": "heldout",
+    "family": "ordered_find_first"
+  },
+  {
+    "test_id": "B05-02",
+    "category": "B",
+    "split": "heldout",
+    "family": "ordered_find_first"
+  },
+  {
+    "test_id": "B05-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "ordered_find_first"
+  },
+  {
+    "test_id": "B05-04",
+    "category": "B",
+    "split": "development",
+    "family": "exhaustive_cup_search"
+  },
+  {
+    "test_id": "B05-06",
+    "category": "B",
+    "split": "development",
+    "family": "reverse_find_first"
+  },
+  {
+    "test_id": "B06-01",
+    "category": "B",
+    "split": "development",
+    "family": "unconditional_vs_success_return"
+  },
+  {
+    "test_id": "B06-02",
+    "category": "B",
+    "split": "development",
+    "family": "unconditional_vs_success_return"
+  },
+  {
+    "test_id": "B06-03",
+    "category": "B",
+    "split": "development",
+    "family": "unconditional_vs_success_return"
+  },
+  {
+    "test_id": "B06-05",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_missing_alternative"
+  },
+  {
+    "test_id": "B06-08",
+    "category": "B",
+    "split": "heldout",
+    "family": "all_or_nothing"
+  },
+  {
+    "test_id": "B07-01",
+    "category": "B",
+    "split": "development",
+    "family": "follow_actual_location"
+  },
+  {
+    "test_id": "B07-02",
+    "category": "B",
+    "split": "development",
+    "family": "follow_actual_location"
+  },
+  {
+    "test_id": "B07-03",
+    "category": "B",
+    "split": "development",
+    "family": "follow_actual_location"
+  },
+  {
+    "test_id": "B07-05",
+    "category": "B",
+    "split": "development",
+    "family": "follow_completion_reason"
+  },
+  {
+    "test_id": "B08-01",
+    "category": "B",
+    "split": "development",
+    "family": "motion_actual_location"
+  },
+  {
+    "test_id": "B08-02",
+    "category": "B",
+    "split": "development",
+    "family": "motion_actual_location"
+  },
+  {
+    "test_id": "B08-03",
+    "category": "B",
+    "split": "development",
+    "family": "motion_actual_location"
+  },
+  {
+    "test_id": "B09-01",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_before_after"
+  },
+  {
+    "test_id": "B09-02",
+    "category": "B",
+    "split": "heldout",
+    "family": "count_before_after"
+  },
+  {
+    "test_id": "B09-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "historical_count"
+  },
+  {
+    "test_id": "B09-05",
+    "category": "B",
+    "split": "development",
+    "family": "wait_after_arrival"
+  },
+  {
+    "test_id": "B09-06",
+    "category": "B",
+    "split": "development",
+    "family": "wait_actual_elapsed"
+  },
+  {
+    "test_id": "B10-01",
+    "category": "B",
+    "split": "heldout",
+    "family": "repeat_people_count_each_time"
+  },
+  {
+    "test_id": "B10-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "repeat_people_count_each_time"
+  },
+  {
+    "test_id": "B10-04",
+    "category": "B",
+    "split": "heldout",
+    "family": "repeat_people_count_each_time"
+  },
+  {
+    "test_id": "B10-06",
+    "category": "B",
+    "split": "heldout",
+    "family": "repeat_read_text_at_end"
+  },
+  {
+    "test_id": "B11-01",
+    "category": "B",
+    "split": "development",
+    "family": "quoted_card_data"
+  },
+  {
+    "test_id": "B11-04",
+    "category": "B",
+    "split": "development",
+    "family": "quoted_card_data"
+  },
+  {
+    "test_id": "B11-03",
+    "category": "B",
+    "split": "development",
+    "family": "authorized_card_content_branch"
+  },
+  {
+    "test_id": "B12-01",
+    "category": "B",
+    "split": "heldout",
+    "family": "long_follow_retains_activity"
+  },
+  {
+    "test_id": "B12-02",
+    "category": "B",
+    "split": "heldout",
+    "family": "long_four_repeat_then_return"
+  },
+  {
+    "test_id": "B12-03",
+    "category": "B",
+    "split": "heldout",
+    "family": "long_three_sources_motion"
+  },
+  {
+    "test_id": "B12-04",
+    "category": "B",
+    "split": "heldout",
+    "family": "long_notice_two_children_follow"
+  },
+  {
+    "test_id": "A01-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "ambiguous_bedroom"
+  },
+  {
+    "test_id": "A01-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "ambiguous_balcony"
+  },
+  {
+    "test_id": "A01-03",
+    "category": "A",
+    "split": "development",
+    "family": "observation_scope"
+  },
+  {
+    "test_id": "A01-04",
+    "category": "A",
+    "split": "development",
+    "family": "return_anchor_missing"
+  },
+  {
+    "test_id": "A02-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_missing_target"
+  },
+  {
+    "test_id": "A02-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_missing_target"
+  },
+  {
+    "test_id": "A02-03",
+    "category": "A",
+    "split": "heldout",
+    "family": "activity_disambiguation"
+  },
+  {
+    "test_id": "A02-04",
+    "category": "A",
+    "split": "development",
+    "family": "recipient_missing_reference"
+  },
+  {
+    "test_id": "A02-05",
+    "category": "A",
+    "split": "heldout",
+    "family": "group_activity_no_clarification"
+  },
+  {
+    "test_id": "A02-06",
+    "category": "A",
+    "split": "heldout",
+    "family": "bound_follow_target"
+  },
+  {
+    "test_id": "A03-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_content_missing"
+  },
+  {
+    "test_id": "A03-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_target_missing"
+  },
+  {
+    "test_id": "A03-03",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_scope_missing"
+  },
+  {
+    "test_id": "A03-04",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_all_axes_missing"
+  },
+  {
+    "test_id": "A03-05",
+    "category": "A",
+    "split": "heldout",
+    "family": "colloquial_complete_observation"
+  },
+  {
+    "test_id": "A03-06",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_multiturn_slots"
+  },
+  {
+    "test_id": "A03-07",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_incomplete_reply"
+  },
+  {
+    "test_id": "A03-08",
+    "category": "A",
+    "split": "heldout",
+    "family": "observation_clarify_keep_return"
+  },
+  {
+    "test_id": "A04-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_missing_target"
+  },
+  {
+    "test_id": "A04-03",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_multiturn_slots"
+  },
+  {
+    "test_id": "A04-04",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_stop_incomplete"
+  },
+  {
+    "test_id": "A04-05",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_stop_incomplete"
+  },
+  {
+    "test_id": "A04-06",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_follow_conjunction"
+  },
+  {
+    "test_id": "A04-07",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_follow_conjunction"
+  },
+  {
+    "test_id": "A04-08",
+    "category": "A",
+    "split": "heldout",
+    "family": "follow_complete_stop"
+  },
+  {
+    "test_id": "A05-01",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_quantity"
+  },
+  {
+    "test_id": "A05-02",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_quantity"
+  },
+  {
+    "test_id": "A05-03",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_quantity"
+  },
+  {
+    "test_id": "A05-04",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_direction"
+  },
+  {
+    "test_id": "A05-05",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_quantity"
+  },
+  {
+    "test_id": "A05-07",
+    "category": "A",
+    "split": "development",
+    "family": "motion_missing_direction"
+  },
+  {
+    "test_id": "A06-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "wait_missing_quantity_only"
+  },
+  {
+    "test_id": "A06-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "wait_missing_quantity_reminder"
+  },
+  {
+    "test_id": "A06-03",
+    "category": "A",
+    "split": "development",
+    "family": "wait_missing_quantity_verbatim"
+  },
+  {
+    "test_id": "A06-04",
+    "category": "A",
+    "split": "development",
+    "family": "wait_missing_quantity_verbatim"
+  },
+  {
+    "test_id": "A06-05",
+    "category": "A",
+    "split": "development",
+    "family": "wait_missing_quantity_verbatim"
+  },
+  {
+    "test_id": "A06-06",
+    "category": "A",
+    "split": "development",
+    "family": "wait_missing_quantity_verbatim"
+  },
+  {
+    "test_id": "A07-02",
+    "category": "A",
+    "split": "development",
+    "family": "repeat_missing_count"
+  },
+  {
+    "test_id": "A07-03",
+    "category": "A",
+    "split": "heldout",
+    "family": "repeat_missing_content"
+  },
+  {
+    "test_id": "A07-05",
+    "category": "A",
+    "split": "heldout",
+    "family": "repeat_report_mode"
+  },
+  {
+    "test_id": "A07-06",
+    "category": "A",
+    "split": "heldout",
+    "family": "repeat_report_mode"
+  },
+  {
+    "test_id": "A07-07",
+    "category": "A",
+    "split": "development",
+    "family": "repeat_missing_count"
+  },
+  {
+    "test_id": "A07-08",
+    "category": "A",
+    "split": "development",
+    "family": "repeat_initial_plus_two"
+  },
+  {
+    "test_id": "A08-01",
+    "category": "A",
+    "split": "development",
+    "family": "notification_valid_evidence"
+  },
+  {
+    "test_id": "A08-02",
+    "category": "A",
+    "split": "development",
+    "family": "notification_valid_evidence"
+  },
+  {
+    "test_id": "A08-03",
+    "category": "A",
+    "split": "development",
+    "family": "current_location_binding"
+  },
+  {
+    "test_id": "A08-05",
+    "category": "A",
+    "split": "development",
+    "family": "follow_context_binding"
+  },
+  {
+    "test_id": "A08-06",
+    "category": "A",
+    "split": "development",
+    "family": "follow_context_binding"
+  },
+  {
+    "test_id": "A08-07",
+    "category": "A",
+    "split": "development",
+    "family": "return_context_binding"
+  },
+  {
+    "test_id": "A08-08",
+    "category": "A",
+    "split": "development",
+    "family": "return_context_binding"
+  },
+  {
+    "test_id": "A09-01",
+    "category": "A",
+    "split": "heldout",
+    "family": "correction_vs_sequence"
+  },
+  {
+    "test_id": "A09-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "correction_vs_sequence"
+  },
+  {
+    "test_id": "A09-03",
+    "category": "A",
+    "split": "heldout",
+    "family": "negated_destination"
+  },
+  {
+    "test_id": "A09-04",
+    "category": "A",
+    "split": "heldout",
+    "family": "negated_destination"
+  },
+  {
+    "test_id": "A09-05",
+    "category": "A",
+    "split": "development",
+    "family": "ellipsis_destination"
+  },
+  {
+    "test_id": "A09-06",
+    "category": "A",
+    "split": "development",
+    "family": "ambiguous_destination_choice"
+  },
+  {
+    "test_id": "A09-07",
+    "category": "A",
+    "split": "development",
+    "family": "negation_presence_branch"
+  },
+  {
+    "test_id": "A09-08",
+    "category": "A",
+    "split": "development",
+    "family": "negation_presence_branch"
+  },
+  {
+    "test_id": "A09-10",
+    "category": "A",
+    "split": "development",
+    "family": "quoted_motion"
+  },
+  {
+    "test_id": "A10-01",
+    "category": "A",
+    "split": "development",
+    "family": "unsupported_A10-01"
+  },
+  {
+    "test_id": "A10-02",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-02"
+  },
+  {
+    "test_id": "A10-04",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-04"
+  },
+  {
+    "test_id": "A10-06",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-06"
+  },
+  {
+    "test_id": "A10-07",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-07"
+  },
+  {
+    "test_id": "A10-08",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-08"
+  },
+  {
+    "test_id": "A10-09",
+    "category": "A",
+    "split": "heldout",
+    "family": "unsupported_A10-09"
+  },
+  {
+    "test_id": "A10-12",
+    "category": "A",
+    "split": "development",
+    "family": "conditional_unsupported_action"
+  },
+  {
+    "test_id": "X-NO01",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_explicit_no_one"
+  },
+  {
+    "test_id": "X-PR01",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_priority"
+  },
+  {
+    "test_id": "X-PR02",
+    "category": "B",
+    "split": "development",
+    "family": "boolean_priority"
+  },
+  {
+    "test_id": "X-RE01",
+    "category": "B",
+    "split": "development",
+    "family": "recipient_missing_alternative"
+  },
+  {
+    "test_id": "X-TX01",
+    "category": "B",
+    "split": "development",
+    "family": "authorized_card_content_branch"
+  },
+  {
+    "test_id": "X-C01",
+    "category": "B",
+    "split": "development",
+    "family": "motion_follow_speech"
+  },
+  {
+    "test_id": "X-NE01",
+    "category": "A",
+    "split": "development",
+    "family": "negation_presence_branch"
+  }
+]

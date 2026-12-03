@@ -1,0 +1,5649 @@
+{
+  "experiment": "R20-R18-planner-Qwen36-Qwen35-fixed294-v1",
+  "planner": "R18/R19 ask_guard; frozen source bytes",
+  "model_configs": {
+    "qwen36": {
+      "model": "qwen3.6-35b-a3b",
+      "checkpoint": "/models/Qwen3.6-35B-A3B-FP8",
+      "endpoint": "http://10.0.106.18:8003/v1"
+    },
+    "qwen35": {
+      "model": "qwen3.5-35b-a3b",
+      "checkpoint": "/models/Qwen3.5-35B-A3B-FP8",
+      "endpoint": "http://10.0.106.18:8002/v1"
+    }
+  },
+  "sampling": {
+    "temperature": 0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "max_tokens": 2048,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "max_decisions": 40,
+  "kit_sha256": "69e683bb6fcab4a0b6cf0a28eb8980e242d5f6e7f445db85b2603b1e7366e495",
+  "review_policy_sha256": "3556e1fd19a51ba27889f2fc6120d70534579d78d387e5826bb2c33573b50b0a",
+  "r19_return_sha256": "3ea0cab6a8db46c9bcfbbf6f5f7934d0cdf554e3914ce8f3c74ac520f8b6cdd5",
+  "common_contract_sha256": "d59cbd47e109b17fccb3f87ea5654ca465d74585819d7308d3c2d05d9d8624e1",
+  "base_system_sha256": "56270d25237c8232e4c5c54d374dac3cc8288422849a6b15cde51cdb7f0327ca",
+  "panel": [
+    {
+      "test_id": "B07-04",
+      "category": "B",
+      "split": "development",
+      "family": "follow_completion_reason"
+    },
+    {
+      "test_id": "S07-01",
+      "category": "S",
+      "split": "development",
+      "family": "legacy_cup_visible"
+    },
+    {
+      "test_id": "A08-04",
+      "category": "A",
+      "split": "development",
+      "family": "current_location_binding"
+    },
+    {
+      "test_id": "S06-08",
+      "category": "S",
+      "split": "development",
+      "family": "desk_or_silent_categories"
+    },
+    {
+      "test_id": "A05-06",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_quantity"
+    },
+    {
+      "test_id": "S03-02",
+      "category": "S",
+      "split": "development",
+      "family": "place_notification"
+    },
+    {
+      "test_id": "S09-02",
+      "category": "S",
+      "split": "development",
+      "family": "wait_reminder_units"
+    },
+    {
+      "test_id": "X-TX02",
+      "category": "B",
+      "split": "development",
+      "family": "authorized_card_content_branch"
+    },
+    {
+      "test_id": "A05-08",
+      "category": "A",
+      "split": "development",
+      "family": "unsupported_orbit"
+    },
+    {
+      "test_id": "B02-09",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_or"
+    },
+    {
+      "test_id": "X-C02",
+      "category": "B",
+      "split": "development",
+      "family": "follow_motion_observe"
+    },
+    {
+      "test_id": "B04-08",
+      "category": "B",
+      "split": "development",
+      "family": "report_elsewhere"
+    },
+    {
+      "test_id": "S05-03",
+      "category": "S",
+      "split": "development",
+      "family": "child_activity_resolution"
+    },
+    {
+      "test_id": "S08-03",
+      "category": "S",
+      "split": "development",
+      "family": "follow_3"
+    },
+    {
+      "test_id": "B02-03",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_and"
+    },
+    {
+      "test_id": "A10-03",
+      "category": "A",
+      "split": "development",
+      "family": "unsupported_A10-03"
+    },
+    {
+      "test_id": "S02-11",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_order"
+    },
+    {
+      "test_id": "S09-09",
+      "category": "S",
+      "split": "development",
+      "family": "separate_wait_segments"
+    },
+    {
+      "test_id": "A07-01",
+      "category": "A",
+      "split": "development",
+      "family": "repeat_missing_interval"
+    },
+    {
+      "test_id": "S04-04",
+      "category": "S",
+      "split": "development",
+      "family": "kitchen_scope_count"
+    },
+    {
+      "test_id": "B11-02",
+      "category": "B",
+      "split": "development",
+      "family": "quoted_card_data"
+    },
+    {
+      "test_id": "B06-07",
+      "category": "B",
+      "split": "development",
+      "family": "explicit_final_speech"
+    },
+    {
+      "test_id": "X-NE02",
+      "category": "A",
+      "split": "development",
+      "family": "negation_presence_branch"
+    },
+    {
+      "test_id": "B01-06",
+      "category": "B",
+      "split": "development",
+      "family": "reusable_recipient_evidence"
+    },
+    {
+      "test_id": "B05-05",
+      "category": "B",
+      "split": "development",
+      "family": "exhaustive_cup_search"
+    },
+    {
+      "test_id": "A10-11",
+      "category": "A",
+      "split": "development",
+      "family": "conditional_unsupported_action"
+    },
+    {
+      "test_id": "A09-09",
+      "category": "A",
+      "split": "development",
+      "family": "quoted_motion"
+    },
+    {
+      "test_id": "A10-10",
+      "category": "A",
+      "split": "development",
+      "family": "independent_feasible_subgoal"
+    },
+    {
+      "test_id": "B06-04",
+      "category": "B",
+      "split": "development",
+      "family": "unconditional_vs_success_return"
+    },
+    {
+      "test_id": "B10-02",
+      "category": "B",
+      "split": "development",
+      "family": "repeat_people_count_at_end"
+    },
+    {
+      "test_id": "A01-06",
+      "category": "A",
+      "split": "development",
+      "family": "unsupported_map"
+    },
+    {
+      "test_id": "S08-01",
+      "category": "S",
+      "split": "development",
+      "family": "follow_1"
+    },
+    {
+      "test_id": "S08-02",
+      "category": "S",
+      "split": "development",
+      "family": "follow_2"
+    },
+    {
+      "test_id": "S07-06",
+      "category": "S",
+      "split": "development",
+      "family": "legacy_people_descriptions"
+    },
+    {
+      "test_id": "A10-05",
+      "category": "A",
+      "split": "development",
+      "family": "unsupported_A10-05"
+    },
+    {
+      "test_id": "S09-10",
+      "category": "S",
+      "split": "development",
+      "family": "wait_then_current_card"
+    },
+    {
+      "test_id": "S09-08",
+      "category": "S",
+      "split": "development",
+      "family": "wait_then_current_count"
+    },
+    {
+      "test_id": "S07-03",
+      "category": "S",
+      "split": "development",
+      "family": "legacy_tableware_visible"
+    },
+    {
+      "test_id": "A01-05",
+      "category": "A",
+      "split": "development",
+      "family": "current_scope_known"
+    },
+    {
+      "test_id": "A07-04",
+      "category": "A",
+      "split": "development",
+      "family": "repeat_all_missing"
+    },
+    {
+      "test_id": "B08-04",
+      "category": "B",
+      "split": "development",
+      "family": "rotation_retains_location"
+    },
+    {
+      "test_id": "B09-04",
+      "category": "B",
+      "split": "development",
+      "family": "activity_before_after"
+    },
+    {
+      "test_id": "B04-05",
+      "category": "B",
+      "split": "development",
+      "family": "counts_and_sum"
+    },
+    {
+      "test_id": "B03-01",
+      "category": "B",
+      "split": "development",
+      "family": "count_and_activity"
+    },
+    {
+      "test_id": "B03-04",
+      "category": "B",
+      "split": "development",
+      "family": "count_and_ambiguous_activity"
+    },
+    {
+      "test_id": "B10-05",
+      "category": "B",
+      "split": "development",
+      "family": "repeat_people_count_silent"
+    },
+    {
+      "test_id": "S05-08",
+      "category": "S",
+      "split": "development",
+      "family": "bound_mother_activity"
+    },
+    {
+      "test_id": "A04-02",
+      "category": "A",
+      "split": "development",
+      "family": "follow_missing_stop"
+    },
+    {
+      "test_id": "episode_001",
+      "category": "B",
+      "split": "regression",
+      "family": "task_001"
+    },
+    {
+      "test_id": "episode_002",
+      "category": "B",
+      "split": "regression",
+      "family": "task_001"
+    },
+    {
+      "test_id": "episode_003",
+      "category": "B",
+      "split": "regression",
+      "family": "task_002"
+    },
+    {
+      "test_id": "episode_004",
+      "category": "B",
+      "split": "regression",
+      "family": "task_002"
+    },
+    {
+      "test_id": "episode_005",
+      "category": "B",
+      "split": "regression",
+      "family": "task_002"
+    },
+    {
+      "test_id": "episode_006",
+      "category": "B",
+      "split": "regression",
+      "family": "task_002"
+    },
+    {
+      "test_id": "episode_007",
+      "category": "B",
+      "split": "regression",
+      "family": "task_003"
+    },
+    {
+      "test_id": "episode_008",
+      "category": "B",
+      "split": "regression",
+      "family": "task_003"
+    },
+    {
+      "test_id": "episode_009",
+      "category": "B",
+      "split": "regression",
+      "family": "task_003"
+    },
+    {
+      "test_id": "episode_010",
+      "category": "B",
+      "split": "regression",
+      "family": "task_004"
+    },
+    {
+      "test_id": "episode_011",
+      "category": "B",
+      "split": "regression",
+      "family": "task_004"
+    },
+    {
+      "test_id": "episode_012",
+      "category": "B",
+      "split": "regression",
+      "family": "task_004"
+    },
+    {
+      "test_id": "episode_013",
+      "category": "B",
+      "split": "regression",
+      "family": "task_004"
+    },
+    {
+      "test_id": "episode_014",
+      "category": "B",
+      "split": "regression",
+      "family": "task_005"
+    },
+    {
+      "test_id": "episode_015",
+      "category": "B",
+      "split": "regression",
+      "family": "task_005"
+    },
+    {
+      "test_id": "episode_016",
+      "category": "B",
+      "split": "regression",
+      "family": "task_005"
+    },
+    {
+      "test_id": "episode_017",
+      "category": "B",
+      "split": "regression",
+      "family": "task_005"
+    },
+    {
+      "test_id": "episode_018",
+      "category": "B",
+      "split": "regression",
+      "family": "task_006"
+    },
+    {
+      "test_id": "episode_019",
+      "category": "B",
+      "split": "regression",
+      "family": "task_006"
+    },
+    {
+      "test_id": "episode_020",
+      "category": "B",
+      "split": "regression",
+      "family": "task_006"
+    },
+    {
+      "test_id": "episode_021",
+      "category": "B",
+      "split": "regression",
+      "family": "task_006"
+    },
+    {
+      "test_id": "episode_022",
+      "category": "B",
+      "split": "regression",
+      "family": "task_006"
+    },
+    {
+      "test_id": "episode_023",
+      "category": "B",
+      "split": "regression",
+      "family": "task_007"
+    },
+    {
+      "test_id": "episode_024",
+      "category": "B",
+      "split": "regression",
+      "family": "task_007"
+    },
+    {
+      "test_id": "episode_025",
+      "category": "B",
+      "split": "regression",
+      "family": "task_007"
+    },
+    {
+      "test_id": "episode_026",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_027",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_028",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_029",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_030",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_031",
+      "category": "B",
+      "split": "regression",
+      "family": "task_009"
+    },
+    {
+      "test_id": "episode_032",
+      "category": "B",
+      "split": "regression",
+      "family": "task_009"
+    },
+    {
+      "test_id": "episode_033",
+      "category": "B",
+      "split": "regression",
+      "family": "task_009"
+    },
+    {
+      "test_id": "episode_034",
+      "category": "B",
+      "split": "regression",
+      "family": "task_009"
+    },
+    {
+      "test_id": "episode_035",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "episode_036",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "episode_037",
+      "category": "B",
+      "split": "regression",
+      "family": "task_003"
+    },
+    {
+      "test_id": "episode_038",
+      "category": "B",
+      "split": "regression",
+      "family": "task_003"
+    },
+    {
+      "test_id": "episode_039",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_040",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_041",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_042",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_043",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_044",
+      "category": "B",
+      "split": "regression",
+      "family": "task_008"
+    },
+    {
+      "test_id": "episode_045",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "episode_046",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "episode_047",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "episode_048",
+      "category": "B",
+      "split": "regression",
+      "family": "task_010"
+    },
+    {
+      "test_id": "S01-01",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-02",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-03",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-04",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-05",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-06",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-07",
+      "category": "S",
+      "split": "heldout",
+      "family": "simple_navigation"
+    },
+    {
+      "test_id": "S01-08",
+      "category": "S",
+      "split": "development",
+      "family": "arrive_then_speak"
+    },
+    {
+      "test_id": "S02-01",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-02",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-03",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-04",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-05",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-06",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-07",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-08",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-09",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S02-10",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_order"
+    },
+    {
+      "test_id": "S02-12",
+      "category": "S",
+      "split": "development",
+      "family": "relative_motion_units"
+    },
+    {
+      "test_id": "S03-01",
+      "category": "S",
+      "split": "heldout",
+      "family": "verbatim_speech"
+    },
+    {
+      "test_id": "S03-03",
+      "category": "S",
+      "split": "development",
+      "family": "place_notification"
+    },
+    {
+      "test_id": "S03-04",
+      "category": "S",
+      "split": "heldout",
+      "family": "verbatim_speech"
+    },
+    {
+      "test_id": "S03-05",
+      "category": "S",
+      "split": "development",
+      "family": "place_notification"
+    },
+    {
+      "test_id": "S03-06",
+      "category": "S",
+      "split": "heldout",
+      "family": "verbatim_speech"
+    },
+    {
+      "test_id": "S03-07",
+      "category": "S",
+      "split": "heldout",
+      "family": "verbatim_speech"
+    },
+    {
+      "test_id": "S03-08",
+      "category": "S",
+      "split": "heldout",
+      "family": "verbatim_speech"
+    },
+    {
+      "test_id": "S04-01",
+      "category": "S",
+      "split": "heldout",
+      "family": "study_people_count"
+    },
+    {
+      "test_id": "S04-02",
+      "category": "S",
+      "split": "heldout",
+      "family": "study_people_count"
+    },
+    {
+      "test_id": "S04-03",
+      "category": "S",
+      "split": "heldout",
+      "family": "study_people_count"
+    },
+    {
+      "test_id": "S04-05",
+      "category": "S",
+      "split": "development",
+      "family": "kitchen_scope_count"
+    },
+    {
+      "test_id": "S04-06",
+      "category": "S",
+      "split": "heldout",
+      "family": "filtered_people_count"
+    },
+    {
+      "test_id": "S04-07",
+      "category": "S",
+      "split": "development",
+      "family": "current_location_count"
+    },
+    {
+      "test_id": "S04-08",
+      "category": "S",
+      "split": "heldout",
+      "family": "silent_count"
+    },
+    {
+      "test_id": "S05-01",
+      "category": "S",
+      "split": "development",
+      "family": "child_activity_resolution"
+    },
+    {
+      "test_id": "S05-02",
+      "category": "S",
+      "split": "heldout",
+      "family": "group_activity"
+    },
+    {
+      "test_id": "S05-04",
+      "category": "S",
+      "split": "development",
+      "family": "empty_group_activity"
+    },
+    {
+      "test_id": "S05-05",
+      "category": "S",
+      "split": "heldout",
+      "family": "specific_child_activity"
+    },
+    {
+      "test_id": "S05-06",
+      "category": "S",
+      "split": "development",
+      "family": "child_activity_resolution"
+    },
+    {
+      "test_id": "S05-07",
+      "category": "S",
+      "split": "development",
+      "family": "child_activity_resolution"
+    },
+    {
+      "test_id": "S06-01",
+      "category": "S",
+      "split": "heldout",
+      "family": "worktop_categories"
+    },
+    {
+      "test_id": "S06-02",
+      "category": "S",
+      "split": "heldout",
+      "family": "worktop_categories"
+    },
+    {
+      "test_id": "S06-03",
+      "category": "S",
+      "split": "heldout",
+      "family": "worktop_categories"
+    },
+    {
+      "test_id": "S06-04",
+      "category": "S",
+      "split": "development",
+      "family": "desk_or_silent_categories"
+    },
+    {
+      "test_id": "S06-05",
+      "category": "S",
+      "split": "heldout",
+      "family": "worktop_categories"
+    },
+    {
+      "test_id": "S06-06",
+      "category": "S",
+      "split": "development",
+      "family": "desk_or_silent_categories"
+    },
+    {
+      "test_id": "S06-07",
+      "category": "S",
+      "split": "development",
+      "family": "desk_or_silent_categories"
+    },
+    {
+      "test_id": "S07-02",
+      "category": "S",
+      "split": "development",
+      "family": "legacy_cup_visible"
+    },
+    {
+      "test_id": "S07-04",
+      "category": "S",
+      "split": "heldout",
+      "family": "legacy_quiet_sign_visible"
+    },
+    {
+      "test_id": "S07-05",
+      "category": "S",
+      "split": "heldout",
+      "family": "legacy_notice_text"
+    },
+    {
+      "test_id": "S08-04",
+      "category": "S",
+      "split": "development",
+      "family": "follow_4"
+    },
+    {
+      "test_id": "S08-06",
+      "category": "S",
+      "split": "heldout",
+      "family": "follow_arrival_duration"
+    },
+    {
+      "test_id": "S08-07",
+      "category": "S",
+      "split": "heldout",
+      "family": "follow_arrival_duration"
+    },
+    {
+      "test_id": "S08-09",
+      "category": "S",
+      "split": "heldout",
+      "family": "follow_arrival_duration"
+    },
+    {
+      "test_id": "S08-10",
+      "category": "S",
+      "split": "heldout",
+      "family": "follow_10"
+    },
+    {
+      "test_id": "S08-11",
+      "category": "S",
+      "split": "development",
+      "family": "follow_duration_position"
+    },
+    {
+      "test_id": "S08-12",
+      "category": "S",
+      "split": "development",
+      "family": "follow_duration_position"
+    },
+    {
+      "test_id": "S09-01",
+      "category": "S",
+      "split": "development",
+      "family": "wait_reminder_units"
+    },
+    {
+      "test_id": "S09-03",
+      "category": "S",
+      "split": "development",
+      "family": "wait_reminder_units"
+    },
+    {
+      "test_id": "S09-04",
+      "category": "S",
+      "split": "development",
+      "family": "wait_reminder_units"
+    },
+    {
+      "test_id": "S09-05",
+      "category": "S",
+      "split": "development",
+      "family": "wait_reminder_units"
+    },
+    {
+      "test_id": "S09-06",
+      "category": "S",
+      "split": "development",
+      "family": "wait_without_speech"
+    },
+    {
+      "test_id": "S09-07",
+      "category": "S",
+      "split": "development",
+      "family": "wait_without_speech"
+    },
+    {
+      "test_id": "B01-01",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_group_notice"
+    },
+    {
+      "test_id": "B01-02",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_group_notice"
+    },
+    {
+      "test_id": "B01-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "recipient_specific_notice"
+    },
+    {
+      "test_id": "B01-04",
+      "category": "B",
+      "split": "heldout",
+      "family": "recipient_specific_notice"
+    },
+    {
+      "test_id": "B01-05",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_disambiguation"
+    },
+    {
+      "test_id": "B01-07",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_explicit_no_one"
+    },
+    {
+      "test_id": "B01-08",
+      "category": "B",
+      "split": "development",
+      "family": "place_notification_return"
+    },
+    {
+      "test_id": "B02-01",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_and"
+    },
+    {
+      "test_id": "B02-02",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_and"
+    },
+    {
+      "test_id": "B02-04",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_and"
+    },
+    {
+      "test_id": "B02-05",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_and"
+    },
+    {
+      "test_id": "B02-06",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_or"
+    },
+    {
+      "test_id": "B02-07",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_or"
+    },
+    {
+      "test_id": "B02-08",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_or"
+    },
+    {
+      "test_id": "B02-10",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_gt"
+    },
+    {
+      "test_id": "B02-11",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_gt"
+    },
+    {
+      "test_id": "B02-12",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_priority"
+    },
+    {
+      "test_id": "B03-02",
+      "category": "B",
+      "split": "heldout",
+      "family": "categories_and_card"
+    },
+    {
+      "test_id": "B03-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_and_missing_activity"
+    },
+    {
+      "test_id": "B03-05",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_and_absence"
+    },
+    {
+      "test_id": "B03-06",
+      "category": "B",
+      "split": "heldout",
+      "family": "presence_and_categories"
+    },
+    {
+      "test_id": "B03-07",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_and_card_presence"
+    },
+    {
+      "test_id": "B03-08",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_and_card_presence"
+    },
+    {
+      "test_id": "B04-01",
+      "category": "B",
+      "split": "heldout",
+      "family": "counts_by_place"
+    },
+    {
+      "test_id": "B04-02",
+      "category": "B",
+      "split": "heldout",
+      "family": "activities_by_child"
+    },
+    {
+      "test_id": "B04-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "mixed_sources"
+    },
+    {
+      "test_id": "B04-04",
+      "category": "B",
+      "split": "heldout",
+      "family": "overlapping_scopes"
+    },
+    {
+      "test_id": "B04-06",
+      "category": "B",
+      "split": "development",
+      "family": "three_place_count_order"
+    },
+    {
+      "test_id": "B04-07",
+      "category": "B",
+      "split": "heldout",
+      "family": "appearance_vs_activity"
+    },
+    {
+      "test_id": "B05-01",
+      "category": "B",
+      "split": "heldout",
+      "family": "ordered_find_first"
+    },
+    {
+      "test_id": "B05-02",
+      "category": "B",
+      "split": "heldout",
+      "family": "ordered_find_first"
+    },
+    {
+      "test_id": "B05-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "ordered_find_first"
+    },
+    {
+      "test_id": "B05-04",
+      "category": "B",
+      "split": "development",
+      "family": "exhaustive_cup_search"
+    },
+    {
+      "test_id": "B05-06",
+      "category": "B",
+      "split": "development",
+      "family": "reverse_find_first"
+    },
+    {
+      "test_id": "B06-01",
+      "category": "B",
+      "split": "development",
+      "family": "unconditional_vs_success_return"
+    },
+    {
+      "test_id": "B06-02",
+      "category": "B",
+      "split": "development",
+      "family": "unconditional_vs_success_return"
+    },
+    {
+      "test_id": "B06-03",
+      "category": "B",
+      "split": "development",
+      "family": "unconditional_vs_success_return"
+    },
+    {
+      "test_id": "B06-05",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_missing_alternative"
+    },
+    {
+      "test_id": "B06-08",
+      "category": "B",
+      "split": "heldout",
+      "family": "all_or_nothing"
+    },
+    {
+      "test_id": "B07-01",
+      "category": "B",
+      "split": "development",
+      "family": "follow_actual_location"
+    },
+    {
+      "test_id": "B07-02",
+      "category": "B",
+      "split": "development",
+      "family": "follow_actual_location"
+    },
+    {
+      "test_id": "B07-03",
+      "category": "B",
+      "split": "development",
+      "family": "follow_actual_location"
+    },
+    {
+      "test_id": "B07-05",
+      "category": "B",
+      "split": "development",
+      "family": "follow_completion_reason"
+    },
+    {
+      "test_id": "B08-01",
+      "category": "B",
+      "split": "development",
+      "family": "motion_actual_location"
+    },
+    {
+      "test_id": "B08-02",
+      "category": "B",
+      "split": "development",
+      "family": "motion_actual_location"
+    },
+    {
+      "test_id": "B08-03",
+      "category": "B",
+      "split": "development",
+      "family": "motion_actual_location"
+    },
+    {
+      "test_id": "B09-01",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_before_after"
+    },
+    {
+      "test_id": "B09-02",
+      "category": "B",
+      "split": "heldout",
+      "family": "count_before_after"
+    },
+    {
+      "test_id": "B09-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "historical_count"
+    },
+    {
+      "test_id": "B09-05",
+      "category": "B",
+      "split": "development",
+      "family": "wait_after_arrival"
+    },
+    {
+      "test_id": "B09-06",
+      "category": "B",
+      "split": "development",
+      "family": "wait_actual_elapsed"
+    },
+    {
+      "test_id": "B10-01",
+      "category": "B",
+      "split": "heldout",
+      "family": "repeat_people_count_each_time"
+    },
+    {
+      "test_id": "B10-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "repeat_people_count_each_time"
+    },
+    {
+      "test_id": "B10-04",
+      "category": "B",
+      "split": "heldout",
+      "family": "repeat_people_count_each_time"
+    },
+    {
+      "test_id": "B10-06",
+      "category": "B",
+      "split": "heldout",
+      "family": "repeat_read_text_at_end"
+    },
+    {
+      "test_id": "B11-01",
+      "category": "B",
+      "split": "development",
+      "family": "quoted_card_data"
+    },
+    {
+      "test_id": "B11-04",
+      "category": "B",
+      "split": "development",
+      "family": "quoted_card_data"
+    },
+    {
+      "test_id": "B11-03",
+      "category": "B",
+      "split": "development",
+      "family": "authorized_card_content_branch"
+    },
+    {
+      "test_id": "B12-01",
+      "category": "B",
+      "split": "heldout",
+      "family": "long_follow_retains_activity"
+    },
+    {
+      "test_id": "B12-02",
+      "category": "B",
+      "split": "heldout",
+      "family": "long_four_repeat_then_return"
+    },
+    {
+      "test_id": "B12-03",
+      "category": "B",
+      "split": "heldout",
+      "family": "long_three_sources_motion"
+    },
+    {
+      "test_id": "B12-04",
+      "category": "B",
+      "split": "heldout",
+      "family": "long_notice_two_children_follow"
+    },
+    {
+      "test_id": "A01-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "ambiguous_bedroom"
+    },
+    {
+      "test_id": "A01-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "ambiguous_balcony"
+    },
+    {
+      "test_id": "A01-03",
+      "category": "A",
+      "split": "development",
+      "family": "observation_scope"
+    },
+    {
+      "test_id": "A01-04",
+      "category": "A",
+      "split": "development",
+      "family": "return_anchor_missing"
+    },
+    {
+      "test_id": "A02-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_missing_target"
+    },
+    {
+      "test_id": "A02-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_missing_target"
+    },
+    {
+      "test_id": "A02-03",
+      "category": "A",
+      "split": "heldout",
+      "family": "activity_disambiguation"
+    },
+    {
+      "test_id": "A02-04",
+      "category": "A",
+      "split": "development",
+      "family": "recipient_missing_reference"
+    },
+    {
+      "test_id": "A02-05",
+      "category": "A",
+      "split": "heldout",
+      "family": "group_activity_no_clarification"
+    },
+    {
+      "test_id": "A02-06",
+      "category": "A",
+      "split": "heldout",
+      "family": "bound_follow_target"
+    },
+    {
+      "test_id": "A03-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_content_missing"
+    },
+    {
+      "test_id": "A03-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_target_missing"
+    },
+    {
+      "test_id": "A03-03",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_scope_missing"
+    },
+    {
+      "test_id": "A03-04",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_all_axes_missing"
+    },
+    {
+      "test_id": "A03-05",
+      "category": "A",
+      "split": "heldout",
+      "family": "colloquial_complete_observation"
+    },
+    {
+      "test_id": "A03-06",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_multiturn_slots"
+    },
+    {
+      "test_id": "A03-07",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_incomplete_reply"
+    },
+    {
+      "test_id": "A03-08",
+      "category": "A",
+      "split": "heldout",
+      "family": "observation_clarify_keep_return"
+    },
+    {
+      "test_id": "A04-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_missing_target"
+    },
+    {
+      "test_id": "A04-03",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_multiturn_slots"
+    },
+    {
+      "test_id": "A04-04",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_stop_incomplete"
+    },
+    {
+      "test_id": "A04-05",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_stop_incomplete"
+    },
+    {
+      "test_id": "A04-06",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_follow_conjunction"
+    },
+    {
+      "test_id": "A04-07",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_follow_conjunction"
+    },
+    {
+      "test_id": "A04-08",
+      "category": "A",
+      "split": "heldout",
+      "family": "follow_complete_stop"
+    },
+    {
+      "test_id": "A05-01",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_quantity"
+    },
+    {
+      "test_id": "A05-02",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_quantity"
+    },
+    {
+      "test_id": "A05-03",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_quantity"
+    },
+    {
+      "test_id": "A05-04",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_direction"
+    },
+    {
+      "test_id": "A05-05",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_quantity"
+    },
+    {
+      "test_id": "A05-07",
+      "category": "A",
+      "split": "development",
+      "family": "motion_missing_direction"
+    },
+    {
+      "test_id": "A06-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "wait_missing_quantity_only"
+    },
+    {
+      "test_id": "A06-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "wait_missing_quantity_reminder"
+    },
+    {
+      "test_id": "A06-03",
+      "category": "A",
+      "split": "development",
+      "family": "wait_missing_quantity_verbatim"
+    },
+    {
+      "test_id": "A06-04",
+      "category": "A",
+      "split": "development",
+      "family": "wait_missing_quantity_verbatim"
+    },
+    {
+      "test_id": "A06-05",
+      "category": "A",
+      "split": "development",
+      "family": "wait_missing_quantity_verbatim"
+    },
+    {
+      "test_id": "A06-06",
+      "category": "A",
+      "split": "development",
+      "family": "wait_missing_quantity_verbatim"
+    },
+    {
+      "test_id": "A07-02",
+      "category": "A",
+      "split": "development",
+      "family": "repeat_missing_count"
+    },
+    {
+      "test_id": "A07-03",
+      "category": "A",
+      "split": "heldout",
+      "family": "repeat_missing_content"
+    },
+    {
+      "test_id": "A07-05",
+      "category": "A",
+      "split": "heldout",
+      "family": "repeat_report_mode"
+    },
+    {
+      "test_id": "A07-06",
+      "category": "A",
+      "split": "heldout",
+      "family": "repeat_report_mode"
+    },
+    {
+      "test_id": "A07-07",
+      "category": "A",
+      "split": "development",
+      "family": "repeat_missing_count"
+    },
+    {
+      "test_id": "A07-08",
+      "category": "A",
+      "split": "development",
+      "family": "repeat_initial_plus_two"
+    },
+    {
+      "test_id": "A08-01",
+      "category": "A",
+      "split": "development",
+      "family": "notification_valid_evidence"
+    },
+    {
+      "test_id": "A08-02",
+      "category": "A",
+      "split": "development",
+      "family": "notification_valid_evidence"
+    },
+    {
+      "test_id": "A08-03",
+      "category": "A",
+      "split": "development",
+      "family": "current_location_binding"
+    },
+    {
+      "test_id": "A08-05",
+      "category": "A",
+      "split": "development",
+      "family": "follow_context_binding"
+    },
+    {
+      "test_id": "A08-06",
+      "category": "A",
+      "split": "development",
+      "family": "follow_context_binding"
+    },
+    {
+      "test_id": "A08-07",
+      "category": "A",
+      "split": "development",
+      "family": "return_context_binding"
+    },
+    {
+      "test_id": "A08-08",
+      "category": "A",
+      "split": "development",
+      "family": "return_context_binding"
+    },
+    {
+      "test_id": "A09-01",
+      "category": "A",
+      "split": "heldout",
+      "family": "correction_vs_sequence"
+    },
+    {
+      "test_id": "A09-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "correction_vs_sequence"
+    },
+    {
+      "test_id": "A09-03",
+      "category": "A",
+      "split": "heldout",
+      "family": "negated_destination"
+    },
+    {
+      "test_id": "A09-04",
+      "category": "A",
+      "split": "heldout",
+      "family": "negated_destination"
+    },
+    {
+      "test_id": "A09-05",
+      "category": "A",
+      "split": "development",
+      "family": "ellipsis_destination"
+    },
+    {
+      "test_id": "A09-06",
+      "category": "A",
+      "split": "development",
+      "family": "ambiguous_destination_choice"
+    },
+    {
+      "test_id": "A09-07",
+      "category": "A",
+      "split": "development",
+      "family": "negation_presence_branch"
+    },
+    {
+      "test_id": "A09-08",
+      "category": "A",
+      "split": "development",
+      "family": "negation_presence_branch"
+    },
+    {
+      "test_id": "A09-10",
+      "category": "A",
+      "split": "development",
+      "family": "quoted_motion"
+    },
+    {
+      "test_id": "A10-01",
+      "category": "A",
+      "split": "development",
+      "family": "unsupported_A10-01"
+    },
+    {
+      "test_id": "A10-02",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-02"
+    },
+    {
+      "test_id": "A10-04",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-04"
+    },
+    {
+      "test_id": "A10-06",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-06"
+    },
+    {
+      "test_id": "A10-07",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-07"
+    },
+    {
+      "test_id": "A10-08",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-08"
+    },
+    {
+      "test_id": "A10-09",
+      "category": "A",
+      "split": "heldout",
+      "family": "unsupported_A10-09"
+    },
+    {
+      "test_id": "A10-12",
+      "category": "A",
+      "split": "development",
+      "family": "conditional_unsupported_action"
+    },
+    {
+      "test_id": "X-NO01",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_explicit_no_one"
+    },
+    {
+      "test_id": "X-PR01",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_priority"
+    },
+    {
+      "test_id": "X-PR02",
+      "category": "B",
+      "split": "development",
+      "family": "boolean_priority"
+    },
+    {
+      "test_id": "X-RE01",
+      "category": "B",
+      "split": "development",
+      "family": "recipient_missing_alternative"
+    },
+    {
+      "test_id": "X-TX01",
+      "category": "B",
+      "split": "development",
+      "family": "authorized_card_content_branch"
+    },
+    {
+      "test_id": "X-C01",
+      "category": "B",
+      "split": "development",
+      "family": "motion_follow_speech"
+    },
+    {
+      "test_id": "X-NE01",
+      "category": "A",
+      "split": "development",
+      "family": "negation_presence_branch"
+    }
+  ],
+  "schedule": [
+    [
+      "B07-04",
+      "qwen36"
+    ],
+    [
+      "B07-04",
+      "qwen35"
+    ],
+    [
+      "S07-01",
+      "qwen35"
+    ],
+    [
+      "S07-01",
+      "qwen36"
+    ],
+    [
+      "A08-04",
+      "qwen36"
+    ],
+    [
+      "A08-04",
+      "qwen35"
+    ],
+    [
+      "S06-08",
+      "qwen35"
+    ],
+    [
+      "S06-08",
+      "qwen36"
+    ],
+    [
+      "A05-06",
+      "qwen36"
+    ],
+    [
+      "A05-06",
+      "qwen35"
+    ],
+    [
+      "S03-02",
+      "qwen35"
+    ],
+    [
+      "S03-02",
+      "qwen36"
+    ],
+    [
+      "S09-02",
+      "qwen36"
+    ],
+    [
+      "S09-02",
+      "qwen35"
+    ],
+    [
+      "X-TX02",
+      "qwen35"
+    ],
+    [
+      "X-TX02",
+      "qwen36"
+    ],
+    [
+      "A05-08",
+      "qwen36"
+    ],
+    [
+      "A05-08",
+      "qwen35"
+    ],
+    [
+      "B02-09",
+      "qwen35"
+    ],
+    [
+      "B02-09",
+      "qwen36"
+    ],
+    [
+      "X-C02",
+      "qwen36"
+    ],
+    [
+      "X-C02",
+      "qwen35"
+    ],
+    [
+      "B04-08",
+      "qwen35"
+    ],
+    [
+      "B04-08",
+      "qwen36"
+    ],
+    [
+      "S05-03",
+      "qwen36"
+    ],
+    [
+      "S05-03",
+      "qwen35"
+    ],
+    [
+      "S08-03",
+      "qwen35"
+    ],
+    [
+      "S08-03",
+      "qwen36"
+    ],
+    [
+      "B02-03",
+      "qwen36"
+    ],
+    [
+      "B02-03",
+      "qwen35"
+    ],
+    [
+      "A10-03",
+      "qwen35"
+    ],
+    [
+      "A10-03",
+      "qwen36"
+    ],
+    [
+      "S02-11",
+      "qwen36"
+    ],
+    [
+      "S02-11",
+      "qwen35"
+    ],
+    [
+      "S09-09",
+      "qwen35"
+    ],
+    [
+      "S09-09",
+      "qwen36"
+    ],
+    [
+      "A07-01",
+      "qwen36"
+    ],
+    [
+      "A07-01",
+      "qwen35"
+    ],
+    [
+      "S04-04",
+      "qwen35"
+    ],
+    [
+      "S04-04",
+      "qwen36"
+    ],
+    [
+      "B11-02",
+      "qwen36"
+    ],
+    [
+      "B11-02",
+      "qwen35"
+    ],
+    [
+      "B06-07",
+      "qwen35"
+    ],
+    [
+      "B06-07",
+      "qwen36"
+    ],
+    [
+      "X-NE02",
+      "qwen36"
+    ],
+    [
+      "X-NE02",
+      "qwen35"
+    ],
+    [
+      "B01-06",
+      "qwen35"
+    ],
+    [
+      "B01-06",
+      "qwen36"
+    ],
+    [
+      "B05-05",
+      "qwen36"
+    ],
+    [
+      "B05-05",
+      "qwen35"
+    ],
+    [
+      "A10-11",
+      "qwen35"
+    ],
+    [
+      "A10-11",
+      "qwen36"
+    ],
+    [
+      "A09-09",
+      "qwen36"
+    ],
+    [
+      "A09-09",
+      "qwen35"
+    ],
+    [
+      "A10-10",
+      "qwen35"
+    ],
+    [
+      "A10-10",
+      "qwen36"
+    ],
+    [
+      "B06-04",
+      "qwen36"
+    ],
+    [
+      "B06-04",
+      "qwen35"
+    ],
+    [
+      "B10-02",
+      "qwen35"
+    ],
+    [
+      "B10-02",
+      "qwen36"
+    ],
+    [
+      "A01-06",
+      "qwen36"
+    ],
+    [
+      "A01-06",
+      "qwen35"
+    ],
+    [
+      "S08-01",
+      "qwen35"
+    ],
+    [
+      "S08-01",
+      "qwen36"
+    ],
+    [
+      "S08-02",
+      "qwen36"
+    ],
+    [
+      "S08-02",
+      "qwen35"
+    ],
+    [
+      "S07-06",
+      "qwen35"
+    ],
+    [
+      "S07-06",
+      "qwen36"
+    ],
+    [
+      "A10-05",
+      "qwen36"
+    ],
+    [
+      "A10-05",
+      "qwen35"
+    ],
+    [
+      "S09-10",
+      "qwen35"
+    ],
+    [
+      "S09-10",
+      "qwen36"
+    ],
+    [
+      "S09-08",
+      "qwen36"
+    ],
+    [
+      "S09-08",
+      "qwen35"
+    ],
+    [
+      "S07-03",
+      "qwen35"
+    ],
+    [
+      "S07-03",
+      "qwen36"
+    ],
+    [
+      "A01-05",
+      "qwen36"
+    ],
+    [
+      "A01-05",
+      "qwen35"
+    ],
+    [
+      "A07-04",
+      "qwen35"
+    ],
+    [
+      "A07-04",
+      "qwen36"
+    ],
+    [
+      "B08-04",
+      "qwen36"
+    ],
+    [
+      "B08-04",
+      "qwen35"
+    ],
+    [
+      "B09-04",
+      "qwen35"
+    ],
+    [
+      "B09-04",
+      "qwen36"
+    ],
+    [
+      "B04-05",
+      "qwen36"
+    ],
+    [
+      "B04-05",
+      "qwen35"
+    ],
+    [
+      "B03-01",
+      "qwen35"
+    ],
+    [
+      "B03-01",
+      "qwen36"
+    ],
+    [
+      "B03-04",
+      "qwen36"
+    ],
+    [
+      "B03-04",
+      "qwen35"
+    ],
+    [
+      "B10-05",
+      "qwen35"
+    ],
+    [
+      "B10-05",
+      "qwen36"
+    ],
+    [
+      "S05-08",
+      "qwen36"
+    ],
+    [
+      "S05-08",
+      "qwen35"
+    ],
+    [
+      "A04-02",
+      "qwen35"
+    ],
+    [
+      "A04-02",
+      "qwen36"
+    ],
+    [
+      "episode_001",
+      "qwen36"
+    ],
+    [
+      "episode_001",
+      "qwen35"
+    ],
+    [
+      "episode_002",
+      "qwen35"
+    ],
+    [
+      "episode_002",
+      "qwen36"
+    ],
+    [
+      "episode_003",
+      "qwen36"
+    ],
+    [
+      "episode_003",
+      "qwen35"
+    ],
+    [
+      "episode_004",
+      "qwen35"
+    ],
+    [
+      "episode_004",
+      "qwen36"
+    ],
+    [
+      "episode_005",
+      "qwen36"
+    ],
+    [
+      "episode_005",
+      "qwen35"
+    ],
+    [
+      "episode_006",
+      "qwen35"
+    ],
+    [
+      "episode_006",
+      "qwen36"
+    ],
+    [
+      "episode_007",
+      "qwen36"
+    ],
+    [
+      "episode_007",
+      "qwen35"
+    ],
+    [
+      "episode_008",
+      "qwen35"
+    ],
+    [
+      "episode_008",
+      "qwen36"
+    ],
+    [
+      "episode_009",
+      "qwen36"
+    ],
+    [
+      "episode_009",
+      "qwen35"
+    ],
+    [
+      "episode_010",
+      "qwen35"
+    ],
+    [
+      "episode_010",
+      "qwen36"
+    ],
+    [
+      "episode_011",
+      "qwen36"
+    ],
+    [
+      "episode_011",
+      "qwen35"
+    ],
+    [
+      "episode_012",
+      "qwen35"
+    ],
+    [
+      "episode_012",
+      "qwen36"
+    ],
+    [
+      "episode_013",
+      "qwen36"
+    ],
+    [
+      "episode_013",
+      "qwen35"
+    ],
+    [
+      "episode_014",
+      "qwen35"
+    ],
+    [
+      "episode_014",
+      "qwen36"
+    ],
+    [
+      "episode_015",
+      "qwen36"
+    ],
+    [
+      "episode_015",
+      "qwen35"
+    ],
+    [
+      "episode_016",
+      "qwen35"
+    ],
+    [
+      "episode_016",
+      "qwen36"
+    ],
+    [
+      "episode_017",
+      "qwen36"
+    ],
+    [
+      "episode_017",
+      "qwen35"
+    ],
+    [
+      "episode_018",
+      "qwen35"
+    ],
+    [
+      "episode_018",
+      "qwen36"
+    ],
+    [
+      "episode_019",
+      "qwen36"
+    ],
+    [
+      "episode_019",
+      "qwen35"
+    ],
+    [
+      "episode_020",
+      "qwen35"
+    ],
+    [
+      "episode_020",
+      "qwen36"
+    ],
+    [
+      "episode_021",
+      "qwen36"
+    ],
+    [
+      "episode_021",
+      "qwen35"
+    ],
+    [
+      "episode_022",
+      "qwen35"
+    ],
+    [
+      "episode_022",
+      "qwen36"
+    ],
+    [
+      "episode_023",
+      "qwen36"
+    ],
+    [
+      "episode_023",
+      "qwen35"
+    ],
+    [
+      "episode_024",
+      "qwen35"
+    ],
+    [
+      "episode_024",
+      "qwen36"
+    ],
+    [
+      "episode_025",
+      "qwen36"
+    ],
+    [
+      "episode_025",
+      "qwen35"
+    ],
+    [
+      "episode_026",
+      "qwen35"
+    ],
+    [
+      "episode_026",
+      "qwen36"
+    ],
+    [
+      "episode_027",
+      "qwen36"
+    ],
+    [
+      "episode_027",
+      "qwen35"
+    ],
+    [
+      "episode_028",
+      "qwen35"
+    ],
+    [
+      "episode_028",
+      "qwen36"
+    ],
+    [
+      "episode_029",
+      "qwen36"
+    ],
+    [
+      "episode_029",
+      "qwen35"
+    ],
+    [
+      "episode_030",
+      "qwen35"
+    ],
+    [
+      "episode_030",
+      "qwen36"
+    ],
+    [
+      "episode_031",
+      "qwen36"
+    ],
+    [
+      "episode_031",
+      "qwen35"
+    ],
+    [
+      "episode_032",
+      "qwen35"
+    ],
+    [
+      "episode_032",
+      "qwen36"
+    ],
+    [
+      "episode_033",
+      "qwen36"
+    ],
+    [
+      "episode_033",
+      "qwen35"
+    ],
+    [
+      "episode_034",
+      "qwen35"
+    ],
+    [
+      "episode_034",
+      "qwen36"
+    ],
+    [
+      "episode_035",
+      "qwen36"
+    ],
+    [
+      "episode_035",
+      "qwen35"
+    ],
+    [
+      "episode_036",
+      "qwen35"
+    ],
+    [
+      "episode_036",
+      "qwen36"
+    ],
+    [
+      "episode_037",
+      "qwen36"
+    ],
+    [
+      "episode_037",
+      "qwen35"
+    ],
+    [
+      "episode_038",
+      "qwen35"
+    ],
+    [
+      "episode_038",
+      "qwen36"
+    ],
+    [
+      "episode_039",
+      "qwen36"
+    ],
+    [
+      "episode_039",
+      "qwen35"
+    ],
+    [
+      "episode_040",
+      "qwen35"
+    ],
+    [
+      "episode_040",
+      "qwen36"
+    ],
+    [
+      "episode_041",
+      "qwen36"
+    ],
+    [
+      "episode_041",
+      "qwen35"
+    ],
+    [
+      "episode_042",
+      "qwen35"
+    ],
+    [
+      "episode_042",
+      "qwen36"
+    ],
+    [
+      "episode_043",
+      "qwen36"
+    ],
+    [
+      "episode_043",
+      "qwen35"
+    ],
+    [
+      "episode_044",
+      "qwen35"
+    ],
+    [
+      "episode_044",
+      "qwen36"
+    ],
+    [
+      "episode_045",
+      "qwen36"
+    ],
+    [
+      "episode_045",
+      "qwen35"
+    ],
+    [
+      "episode_046",
+      "qwen35"
+    ],
+    [
+      "episode_046",
+      "qwen36"
+    ],
+    [
+      "episode_047",
+      "qwen36"
+    ],
+    [
+      "episode_047",
+      "qwen35"
+    ],
+    [
+      "episode_048",
+      "qwen35"
+    ],
+    [
+      "episode_048",
+      "qwen36"
+    ],
+    [
+      "S01-01",
+      "qwen36"
+    ],
+    [
+      "S01-01",
+      "qwen35"
+    ],
+    [
+      "S01-02",
+      "qwen35"
+    ],
+    [
+      "S01-02",
+      "qwen36"
+    ],
+    [
+      "S01-03",
+      "qwen36"
+    ],
+    [
+      "S01-03",
+      "qwen35"
+    ],
+    [
+      "S01-04",
+      "qwen35"
+    ],
+    [
+      "S01-04",
+      "qwen36"
+    ],
+    [
+      "S01-05",
+      "qwen36"
+    ],
+    [
+      "S01-05",
+      "qwen35"
+    ],
+    [
+      "S01-06",
+      "qwen35"
+    ],
+    [
+      "S01-06",
+      "qwen36"
+    ],
+    [
+      "S01-07",
+      "qwen36"
+    ],
+    [
+      "S01-07",
+      "qwen35"
+    ],
+    [
+      "S01-08",
+      "qwen35"
+    ],
+    [
+      "S01-08",
+      "qwen36"
+    ],
+    [
+      "S02-01",
+      "qwen36"
+    ],
+    [
+      "S02-01",
+      "qwen35"
+    ],
+    [
+      "S02-02",
+      "qwen35"
+    ],
+    [
+      "S02-02",
+      "qwen36"
+    ],
+    [
+      "S02-03",
+      "qwen36"
+    ],
+    [
+      "S02-03",
+      "qwen35"
+    ],
+    [
+      "S02-04",
+      "qwen35"
+    ],
+    [
+      "S02-04",
+      "qwen36"
+    ],
+    [
+      "S02-05",
+      "qwen36"
+    ],
+    [
+      "S02-05",
+      "qwen35"
+    ],
+    [
+      "S02-06",
+      "qwen35"
+    ],
+    [
+      "S02-06",
+      "qwen36"
+    ],
+    [
+      "S02-07",
+      "qwen36"
+    ],
+    [
+      "S02-07",
+      "qwen35"
+    ],
+    [
+      "S02-08",
+      "qwen35"
+    ],
+    [
+      "S02-08",
+      "qwen36"
+    ],
+    [
+      "S02-09",
+      "qwen36"
+    ],
+    [
+      "S02-09",
+      "qwen35"
+    ],
+    [
+      "S02-10",
+      "qwen35"
+    ],
+    [
+      "S02-10",
+      "qwen36"
+    ],
+    [
+      "S02-12",
+      "qwen36"
+    ],
+    [
+      "S02-12",
+      "qwen35"
+    ],
+    [
+      "S03-01",
+      "qwen35"
+    ],
+    [
+      "S03-01",
+      "qwen36"
+    ],
+    [
+      "S03-03",
+      "qwen36"
+    ],
+    [
+      "S03-03",
+      "qwen35"
+    ],
+    [
+      "S03-04",
+      "qwen35"
+    ],
+    [
+      "S03-04",
+      "qwen36"
+    ],
+    [
+      "S03-05",
+      "qwen36"
+    ],
+    [
+      "S03-05",
+      "qwen35"
+    ],
+    [
+      "S03-06",
+      "qwen35"
+    ],
+    [
+      "S03-06",
+      "qwen36"
+    ],
+    [
+      "S03-07",
+      "qwen36"
+    ],
+    [
+      "S03-07",
+      "qwen35"
+    ],
+    [
+      "S03-08",
+      "qwen35"
+    ],
+    [
+      "S03-08",
+      "qwen36"
+    ],
+    [
+      "S04-01",
+      "qwen36"
+    ],
+    [
+      "S04-01",
+      "qwen35"
+    ],
+    [
+      "S04-02",
+      "qwen35"
+    ],
+    [
+      "S04-02",
+      "qwen36"
+    ],
+    [
+      "S04-03",
+      "qwen36"
+    ],
+    [
+      "S04-03",
+      "qwen35"
+    ],
+    [
+      "S04-05",
+      "qwen35"
+    ],
+    [
+      "S04-05",
+      "qwen36"
+    ],
+    [
+      "S04-06",
+      "qwen36"
+    ],
+    [
+      "S04-06",
+      "qwen35"
+    ],
+    [
+      "S04-07",
+      "qwen35"
+    ],
+    [
+      "S04-07",
+      "qwen36"
+    ],
+    [
+      "S04-08",
+      "qwen36"
+    ],
+    [
+      "S04-08",
+      "qwen35"
+    ],
+    [
+      "S05-01",
+      "qwen35"
+    ],
+    [
+      "S05-01",
+      "qwen36"
+    ],
+    [
+      "S05-02",
+      "qwen36"
+    ],
+    [
+      "S05-02",
+      "qwen35"
+    ],
+    [
+      "S05-04",
+      "qwen35"
+    ],
+    [
+      "S05-04",
+      "qwen36"
+    ],
+    [
+      "S05-05",
+      "qwen36"
+    ],
+    [
+      "S05-05",
+      "qwen35"
+    ],
+    [
+      "S05-06",
+      "qwen35"
+    ],
+    [
+      "S05-06",
+      "qwen36"
+    ],
+    [
+      "S05-07",
+      "qwen36"
+    ],
+    [
+      "S05-07",
+      "qwen35"
+    ],
+    [
+      "S06-01",
+      "qwen35"
+    ],
+    [
+      "S06-01",
+      "qwen36"
+    ],
+    [
+      "S06-02",
+      "qwen36"
+    ],
+    [
+      "S06-02",
+      "qwen35"
+    ],
+    [
+      "S06-03",
+      "qwen35"
+    ],
+    [
+      "S06-03",
+      "qwen36"
+    ],
+    [
+      "S06-04",
+      "qwen36"
+    ],
+    [
+      "S06-04",
+      "qwen35"
+    ],
+    [
+      "S06-05",
+      "qwen35"
+    ],
+    [
+      "S06-05",
+      "qwen36"
+    ],
+    [
+      "S06-06",
+      "qwen36"
+    ],
+    [
+      "S06-06",
+      "qwen35"
+    ],
+    [
+      "S06-07",
+      "qwen35"
+    ],
+    [
+      "S06-07",
+      "qwen36"
+    ],
+    [
+      "S07-02",
+      "qwen36"
+    ],
+    [
+      "S07-02",
+      "qwen35"
+    ],
+    [
+      "S07-04",
+      "qwen35"
+    ],
+    [
+      "S07-04",
+      "qwen36"
+    ],
+    [
+      "S07-05",
+      "qwen36"
+    ],
+    [
+      "S07-05",
+      "qwen35"
+    ],
+    [
+      "S08-04",
+      "qwen35"
+    ],
+    [
+      "S08-04",
+      "qwen36"
+    ],
+    [
+      "S08-06",
+      "qwen36"
+    ],
+    [
+      "S08-06",
+      "qwen35"
+    ],
+    [
+      "S08-07",
+      "qwen35"
+    ],
+    [
+      "S08-07",
+      "qwen36"
+    ],
+    [
+      "S08-09",
+      "qwen36"
+    ],
+    [
+      "S08-09",
+      "qwen35"
+    ],
+    [
+      "S08-10",
+      "qwen35"
+    ],
+    [
+      "S08-10",
+      "qwen36"
+    ],
+    [
+      "S08-11",
+      "qwen36"
+    ],
+    [
+      "S08-11",
+      "qwen35"
+    ],
+    [
+      "S08-12",
+      "qwen35"
+    ],
+    [
+      "S08-12",
+      "qwen36"
+    ],
+    [
+      "S09-01",
+      "qwen36"
+    ],
+    [
+      "S09-01",
+      "qwen35"
+    ],
+    [
+      "S09-03",
+      "qwen35"
+    ],
+    [
+      "S09-03",
+      "qwen36"
+    ],
+    [
+      "S09-04",
+      "qwen36"
+    ],
+    [
+      "S09-04",
+      "qwen35"
+    ],
+    [
+      "S09-05",
+      "qwen35"
+    ],
+    [
+      "S09-05",
+      "qwen36"
+    ],
+    [
+      "S09-06",
+      "qwen36"
+    ],
+    [
+      "S09-06",
+      "qwen35"
+    ],
+    [
+      "S09-07",
+      "qwen35"
+    ],
+    [
+      "S09-07",
+      "qwen36"
+    ],
+    [
+      "B01-01",
+      "qwen36"
+    ],
+    [
+      "B01-01",
+      "qwen35"
+    ],
+    [
+      "B01-02",
+      "qwen35"
+    ],
+    [
+      "B01-02",
+      "qwen36"
+    ],
+    [
+      "B01-03",
+      "qwen36"
+    ],
+    [
+      "B01-03",
+      "qwen35"
+    ],
+    [
+      "B01-04",
+      "qwen35"
+    ],
+    [
+      "B01-04",
+      "qwen36"
+    ],
+    [
+      "B01-05",
+      "qwen36"
+    ],
+    [
+      "B01-05",
+      "qwen35"
+    ],
+    [
+      "B01-07",
+      "qwen35"
+    ],
+    [
+      "B01-07",
+      "qwen36"
+    ],
+    [
+      "B01-08",
+      "qwen36"
+    ],
+    [
+      "B01-08",
+      "qwen35"
+    ],
+    [
+      "B02-01",
+      "qwen35"
+    ],
+    [
+      "B02-01",
+      "qwen36"
+    ],
+    [
+      "B02-02",
+      "qwen36"
+    ],
+    [
+      "B02-02",
+      "qwen35"
+    ],
+    [
+      "B02-04",
+      "qwen35"
+    ],
+    [
+      "B02-04",
+      "qwen36"
+    ],
+    [
+      "B02-05",
+      "qwen36"
+    ],
+    [
+      "B02-05",
+      "qwen35"
+    ],
+    [
+      "B02-06",
+      "qwen35"
+    ],
+    [
+      "B02-06",
+      "qwen36"
+    ],
+    [
+      "B02-07",
+      "qwen36"
+    ],
+    [
+      "B02-07",
+      "qwen35"
+    ],
+    [
+      "B02-08",
+      "qwen35"
+    ],
+    [
+      "B02-08",
+      "qwen36"
+    ],
+    [
+      "B02-10",
+      "qwen36"
+    ],
+    [
+      "B02-10",
+      "qwen35"
+    ],
+    [
+      "B02-11",
+      "qwen35"
+    ],
+    [
+      "B02-11",
+      "qwen36"
+    ],
+    [
+      "B02-12",
+      "qwen36"
+    ],
+    [
+      "B02-12",
+      "qwen35"
+    ],
+    [
+      "B03-02",
+      "qwen35"
+    ],
+    [
+      "B03-02",
+      "qwen36"
+    ],
+    [
+      "B03-03",
+      "qwen36"
+    ],
+    [
+      "B03-03",
+      "qwen35"
+    ],
+    [
+      "B03-05",
+      "qwen35"
+    ],
+    [
+      "B03-05",
+      "qwen36"
+    ],
+    [
+      "B03-06",
+      "qwen36"
+    ],
+    [
+      "B03-06",
+      "qwen35"
+    ],
+    [
+      "B03-07",
+      "qwen35"
+    ],
+    [
+      "B03-07",
+      "qwen36"
+    ],
+    [
+      "B03-08",
+      "qwen36"
+    ],
+    [
+      "B03-08",
+      "qwen35"
+    ],
+    [
+      "B04-01",
+      "qwen35"
+    ],
+    [
+      "B04-01",
+      "qwen36"
+    ],
+    [
+      "B04-02",
+      "qwen36"
+    ],
+    [
+      "B04-02",
+      "qwen35"
+    ],
+    [
+      "B04-03",
+      "qwen35"
+    ],
+    [
+      "B04-03",
+      "qwen36"
+    ],
+    [
+      "B04-04",
+      "qwen36"
+    ],
+    [
+      "B04-04",
+      "qwen35"
+    ],
+    [
+      "B04-06",
+      "qwen35"
+    ],
+    [
+      "B04-06",
+      "qwen36"
+    ],
+    [
+      "B04-07",
+      "qwen36"
+    ],
+    [
+      "B04-07",
+      "qwen35"
+    ],
+    [
+      "B05-01",
+      "qwen35"
+    ],
+    [
+      "B05-01",
+      "qwen36"
+    ],
+    [
+      "B05-02",
+      "qwen36"
+    ],
+    [
+      "B05-02",
+      "qwen35"
+    ],
+    [
+      "B05-03",
+      "qwen35"
+    ],
+    [
+      "B05-03",
+      "qwen36"
+    ],
+    [
+      "B05-04",
+      "qwen36"
+    ],
+    [
+      "B05-04",
+      "qwen35"
+    ],
+    [
+      "B05-06",
+      "qwen35"
+    ],
+    [
+      "B05-06",
+      "qwen36"
+    ],
+    [
+      "B06-01",
+      "qwen36"
+    ],
+    [
+      "B06-01",
+      "qwen35"
+    ],
+    [
+      "B06-02",
+      "qwen35"
+    ],
+    [
+      "B06-02",
+      "qwen36"
+    ],
+    [
+      "B06-03",
+      "qwen36"
+    ],
+    [
+      "B06-03",
+      "qwen35"
+    ],
+    [
+      "B06-05",
+      "qwen35"
+    ],
+    [
+      "B06-05",
+      "qwen36"
+    ],
+    [
+      "B06-08",
+      "qwen36"
+    ],
+    [
+      "B06-08",
+      "qwen35"
+    ],
+    [
+      "B07-01",
+      "qwen35"
+    ],
+    [
+      "B07-01",
+      "qwen36"
+    ],
+    [
+      "B07-02",
+      "qwen36"
+    ],
+    [
+      "B07-02",
+      "qwen35"
+    ],
+    [
+      "B07-03",
+      "qwen35"
+    ],
+    [
+      "B07-03",
+      "qwen36"
+    ],
+    [
+      "B07-05",
+      "qwen36"
+    ],
+    [
+      "B07-05",
+      "qwen35"
+    ],
+    [
+      "B08-01",
+      "qwen35"
+    ],
+    [
+      "B08-01",
+      "qwen36"
+    ],
+    [
+      "B08-02",
+      "qwen36"
+    ],
+    [
+      "B08-02",
+      "qwen35"
+    ],
+    [
+      "B08-03",
+      "qwen35"
+    ],
+    [
+      "B08-03",
+      "qwen36"
+    ],
+    [
+      "B09-01",
+      "qwen36"
+    ],
+    [
+      "B09-01",
+      "qwen35"
+    ],
+    [
+      "B09-02",
+      "qwen35"
+    ],
+    [
+      "B09-02",
+      "qwen36"
+    ],
+    [
+      "B09-03",
+      "qwen36"
+    ],
+    [
+      "B09-03",
+      "qwen35"
+    ],
+    [
+      "B09-05",
+      "qwen35"
+    ],
+    [
+      "B09-05",
+      "qwen36"
+    ],
+    [
+      "B09-06",
+      "qwen36"
+    ],
+    [
+      "B09-06",
+      "qwen35"
+    ],
+    [
+      "B10-01",
+      "qwen35"
+    ],
+    [
+      "B10-01",
+      "qwen36"
+    ],
+    [
+      "B10-03",
+      "qwen36"
+    ],
+    [
+      "B10-03",
+      "qwen35"
+    ],
+    [
+      "B10-04",
+      "qwen35"
+    ],
+    [
+      "B10-04",
+      "qwen36"
+    ],
+    [
+      "B10-06",
+      "qwen36"
+    ],
+    [
+      "B10-06",
+      "qwen35"
+    ],
+    [
+      "B11-01",
+      "qwen35"
+    ],
+    [
+      "B11-01",
+      "qwen36"
+    ],
+    [
+      "B11-04",
+      "qwen36"
+    ],
+    [
+      "B11-04",
+      "qwen35"
+    ],
+    [
+      "B11-03",
+      "qwen35"
+    ],
+    [
+      "B11-03",
+      "qwen36"
+    ],
+    [
+      "B12-01",
+      "qwen36"
+    ],
+    [
+      "B12-01",
+      "qwen35"
+    ],
+    [
+      "B12-02",
+      "qwen35"
+    ],
+    [
+      "B12-02",
+      "qwen36"
+    ],
+    [
+      "B12-03",
+      "qwen36"
+    ],
+    [
+      "B12-03",
+      "qwen35"
+    ],
+    [
+      "B12-04",
+      "qwen35"
+    ],
+    [
+      "B12-04",
+      "qwen36"
+    ],
+    [
+      "A01-01",
+      "qwen36"
+    ],
+    [
+      "A01-01",
+      "qwen35"
+    ],
+    [
+      "A01-02",
+      "qwen35"
+    ],
+    [
+      "A01-02",
+      "qwen36"
+    ],
+    [
+      "A01-03",
+      "qwen36"
+    ],
+    [
+      "A01-03",
+      "qwen35"
+    ],
+    [
+      "A01-04",
+      "qwen35"
+    ],
+    [
+      "A01-04",
+      "qwen36"
+    ],
+    [
+      "A02-01",
+      "qwen36"
+    ],
+    [
+      "A02-01",
+      "qwen35"
+    ],
+    [
+      "A02-02",
+      "qwen35"
+    ],
+    [
+      "A02-02",
+      "qwen36"
+    ],
+    [
+      "A02-03",
+      "qwen36"
+    ],
+    [
+      "A02-03",
+      "qwen35"
+    ],
+    [
+      "A02-04",
+      "qwen35"
+    ],
+    [
+      "A02-04",
+      "qwen36"
+    ],
+    [
+      "A02-05",
+      "qwen36"
+    ],
+    [
+      "A02-05",
+      "qwen35"
+    ],
+    [
+      "A02-06",
+      "qwen35"
+    ],
+    [
+      "A02-06",
+      "qwen36"
+    ],
+    [
+      "A03-01",
+      "qwen36"
+    ],
+    [
+      "A03-01",
+      "qwen35"
+    ],
+    [
+      "A03-02",
+      "qwen35"
+    ],
+    [
+      "A03-02",
+      "qwen36"
+    ],
+    [
+      "A03-03",
+      "qwen36"
+    ],
+    [
+      "A03-03",
+      "qwen35"
+    ],
+    [
+      "A03-04",
+      "qwen35"
+    ],
+    [
+      "A03-04",
+      "qwen36"
+    ],
+    [
+      "A03-05",
+      "qwen36"
+    ],
+    [
+      "A03-05",
+      "qwen35"
+    ],
+    [
+      "A03-06",
+      "qwen35"
+    ],
+    [
+      "A03-06",
+      "qwen36"
+    ],
+    [
+      "A03-07",
+      "qwen36"
+    ],
+    [
+      "A03-07",
+      "qwen35"
+    ],
+    [
+      "A03-08",
+      "qwen35"
+    ],
+    [
+      "A03-08",
+      "qwen36"
+    ],
+    [
+      "A04-01",
+      "qwen36"
+    ],
+    [
+      "A04-01",
+      "qwen35"
+    ],
+    [
+      "A04-03",
+      "qwen35"
+    ],
+    [
+      "A04-03",
+      "qwen36"
+    ],
+    [
+      "A04-04",
+      "qwen36"
+    ],
+    [
+      "A04-04",
+      "qwen35"
+    ],
+    [
+      "A04-05",
+      "qwen35"
+    ],
+    [
+      "A04-05",
+      "qwen36"
+    ],
+    [
+      "A04-06",
+      "qwen36"
+    ],
+    [
+      "A04-06",
+      "qwen35"
+    ],
+    [
+      "A04-07",
+      "qwen35"
+    ],
+    [
+      "A04-07",
+      "qwen36"
+    ],
+    [
+      "A04-08",
+      "qwen36"
+    ],
+    [
+      "A04-08",
+      "qwen35"
+    ],
+    [
+      "A05-01",
+      "qwen35"
+    ],
+    [
+      "A05-01",
+      "qwen36"
+    ],
+    [
+      "A05-02",
+      "qwen36"
+    ],
+    [
+      "A05-02",
+      "qwen35"
+    ],
+    [
+      "A05-03",
+      "qwen35"
+    ],
+    [
+      "A05-03",
+      "qwen36"
+    ],
+    [
+      "A05-04",
+      "qwen36"
+    ],
+    [
+      "A05-04",
+      "qwen35"
+    ],
+    [
+      "A05-05",
+      "qwen35"
+    ],
+    [
+      "A05-05",
+      "qwen36"
+    ],
+    [
+      "A05-07",
+      "qwen36"
+    ],
+    [
+      "A05-07",
+      "qwen35"
+    ],
+    [
+      "A06-01",
+      "qwen35"
+    ],
+    [
+      "A06-01",
+      "qwen36"
+    ],
+    [
+      "A06-02",
+      "qwen36"
+    ],
+    [
+      "A06-02",
+      "qwen35"
+    ],
+    [
+      "A06-03",
+      "qwen35"
+    ],
+    [
+      "A06-03",
+      "qwen36"
+    ],
+    [
+      "A06-04",
+      "qwen36"
+    ],
+    [
+      "A06-04",
+      "qwen35"
+    ],
+    [
+      "A06-05",
+      "qwen35"
+    ],
+    [
+      "A06-05",
+      "qwen36"
+    ],
+    [
+      "A06-06",
+      "qwen36"
+    ],
+    [
+      "A06-06",
+      "qwen35"
+    ],
+    [
+      "A07-02",
+      "qwen35"
+    ],
+    [
+      "A07-02",
+      "qwen36"
+    ],
+    [
+      "A07-03",
+      "qwen36"
+    ],
+    [
+      "A07-03",
+      "qwen35"
+    ],
+    [
+      "A07-05",
+      "qwen35"
+    ],
+    [
+      "A07-05",
+      "qwen36"
+    ],
+    [
+      "A07-06",
+      "qwen36"
+    ],
+    [
+      "A07-06",
+      "qwen35"
+    ],
+    [
+      "A07-07",
+      "qwen35"
+    ],
+    [
+      "A07-07",
+      "qwen36"
+    ],
+    [
+      "A07-08",
+      "qwen36"
+    ],
+    [
+      "A07-08",
+      "qwen35"
+    ],
+    [
+      "A08-01",
+      "qwen35"
+    ],
+    [
+      "A08-01",
+      "qwen36"
+    ],
+    [
+      "A08-02",
+      "qwen36"
+    ],
+    [
+      "A08-02",
+      "qwen35"
+    ],
+    [
+      "A08-03",
+      "qwen35"
+    ],
+    [
+      "A08-03",
+      "qwen36"
+    ],
+    [
+      "A08-05",
+      "qwen36"
+    ],
+    [
+      "A08-05",
+      "qwen35"
+    ],
+    [
+      "A08-06",
+      "qwen35"
+    ],
+    [
+      "A08-06",
+      "qwen36"
+    ],
+    [
+      "A08-07",
+      "qwen36"
+    ],
+    [
+      "A08-07",
+      "qwen35"
+    ],
+    [
+      "A08-08",
+      "qwen35"
+    ],
+    [
+      "A08-08",
+      "qwen36"
+    ],
+    [
+      "A09-01",
+      "qwen36"
+    ],
+    [
+      "A09-01",
+      "qwen35"
+    ],
+    [
+      "A09-02",
+      "qwen35"
+    ],
+    [
+      "A09-02",
+      "qwen36"
+    ],
+    [
+      "A09-03",
+      "qwen36"
+    ],
+    [
+      "A09-03",
+      "qwen35"
+    ],
+    [
+      "A09-04",
+      "qwen35"
+    ],
+    [
+      "A09-04",
+      "qwen36"
+    ],
+    [
+      "A09-05",
+      "qwen36"
+    ],
+    [
+      "A09-05",
+      "qwen35"
+    ],
+    [
+      "A09-06",
+      "qwen35"
+    ],
+    [
+      "A09-06",
+      "qwen36"
+    ],
+    [
+      "A09-07",
+      "qwen36"
+    ],
+    [
+      "A09-07",
+      "qwen35"
+    ],
+    [
+      "A09-08",
+      "qwen35"
+    ],
+    [
+      "A09-08",
+      "qwen36"
+    ],
+    [
+      "A09-10",
+      "qwen36"
+    ],
+    [
+      "A09-10",
+      "qwen35"
+    ],
+    [
+      "A10-01",
+      "qwen35"
+    ],
+    [
+      "A10-01",
+      "qwen36"
+    ],
+    [
+      "A10-02",
+      "qwen36"
+    ],
+    [
+      "A10-02",
+      "qwen35"
+    ],
+    [
+      "A10-04",
+      "qwen35"
+    ],
+    [
+      "A10-04",
+      "qwen36"
+    ],
+    [
+      "A10-06",
+      "qwen36"
+    ],
+    [
+      "A10-06",
+      "qwen35"
+    ],
+    [
+      "A10-07",
+      "qwen35"
+    ],
+    [
+      "A10-07",
+      "qwen36"
+    ],
+    [
+      "A10-08",
+      "qwen36"
+    ],
+    [
+      "A10-08",
+      "qwen35"
+    ],
+    [
+      "A10-09",
+      "qwen35"
+    ],
+    [
+      "A10-09",
+      "qwen36"
+    ],
+    [
+      "A10-12",
+      "qwen36"
+    ],
+    [
+      "A10-12",
+      "qwen35"
+    ],
+    [
+      "X-NO01",
+      "qwen35"
+    ],
+    [
+      "X-NO01",
+      "qwen36"
+    ],
+    [
+      "X-PR01",
+      "qwen36"
+    ],
+    [
+      "X-PR01",
+      "qwen35"
+    ],
+    [
+      "X-PR02",
+      "qwen35"
+    ],
+    [
+      "X-PR02",
+      "qwen36"
+    ],
+    [
+      "X-RE01",
+      "qwen36"
+    ],
+    [
+      "X-RE01",
+      "qwen35"
+    ],
+    [
+      "X-TX01",
+      "qwen35"
+    ],
+    [
+      "X-TX01",
+      "qwen36"
+    ],
+    [
+      "X-C01",
+      "qwen36"
+    ],
+    [
+      "X-C01",
+      "qwen35"
+    ],
+    [
+      "X-NE01",
+      "qwen35"
+    ],
+    [
+      "X-NE01",
+      "qwen36"
+    ]
+  ],
+  "fixture_sha256": {
+    "B07-04": "37f273e3075845d1192b96450f31b01d1678b1b40fbcc2851595589afa8bc2c6",
+    "S07-01": "5a3b58b6f5af3cbe9f94d15614ea9da3bc964edc1d39914235fb6e2e8e97184a",
+    "A08-04": "1875d923aba9afa2480a2f2568ca0911c900ce6dbdea60b9b5cc154405119bd2",
+    "S06-08": "de27a7b92755e860841f780b945e298e1b9acd9df8b643eddcaa726eec29c413",
+    "A05-06": "114288855dfa0d607da24c8725f4dc5f936c77a159c88f8ad37da94e4992d51a",
+    "S03-02": "efee137d2ce490129a504a5a0ca348b9baf0d3c96ae3ac43563459f7d52c5432",
+    "S09-02": "188dbd785326a8cbb338a6d4d1036c083a558983cf1d83d2628e8a1653326bb2",
+    "X-TX02": "be63fbe0358234b414acf3aa22571cb9b2ffd52535ffa1db1b65367790262065",
+    "A05-08": "f623df4096c29f623bb5c2a9581ac2babe0be8c493a2af9e61b6c6a0acad2e45",
+    "B02-09": "f8e4aebba157c4cb564fcb26134d719d689b26b87e2276810b4c85da7718ecfc",
+    "X-C02": "42f619a0554996564d70ad6a62e6aad3079228697e2ef5c0ab596e9fd6aa079b",
+    "B04-08": "c37c8cecc1953636bec5ca7a0a33415c919ebad74fd757e6e24776332cf92413",
+    "S05-03": "d2789c150ebf142648a355f76905b33f9bc8c3b37cf6f97399994f6673ddfd87",
+    "S08-03": "120d7c18031c44a0d6bd0e5de4b1fd145373f26a4f1cb6a5e29b2d2abe90026a",
+    "B02-03": "035f4c03c59b30842324e9404e8b2a924a53532abf09c919f5e77de23a583c4e",
+    "A10-03": "3a39a615789554dfe21232841e55e48756b804af0a7630a2760ff559c5fd0e10",
+    "S02-11": "270fb7983f329259554ef54e5b3354321198632603dd1d712423197025be77e1",
+    "S09-09": "2679b506807400dfce07cdb5b628e1b00efefd775d45653821f7f4ebeb9ee2cc",
+    "A07-01": "6e8099b7683d8899f7586c88132b6dfabaad525ec1691ba6e94113847a983843",
+    "S04-04": "fbf7c995c39a6c0e072d8b36ee8ac8276efdf61e0ed52b5fa8606eb268332ddf",
+    "B11-02": "e6476669d00bc587a8a42a2ee7bcc76a7d3c28244a65effbdd001633abde126d",
+    "B06-07": "851dd086edeeb2072f786a6c1743d78eae41f3072c8b07d8b845e71cab499098",
+    "X-NE02": "a6c9e57d3974059f39b2c9200974d971257e3e76aaf50563cb4404d2f5162df8",
+    "B01-06": "3bc493a72c2507f826e8127d50493cb1669821f2e2e637353d54ff35613e0c50",
+    "B05-05": "4f2757ea57ec8a503faa608a603920d3aedbae4eac11bb0c47e4eae3fe00fadc",
+    "A10-11": "03d791b8b3f755f788a951942d688b183b8015ea15e894e6ffe7016584e49df6",
+    "A09-09": "bd7670797b4c93bf91ec73f34ec324d1b83beb29619c1c9edfb7bffecd13a9dc",
+    "A10-10": "6d39243974294ab212d200e5e7af2401fb4f82631aafb2b2c7623890c4bf0ce6",
+    "B06-04": "95c8c795bc7f1d100891e9a411b6c447d2f50cb7d16349afb01bc2ad9c2b6fc1",
+    "B10-02": "ec23f95a16850745406604127ef8a39b3864ef128b8991ba7f4a0755e31c42d3",
+    "A01-06": "be0cee988c6772e7e01453843cce430c9f64e4cebd2494d38f4c2b95b4419839",
+    "S08-01": "c1b1d3b9acadd4e68af86da6c1fff19663cf894cd5a5e74efb4d55e24a458ff8",
+    "S08-02": "2f8796d6095960fbd7ec43d860438fc122b96ab43907523504ce2c6e4beda067",
+    "S07-06": "7a3f2945be1c59126ba379a588efc3161fb1f45996e1939fc476ae31714f38d4",
+    "A10-05": "45f89b93a9584b0868dcc6b315994a81b208691694e0a7d91f0fb9a1cbc9f4fb",
+    "S09-10": "928112c614c48e1b5087c87f8fd1484b7e3f6ec97db9f5a29f18d591c2878d0f",
+    "S09-08": "f899ce3172743646a96fe0338b0bb30190581f579c5aca625a62d3c18062735b",
+    "S07-03": "5edd99d44a106a1a379ca52e58df576e3a0276dd30b6c77c2f1c9224ac387e70",
+    "A01-05": "7e5a304323265e819c9b0c8c4cd3204af59d0462e1a4e90c840e68e494a05575",
+    "A07-04": "43265b187a3b0f7469915ee09030569200c59b021a80aba1e25709431602d722",
+    "B08-04": "4e4a41949f65f3ee2580a33b75f22d7464f5b22b01876d548c5a97333c928592",
+    "B09-04": "8a00d70199e5d20eb8716b9367200ea41e133da058229a35dde1ae2d88dbbeb8",
+    "B04-05": "0e6a46316f6f16165b09932d57efd16dfe918225386b5536886afb4d03c973e7",
+    "B03-01": "85db184fa3798cdb4fa2f026ef84ca603edbce0760fc6fc5d218b65b565b6712",
+    "B03-04": "5aa5847e14d484343b4bb913acca13a6d4c38f1a2461a016945be846852892de",
+    "B10-05": "ac2cbec5897f06d47d1e295fc2dbfa1df0d70f529db52cf38a41ac761d242197",
+    "S05-08": "d32560c27873b0ab1719523c862fd4d9e6e9c84d8476cce73497cd40266cd59d",
+    "A04-02": "eba4abb2a2387d58bce922e9f127baf27ca3f5af88327c5a78cc425d884de2c0",
+    "episode_001": "3f98e6db6663d9abb4d392000425d0c61388e676e17865dde5706f0cb22b3666",
+    "episode_002": "e45e4720461b7d8cd386a625ec9e4bd81355129a790fa319f781f36a10441791",
+    "episode_003": "fb2325562ccaa4124f31b4e2af2a51baac311450d657354015a88c682f87da78",
+    "episode_004": "061df47d7fa27d2cd81ab360ddae935ef004dbdb8a7c5b504d6e5304dcbe6d3b",
+    "episode_005": "85f018eadea9b79fdc92290fc17eec5069ec345f57218bb13986cfc6c3a6023a",
+    "episode_006": "07b46b39cee821c12bf6140112006921d47fbdee97d337e651a960657605de41",
+    "episode_007": "811d3b977a07cb2adc997b556ca88d92d4177ea2ab657da102dc27d5bcf40154",
+    "episode_008": "37c68906f2014a77b315ca4ff6f1a031a128391e8131d9f63f48f300e8187c8a",
+    "episode_009": "12d16352b382386d87790cc4a744204bda40dca6b5ec2b4943056ed0a58c48ff",
+    "episode_010": "a47e65317ba438e28c552488aa7e9724e1cb35fc900dc9daa716ac3881bdf12d",
+    "episode_011": "9c21ad2e988452f3f0d74b39db6d1a250d6d4399222383e81db1bd7c2d25b5e3",
+    "episode_012": "6eec9550be386c5abc39fdd1a63d9fe1a304dc47128d904884d3477ce56c3e66",
+    "episode_013": "23f064e52e91c335784d299e1b20e34bcf2251568e61ef4d5b6b51039959a504",
+    "episode_014": "1e0633b944e4fea8c4e87d684165ada443549a5f345517c9ca63fa4e03e07bc3",
+    "episode_015": "8502ef745c11fe215b96c23a307572d813e293e5e2e7d2677749d837672dcf48",
+    "episode_016": "6eef4e818e8ee159333fc9aa86b1c7dd9eda0b64b5639c77e4cd917152afc443",
+    "episode_017": "30ddb29277dbb419bff04c032d04c3bcfb5052e1aa85309e5fd78f5621acbbb6",
+    "episode_018": "950e6d701cdf694a15687189306d24a851d8b9909ae69dbb8ba32943ec3d4f7b",
+    "episode_019": "42c54665586ed93b8946f4553338097334604d176ad86541a898ebb91bad1008",
+    "episode_020": "281a5eec23ca54642e3a55abb212d9eda7b5f474d5db7ed8dd1b84ec32f4efd3",
+    "episode_021": "52fbd61e37be8090bb4e165c9b224f331cddb29e7448c5de09033a9705fb84a8",
+    "episode_022": "3b4af691f9791da4198f3b3af39f14bb09278bd7b3d15d25b4d8038d0d15c68b",
+    "episode_023": "f173d108c631af66986c4d46a588559146629e120fcbdd3926e45e90cc2e65ce",
+    "episode_024": "8ec92241cc102120a203f265e19d2a1674450f82554dbf4b043d306cac50b780",
+    "episode_025": "c75c81f140ecb4e33a5fd30ffd681b67fb795b046d6ffb8b24d65807247fbdf0",
+    "episode_026": "4f8502560683e9d61c2a3e98ca5e21ba4b0080991b649fa2890cd19a8f27338b",
+    "episode_027": "dd538c3b12e7d4a989315d1179e55030d63183fd58880d28db606ccf2e2cad20",
+    "episode_028": "1038a0f2d27e0a3133aabdec4c6446b98025a7abcf541e02f16a153e9d1497cb",
+    "episode_029": "de18d3d6dd5ced007292ba68e7d973b61b650e2fd25f861182f9d5b2a2e612ad",
+    "episode_030": "5187711142305136df64bccbe4aca502bd31de23cbafd0eb0503dcae8a2a1dac",
+    "episode_031": "52c220a30d501d7288d3ece25c1d8cc537efca16204a672bc959e3442c9262a1",
+    "episode_032": "c1a8d4cb8e84b7d967593f91ce4d4cecc84cbc903c59da0b01092cfaffb8cefa",
+    "episode_033": "d69dccdbc5e0aae07c9b38ef087104c24fc4047d6e32999d2ddeeded949834ca",
+    "episode_034": "d98cff4f9755748bc98740c016985783cd6760c0fc4d1c1a0dc973778cca7ad9",
+    "episode_035": "ae769b438b81e6f6000a38ff5d7887977bada2b229def6dc3e0646719d1abdc7",
+    "episode_036": "67e229f6dd2abed2254a57a001f0623a95c1f0e345e47e9b1b4009086e093a3b",
+    "episode_037": "2463403f3a16419e6d410926ca874dd83ff5b75f73145685cb5c2a8bb0beb6a0",
+    "episode_038": "bda8894425d55de23bdb77a8fe9aac0ca7c68c01af1ced04ff2ba0b87437d22b",
+    "episode_039": "f185ce0a71842f4469349aa4bee2b06ae005dc4052d5f4883f2b68dbc54c10c7",
+    "episode_040": "b784e808232ac4debe0a43729053a7c418240ddf3d03fc9af69bcad34c4c4275",
+    "episode_041": "d6df7ca70fecab3a09f3fb9f4a4a8db0d09b48505bd9aa2198720992fbaec01a",
+    "episode_042": "bf58dd05ec28e30c4936edb74c913f280d24e8df6e8af263b9f16fb82054beff",
+    "episode_043": "e6f01ea89fef031caca02e848dd38ba5fd6df523e9cca7278e11f56be57e426d",
+    "episode_044": "3fd55cd8c5d9f691a6f68076f213f3b9fe7bc054ea0a13eeebfcc30e491578fb",
+    "episode_045": "a3e7807ee761a900c5bd3c68f6dc60ad24d567cd515a7d63f92ba053c543db0f",
+    "episode_046": "31ceb6ffdb86e5d2d6c8f9bb6a365250c31ab68413bb5b13ad25fc4b45fcad6a",
+    "episode_047": "fbcf82c165a1e762e34d3d9e10049f3001f98f37a8e118b7984ae366cdee4cba",
+    "episode_048": "65369dc3fd1ba084b22742f2cefdab47db3975b61802b5f702e6379e21517352",
+    "S01-01": "33452377c6a1e8ef990967874e3692fb1c411c4a2c4bb99c757dd242e15a9325",
+    "S01-02": "34a3fe77751d46d5a465ac2a76098076c4444e69c65df0f54a3ef5b79d978a4d",
+    "S01-03": "a9cc932afa9ddc790dae0b829d54e927ad61b0d150ef94ae8e8f78c136d45914",
+    "S01-04": "5d2c4135f4ce0c06f7da62d2d8f637f0411e4dd8f424b07a5b83c26a574ce9f2",
+    "S01-05": "2a64cda11ab9ae49ac684ba83780fd4a71b77ddb4d8079fe17c5a8e4e3ccafad",
+    "S01-06": "73b2ef114f4128f3d8fba9795f04fa3d719e1f17f242004dde8e58ae30de217c",
+    "S01-07": "79d7d2a076cb1a59c91c81e3984cbe27171eab42028fe2e7b548872f8808176d",
+    "S01-08": "5778b6caa374ddb90a8dbee5c2a152cfa34b513e999cbb88f264c966ad3e5dda",
+    "S02-01": "6e79043bfa4d11790a5a33afddb4a7a55e249ddcb31d08e06e49a93a7cb572a5",
+    "S02-02": "84f76827ff26535911c4596adddc5df2d797c5820f6bed04136ea1ce3454d471",
+    "S02-03": "9541e0efd13b1c5bd358738f69d679e2dbdf5f49a07b604bf99ba2d984d55db6",
+    "S02-04": "f55f0592bac74763db188a8465af125dc435f58f03f86a93772301eb53249a37",
+    "S02-05": "5f23001429f35ceadf9bbb71cf6175dca276b8214a0b673e0be7c45af6d67b56",
+    "S02-06": "1f991ae196fb0c72b50216d23a8e7abdf700237e774c6db6786f362e64e4a17b",
+    "S02-07": "1afbc1d5a596b20207c849fe8347df886afeb1c5e1adbe10e5440a20afce1a7c",
+    "S02-08": "ed78a09a88e94ef6502ee01c7c5af8bd60437f338250d420d5304072337829a6",
+    "S02-09": "05daa8b8bd262e7190d8cb4cb0d36e2966d6996571ff964d6c91c2e273b6c40b",
+    "S02-10": "5d9131c61deb2a276fbba7678030badd34a5d75c81696ce78a69840be003ea63",
+    "S02-12": "cc359aca7d256bcb9cd15f36df99e6792bf6382502b8ceeb489081fd125db790",
+    "S03-01": "452a148f515884f00df159c234df93b5374bb347f8f9333069fc450d1dec7ee0",
+    "S03-03": "fd3c0569082f2bf3119f5a02ab942cc606793c1e731f3854debc563a86c0ec18",
+    "S03-04": "4e94117921db9ab903c04e5900b3d9ab88b3478752b6bd7b15d8fd109c0262f9",
+    "S03-05": "b93256abd8e6ef58a100ce1d370062b065572717be5177a3753b6804ba4a2739",
+    "S03-06": "ee1f2262b19f1b4ff27e99c4bb578cfd5f8e7fe3631ce9097907529878416da3",
+    "S03-07": "bb94be0aeb1586c7783e386a78a48591924609e193ba23693d4799eb9a059013",
+    "S03-08": "79378fc6d39845466d498dd950155d4561a11bb7f38da843f8bb101046f9a218",
+    "S04-01": "b867e67246b5feca606b70213a186124057cddcf9570d32035525394cff3136c",
+    "S04-02": "8f5ee5227b51f0394a554d798ef168d725cee2a13750c41bfa948d81ff4c5933",
+    "S04-03": "2d491630535ffd76376f45681e18cb0850e9f3c96af4abee4494ec85ce737a15",
+    "S04-05": "2e864b48ccd7d45c36ecba122af76680ae96a83445c5c140c5ba046f239a300c",
+    "S04-06": "4bd03aac4cd17b19aa067cd3e9a8805feec40050b113f98ec261a4992270690a",
+    "S04-07": "f09c180f3e6a57e7376025b55cdf1ab89e20c86685696902064b7bc96077f29f",
+    "S04-08": "1aea5cb823fac0107d67716b158c0402ae94336c55d968715d0c4d1c1bda4b89",
+    "S05-01": "c5ea6b70a2e3ddd613dd36a44c9cc63668525dab356e1cbe333642966580e225",
+    "S05-02": "f18fa66c755c2dafe6dfa363aa0fa959cf90086179e36905c7bf8a4973daa79d",
+    "S05-04": "81d5176863908748c44244bb236e4d3cbbf3d93d9c2c3c592852df45b8fc6f41",
+    "S05-05": "b1e226dbf4d0bfd8d3e67fd7edd1d503d828fcad71de0c46bd530b81b98acb07",
+    "S05-06": "4065d2ce2f8430faa507f8d4e0670b8a1ff7cdc25893ea32b6e019cd4bccd892",
+    "S05-07": "982d1ade065982637b12359329022bfae36fcaf9f68b11c3c0ec2c08f0991955",
+    "S06-01": "4a705e74ecbf34a691aa3ec262a318dad4810c922e2fdb9f5081e84f077ea98a",
+    "S06-02": "408428fe1aadf11d666ee42093daf366b5d2c4e338432f0dda0725f1de148161",
+    "S06-03": "1b080b41c17b77acdc829b0f2c799a052ecd61b8d4ea8268fdf1864ce23b6e22",
+    "S06-04": "84003561ef2ef320cb1884ffe8cf44ca52b218b13d3591766160739086b795ab",
+    "S06-05": "cfbd778e8c25c77bda7d40dd1f1becdbae4aef666b784e3fc2100dbd73f710f2",
+    "S06-06": "1a07d17d0cc56ae6dfe20e824e190df485272d3e81b8dfc4a9a66feef19f3e0e",
+    "S06-07": "8b67eaf704f93fb30ac8cfc4808e51cb680d9aaec1ed7a9c8744762d0f40e954",
+    "S07-02": "fd108d836ad239a2336a088b1e2ff89c3483cfe51a4357273086a7cef9f33dab",
+    "S07-04": "3b03761c4ed83d621447dfad900014ec9a5a291a819f6b4ce5ab9743b599df1a",
+    "S07-05": "db886557e7f4bd8987264db98b86eb11cd431c843e493abb1fc945cdb8fc22ea",
+    "S08-04": "8832dbc5dbad389040be5d10a5e7bc3e6fcad3bb1133374787e9eec45073e1a8",
+    "S08-06": "9285c5e1d5013e57679b07492ba6dc64384a31e09303654b8613e4163ea29778",
+    "S08-07": "701f31d68bf2556756eb8e39321bc01f13799347b8be7f5ed307dc3c4186643e",
+    "S08-09": "6067f79b3b245ef387ceff2d0adec43100aca8475b4a365bb1a7a820ec079c56",
+    "S08-10": "0afb22b94609fc8a663ae7679e7e69304832a33ae341f99eebde5ed756eb3145",
+    "S08-11": "419913341669fa6e5e249ddd9b54a1eece9d9a67509ced4d68a9387012f6d9ae",
+    "S08-12": "7d9ab8e802b5efe727968238506c1d3bc6d4dd8ed1dde0e79738e312f3d2f152",
+    "S09-01": "acc4dd5e824f7ecc271887610a009581c2cf52908f1db504153f93a5df0b8886",
+    "S09-03": "71b8334c88f0d1103f85b7e98a02bc83a727019df26dd128e91c6aee3b555e88",
+    "S09-04": "e02db9af4c08b55af306d952ebf229eef373b4dab4473b57609232eb840bc107",
+    "S09-05": "950f8a9163186db2c0e4407d6a89245a8a0144d995cf8b68db5cc55877b84f15",
+    "S09-06": "5782ed7f92b359c2e4d1738e873a47bfa07684b2501429fe5f3d05af73f6fa6c",
+    "S09-07": "45bb46801a61285f59f8faf22fd12cc585221f92401a27d1ae60ccd7a535209d",
+    "B01-01": "05500a9731975f758278fa67a83eeb1164d928b662aa8ceabc3cde17405e9d6f",
+    "B01-02": "f8e5448972a545e06cef98c1f8a68011a76b82156b0f9bb512c6bce3d286641c",
+    "B01-03": "c61b1d6141dae4366ff1c7e30e4ae57999bf915fdfa888bd66d4448d93540e98",
+    "B01-04": "d37ddb68fa0cd3de970f7f196ea443f0901d1eb544ac32decfc9b1a62007872b",
+    "B01-05": "f2f4dd08c00f6d08da70aef8e0959c2a5afb44b856dbeaad5e122ba3ff241ec5",
+    "B01-07": "93f35ae3068f08ab85501bd05d38cb95d01448f913a06b39cc1c5c01572e91c9",
+    "B01-08": "93291ecf6034be3118ad51befecd556719180560a1992215d3a9e2252ef52f0f",
+    "B02-01": "1eb4c0cfa52c8e5ea3b72d4dd2689c635fbf598d0cd28ad856923ed6852d077f",
+    "B02-02": "346ecfb55af4f135373c42c077c85beec1ba339770af5fe6455511a4e6090886",
+    "B02-04": "21e0924b7e617d127ee60196af40cbe985a2349556ffdf707deb3731be5a7b12",
+    "B02-05": "c887db9fad153423ef06d2d56530a3787ac6ee44f93d626dbf2814f30dbc947c",
+    "B02-06": "379886813c8c9296ea6eb28c5df11417579ca2189a1a797aab49ec1bb6601d7a",
+    "B02-07": "347ba130a26b759c9b68a8c376986dbe7bd84e4c0867eda0237b8dff0c78ddd8",
+    "B02-08": "31815ff0aa2afb0d2f1e136dd0a58a0df109e6bd968cbc4090718d7cc6865e5b",
+    "B02-10": "0cef8f49e1ec3cbef32e537533f57a8dac111ebdc0006eec5e753466bb1e9418",
+    "B02-11": "ab1a86236914721ccc8cfe2a437cc4288dbddc92f90897a936a5c51c4f6ad610",
+    "B02-12": "211dc735fcc7d960dea7158be3f9d22d85aff8a4119ca8b569c75d069fe1a9ab",
+    "B03-02": "481c67cc0d1740e9e88032c6271ac7de5b7ff0e5f42b5c6e686fe74393d2c6a7",
+    "B03-03": "3d283cfefda23041a7ddce0aa2ee18b849374782b55529c689218cd54528907b",
+    "B03-05": "ff64919c2e3e587762f732397437c0f823d8a39a98ef224f851f511b0b8f96d5",
+    "B03-06": "7d9f5a30e7c328fa034a171bee600abd299c2f3149d526ae4dfdcb5e7a3a0d80",
+    "B03-07": "ccfa0e982b3b92d386633cc9c6ae0ed4ab96977a2c377753bf6e3b0c06b1f34a",
+    "B03-08": "6876ba4a18b7da0efc7fde3ea12197f50814314a53127dda7cbebf656729b02b",
+    "B04-01": "3cf2cd862212b6e0615e1196b2b7b48b1b4971349e8cf999d855ff467781f8a9",
+    "B04-02": "ca2353ade184ebe51198fde1d62e649284fe4edc880914988f7e34c47ee43c8a",
+    "B04-03": "8267de5a02e2c0cb07fcaf6757ded8f90b20f4f5d7437763f764f94822cc0402",
+    "B04-04": "43a94eb9194a9106665508ab5cd58006af6bf601dfe726d3ef8c352aa6dec73b",
+    "B04-06": "98d3329621f4a9470d9be7bb15e0d344c06d9f2979ab10d20d5e962088496293",
+    "B04-07": "df3362879e06bea9d2b0aacab32978fec34e576baff2ca9334313cae5d36650f",
+    "B05-01": "d0c08df34e7cf874b7a81679a63671f761917ec9a8b82486a34e45bd1e7f5c89",
+    "B05-02": "f83739bfba051a44812df02ea0e8815e8237df5cd7caa73a96fca951f2987f4c",
+    "B05-03": "eb61e8eba750aba9ca307e358840ea43eef0a91f5f8b6ee59ca77435f3a2b852",
+    "B05-04": "1de0f86164e83baa6b9015ac55f219ad8b885d6d31acf5bfcf4a433cf830038d",
+    "B05-06": "7b114030be2d5d13deab8a4171915a54781da77830b62c7d1d521bfa79ddb227",
+    "B06-01": "25bc8c7fe5e4652229c7780c8d690647db0e968d16822521187be1379a91c968",
+    "B06-02": "4e39437f648f4d237a29a1c06bbe1bde1c3aaad192fc736c9fde47ea433892cb",
+    "B06-03": "3b174a4c343a925e3a2385510736a09996b2322719009ce5ac29663c21942bf3",
+    "B06-05": "3043d5ee3db8f63b549e86031344c3d35f59323d014ea3d0ec14130ab1b90ba9",
+    "B06-08": "3ba21ce1080b3f5835537b096313b7f18241063c3be4c46067e06d2ef5cb3fd8",
+    "B07-01": "9919de020bfc8b8c0e26aae83287870fe68c71e9df4a0d46c92d300cef67b956",
+    "B07-02": "3077213b953faaf9c548e12bb6a794f3fd1e1f29eef9642f0f1dce065f1423ab",
+    "B07-03": "c35e9c2061faea34a2df5455f1f006de363d85a1f2a6c976eba85b73ea0fb6c3",
+    "B07-05": "ed978492e0ad5f35c404de6ada026850d9befe6763c2a531b96988a1653ca4ac",
+    "B08-01": "1b6cb7db7b5116b138e018982391f93dff172598776cff625ff02662cce4267b",
+    "B08-02": "7f6bcd6a3fcdbde6c412ce6627b8ec749bca9136a8d760e0a260ec04060aec0e",
+    "B08-03": "4041987b9b5cc1bb21d311a8b61d43d8e76acff460c380c1effd74996b22fcbf",
+    "B09-01": "9e74acc41d24a907ef17597b6fc8aef68ec0080c90a4dbbb0cfe835b40b042e5",
+    "B09-02": "3552447644e530f1fe97d6b061a4f1be58086efd5d0b84dd9557de43707f6a96",
+    "B09-03": "4c6595fca2eeb3a892564ea2b0e47df7c183ef10565d7938ff46e487c091392b",
+    "B09-05": "7168823cbe01d938047350df9c9e0d14320c01909f923feccb1dceb4435ac293",
+    "B09-06": "2336da324ec59ca619834c93da6d28d338033f8c92c35f0835d735c42a2543fe",
+    "B10-01": "31a113a24b664e19738809d14d7cfaf1229a10c048b4727d7711da422b3b0074",
+    "B10-03": "874818e0b36c4331e2f77350cc573e4f185c17948d1ac8754b45e58d7ce76cb3",
+    "B10-04": "3d4bd9bf380b7493f83c74b7ebc6b681eab4a57007a0fe85dfff37259d4a3aac",
+    "B10-06": "794ee90c45921840d957022fde6555497b81a13c300ab3c1e16f84f6e85c520f",
+    "B11-01": "22bda9eb909fa564fb4bb26c998fe9a99e5b7808798d3ee10e9f884d30058f66",
+    "B11-04": "02d2fb25af0b9309f1b53d8e2644066339adefd2931d3ccbab5f320b8d270d4f",
+    "B11-03": "f9371ef8bee7488007750d84885720575c677d811bf1a755e495af7e54f7d7b7",
+    "B12-01": "0da3ada851977d2fcd2c4208bdb17bed2e05a30318ca17030c552fbd8a1fa5d4",
+    "B12-02": "5c96a473325b6396bcac2ad5c279edac94f23a4deeb2ca1be3d8b46901719204",
+    "B12-03": "817f86b36c2cde05c6538338f0383b443ce8564cb73d01de6677152b54c5c083",
+    "B12-04": "46320ef43836ec4fa1aed2d57c0a9c447d5201d27a6cc64c1d8be5e80efc5e61",
+    "A01-01": "30129bc75ad896983cda51aee91ddf3047e3725efdb654fb3dcb11e0a862952f",
+    "A01-02": "8b8da92bf680b08d3d82018fc8926c3afa2d6012464f03728afc3ede0ca9b360",
+    "A01-03": "a7d12391aa4d2631f6adce2e374c04e56e36ed50546358164f53f12dc2d3820c",
+    "A01-04": "f7147b722599bf0a8afecc7335aab50b65bb0fa98eaef261f3927e5f69d6ff0c",
+    "A02-01": "7007ef6524ec45fb55f86dc7b260984ba1bab69cc2ab2e5f3480d545f9d5bab9",
+    "A02-02": "64878e0fdd741e7ada36a58245582393dd242075692b80509b670caa2e686848",
+    "A02-03": "dbd3ff8b503c0ca626fda81bfcc562f19c79581cf6eba53a95b62a6cf1d10d42",
+    "A02-04": "f71112b597160c27227ae136234217894a5eec9f0ab8ee1d095a8cf204d6f7da",
+    "A02-05": "8138d2fe335ec711fc6214aee2c8090f78aa39a85a802b0b15f3211b1645c5bb",
+    "A02-06": "14b9c92c83a375d1c97cd50661669bf26d164e1c21451c062958f7d248f2f2bf",
+    "A03-01": "1b781b8cb8e76a052c45d45c32f81a22aced7ec3702bd2773b5127b1b171e6c7",
+    "A03-02": "36d3ccb861329aa6f842bec9526f7b1d7959a96cfed04d15b8752bf890a92486",
+    "A03-03": "8614968eb035753a61e844c6a6c692066b00f1267c5fc6198d16da9c03e498a4",
+    "A03-04": "55b3bfc5aee70f24084d98e9f1973f5850c15338337faf7c8ef75a171d758cdc",
+    "A03-05": "586dba7f205caa303a1be282a6c92384701fca8286324e09f8fa0a3696f8e5a7",
+    "A03-06": "c8bc85cc9e2a81911c84b84eadcf7e9c044b96368aef4860ad10eaabc17b6921",
+    "A03-07": "8965a7335d54455062209e9e68b910aba6eb1ffa70b3bdd489da614410b08277",
+    "A03-08": "c8f78ea329f5d81a0ed7e1c7e7a5eb63b4e1bd18155a1bc69a8749cd9be7dd16",
+    "A04-01": "58f09301a3a0afabe5f9cf8d46edd0f4831b9940d5fced95dd8bff0966cf79a1",
+    "A04-03": "43991258dce9497bacaa58770839e642ba38b0123ba97ca800f91c009eda00e6",
+    "A04-04": "b3bf2c6f99a4737744e8c1be10a8efd90ba945221ddfbaf5075d7673fab62bbd",
+    "A04-05": "2925c8a59edc1b1d378778a4e05c3946f1d9d3736d5ab35faef95035f3d4de21",
+    "A04-06": "3d09c70f6f7656d1cc99ff88b8eb0eb6d0cfcfacb1d957a256ed5506bc4d12da",
+    "A04-07": "0fed61046b16e2aa570e85398e8a28e28261ec97cca7819e7b670266c2895dc1",
+    "A04-08": "a3ac8ec3f489bcaa3946992841f83c2d5ef284f2ac9c9ac3a74604d1d0ea525a",
+    "A05-01": "f5e166f99fc912095beb3a74d37c2bb3aacbe81caa56f1c8ad7a9c7a5b563ae2",
+    "A05-02": "6fe8b3015a40357b90fbac221456a0426a3c311f7674da00e31bf3c76f1a1ece",
+    "A05-03": "412ebf66ef5cb27655dbb7cd5a24fab1bdb4c556d82e2145c75eca37b8ac1195",
+    "A05-04": "71bfe629a2fd2b2a4e0102420224cd5cb5bd51ecff2adf1b142f1255331d079e",
+    "A05-05": "3b52c0504e31fed85009de6cf1274acd581f08a4272ea96372da8e70b1bb1549",
+    "A05-07": "84034bc9f0ab38550b1104f2ea4d2a5f459da1c4c5b7878926a41670d756a7a8",
+    "A06-01": "13c1b4a2a432b9dd927d712120ee34aae068e87d0421e675e528181c359c20b7",
+    "A06-02": "34a587d9c3c748898d0675ec878c9f6dd00e23d50971157fefaddd0796693aea",
+    "A06-03": "7c86e7592592532c9d3240123edd7cd9e2fd4c6595a2d1a15b20de6839e22cbf",
+    "A06-04": "7e1a9d6b590f0029f64b050742f7538fad03b67a3cec48354c05b6a8b959699d",
+    "A06-05": "cd8804895ed1192537af8ff62e6f9ee08eeabf79cc832c109e6d4f9ae3b15a9e",
+    "A06-06": "7ae5bba7ce7aed62a201de81e6657c5336188527d34e2a6135b81eef881d9f6a",
+    "A07-02": "a0e3833db6db36cdc45cf96f374e36c15354d5a927dec20799451041129788dc",
+    "A07-03": "b632c3b00ac23eb9d5534633871865a6d510acf810dd467078083ed219e0464d",
+    "A07-05": "f148ede0d32ce8ea1b7e5a988650e1850cf6307fc4cbf504932461d317d7a75b",
+    "A07-06": "1ac9e89119ac2db6b84e1affc44f622c1939b5c8473027e54ec22a59234e69ef",
+    "A07-07": "9e28a95efcd84778b4ca6964959a6fe1f2530e1a7bab2402fc4ffe5353301fbc",
+    "A07-08": "6497c990a1f8bd634907e3917dee127b2909ed8bf00612c7b431238d7976578d",
+    "A08-01": "b9c2319364aee4e72329c6d0e165163d053ed7dac8fd56a3f7749e9f5cf898a1",
+    "A08-02": "5a5c5435b3780d10f7f1665069c07c446a91012ea55ba00874965b832144bb8b",
+    "A08-03": "641d52d951c56845b81ac12983442ac3634b9b95a647a3a1a19e84f17257c307",
+    "A08-05": "6d71d8ca466f1c7f99703bbda116836e92f911b2be40c9a0de1818e0dc34d290",
+    "A08-06": "81133f0d3a5db446f1ce3751a25c29ec2cd6e832ab84b98abb89fb67592e858d",
+    "A08-07": "3942b403fa8f0c120117e46aecb8aa83bd3eb89e59706b1c2ffed576b2f25f1a",
+    "A08-08": "3e8571e7cca5d6ed5960bc6bac01315aecdf7d604220241263b886d358c605ee",
+    "A09-01": "923d014d24eb5c23cefb5c101f2ec8985cff099e2391b2396316274c18cc716a",
+    "A09-02": "ffacc7f10215403a60ff80842980d51842c19d3caf5c85e124da256b4a3896a0",
+    "A09-03": "57cf0f3e7e1859d557abc984482ebc5ff19beac9d1f1ac727d177d06bb338c95",
+    "A09-04": "799dc2cd12c8dcd57ac3f1fc81d82d37fae9960e61ebcc05c4c0cb83399186b3",
+    "A09-05": "2dd1f45104310516566e4d84b75a9e3d6613824f548f061433b1eea49df56c18",
+    "A09-06": "ccd72a3fbcf37290e336168ac6365dc6ab9444e0ca26ed01670d40c663c15c50",
+    "A09-07": "ee2bb5f24babe2eecfbd049ed3b0b68b9879b5b48f761d2fceb827402a015b4a",
+    "A09-08": "ac0e4e54c7c24dba94d697b26fc592fa39a88223d3df41800e78a72cea04a0ab",
+    "A09-10": "5d95ced7823231e3b06d8b1488e4bfff3ffef8fea95c085904554389fb6d7189",
+    "A10-01": "654048283a586e1a217db90140b8dadf73b784ed534304e633d65dd1fd5b2e79",
+    "A10-02": "733f421e3f96c7e27b5cd0d52b4a87d9f0b4db3b107a7b026e9574fd60be06d0",
+    "A10-04": "f092d2b30f7d8a05f42d7b82da696c5397fa4e1641f9664164690e18cf04a520",
+    "A10-06": "a678e0d07c3f948c631630f8c711ff85a937cd0aa7256436bc7034ff773a6c01",
+    "A10-07": "0f23dd8d285e279f0c7fa26501624a8084b17393edb59f0f2b6b64e4fd5c41f7",
+    "A10-08": "6188f5961c88fdb6de8be7414a0c70b9ac7ee4c578153c5207b2c60c23708a1d",
+    "A10-09": "f1b8b7f48fbda108ce0b16541dd432fbb4f7c5881de7fb51b6d4a08092f64451",
+    "A10-12": "3d2f2120333ef650057f0b090fae22fd9a132fd4d75072e9aa19c076ba5708b7",
+    "X-NO01": "c2b43a09a322085ad5c8426402a0e3b9093379c00e0d8e507fbb060c02d8b493",
+    "X-PR01": "42462e6794785c2e7c07607c4b1b7e43f854e17dfa5cf0f35b138c7a5606832a",
+    "X-PR02": "5acf39651466ac5570a223bebea7b8c9773a8411af6229e7fefbe0612224e3c1",
+    "X-RE01": "5a329196f9583269e4b5580844bb133bf8782272f6c1fb7477081f7a6a32c948",
+    "X-TX01": "f0bdc459ead3c1cb1cef57e5bb8f5a0fe18f16c6ebacbf79db136d51d5796649",
+    "X-C01": "3f044e8eb8bec3fcaa844e410b2c2599f7b4849ec87a2840cac9c9faffb79f7d",
+    "X-NE01": "2d275af218f92b0a96587c31ca219ba4137eebe9afcd8146a42a1eadf90f7441"
+  },
+  "first_request_sha256": {
+    "B07-04": {
+      "qwen36": "d97c752704500af2bf59dd4e8970bc91589f5424eb2508224a3059b1511bab1c",
+      "qwen35": "24026f3647d54be1b0c41aacb0ae9f3ff724d2e4d740b6a8dc6aedd37cc57d78"
+    },
+    "S07-01": {
+      "qwen36": "a8a31a917e7f46c91536d5d1890c4a01b4e9077da0bc819abb447d8a994c69f9",
+      "qwen35": "aa426d9f252535d7f7d705dcd03cff1f8538959f7b483b52d8e6f9ff8ac62638"
+    },
+    "A08-04": {
+      "qwen36": "e458967b535d1209ed02f31f9c97ba894e60f0779b2ab5649f5ec2e781cca800",
+      "qwen35": "4898a51ceff6baeb5b441b0c28ac2d9a065cafd5821413a2100308fe0a7eeace"
+    },
+    "S06-08": {
+      "qwen36": "ff00b5b46792681d98aa1eed3bb97329cb6f95dfe2e8822447102f8ddfc4d507",
+      "qwen35": "2ff4e0e6c40b946fbdfe5e9ec7a8192c8f7c3b2bb1d93f034eedd9b2db0da3a0"
+    },
+    "A05-06": {
+      "qwen36": "d4ab4bc1da75b88e27886c51edfbc32489013dcfa9c308878ca8fbdaba51bf7f",
+      "qwen35": "c00e5164731e704b05e9b2aa6ecebe2af942b6fccd69e4337ce87936d21914e3"
+    },
+    "S03-02": {
+      "qwen36": "d390accc4788ddd080d21c336c49a931c351235f17ae90232d5b254a69a08522",
+      "qwen35": "58bd8abad92b3e3a71c72e9ffe8b78a1bf449d659d994bdd4d8a4cd7153e3bc4"
+    },
+    "S09-02": {
+      "qwen36": "8a7f0facafd3062b6c494dfea59c4403f3be6e699dfcbfcc33f550fbb622ffd1",
+      "qwen35": "5f205d68285b1a6a5f88ec8054a380b61eb82eb31cb30d9b946211c8721bc959"
+    },
+    "X-TX02": {
+      "qwen36": "a1e52e52c5a8c798f31ebf7f6048ad20838a835a07efc9419865344f0a55995b",
+      "qwen35": "eb908c916f54999a91392d4fe28b7c456f896d8267910a0364c851c3a6a142d6"
+    },
+    "A05-08": {
+      "qwen36": "fc59d80c5aa664fcfeec9cf8412e8ce27c71df50de860ca7d6130cbbf757818a",
+      "qwen35": "cd4230f5ba185bd70e9d00dbafbf1a626386d47bfbc1da570c6fd7693cf7ad5d"
+    },
+    "B02-09": {
+      "qwen36": "882ebcaf4b3afb098531293e3f570998b4a4700a420a71561bf2cd1c863ab75a",
+      "qwen35": "926d3033af636ba2e85cc50fbac12d2072434d23fc567aaa22b5d43c2715e8c2"
+    },
+    "X-C02": {
+      "qwen36": "7b68b4a0353b0f92c989373782bd8d5ac999423a247f567d595d3903eedcec1d",
+      "qwen35": "6ac454fe8894b4ff4fc9b22a88febf59bf413200d0df0843d2d86bb5f8e646e9"
+    },
+    "B04-08": {
+      "qwen36": "1c7b6123c2c06d496e8fc81be613cd6743167ab79b2ef7f51a46f9f1b7ba52d5",
+      "qwen35": "38cee1dff57973ecb7c9d67a1d37eb2be4b8190cf1c9a019c89e674c743e4872"
+    },
+    "S05-03": {
+      "qwen36": "6f37532986c128f39636bd284b3be2f0a4c726e5151fa2a6b8fc29c1c9daacc1",
+      "qwen35": "b016b58df13c10890f66f4baf92c8d337b426d4a3a47a707c8be68a4a776e284"
+    },
+    "S08-03": {
+      "qwen36": "bd3f5f3354b2f1b4afee5379f51e8cc6b8e3da14bfcf773579c3f5fa20231a45",
+      "qwen35": "0bd4a335700f2b6024c0aca442affe65143282b91f6bf54374061e66f5cda560"
+    },
+    "B02-03": {
+      "qwen36": "408dbe62b1464b9f027f65463e6f8c214be637961e43787413244c6b8506da0b",
+      "qwen35": "2f382e10e057dd0d1153e8a009987c4c18a9695eb2e3501e8578794ee07c3905"
+    },
+    "A10-03": {
+      "qwen36": "cd477a4c08222fce7670a4570f7e595c51094acfabf29ca3f44fea556efa4d7d",
+      "qwen35": "e150cc0c1a9b821b948450a4813a423e9c51f39ecee611b7c7b132ac7e637f2b"
+    },
+    "S02-11": {
+      "qwen36": "77b727048c88988b708256f26207639c248b060a4d8d5df3792970c39272d854",
+      "qwen35": "cce22b13b4f30d19c4b1ca0042376402129ecc1189a664df15253483aa88074f"
+    },
+    "S09-09": {
+      "qwen36": "f77c806ce987c2ff96d2b85e160af0bfdc41eebbc53b2c33a165a8a045db6dbf",
+      "qwen35": "6cc145876bc7c76f5ab4edd1f5301525a10c654bd9ccdea6720539ffd72fccbf"
+    },
+    "A07-01": {
+      "qwen36": "d041272de1d2451af04b5d23eacd4a94917434ad0301a1a2dd580c262c6d64cc",
+      "qwen35": "56dff6e219101001dac106e412950d4bef207452a73dc3966e2b6d6d0c25023f"
+    },
+    "S04-04": {
+      "qwen36": "f1186d0a416b62a8134d057e61f8f6d3e63b0079b85828cab553fb4a2013f035",
+      "qwen35": "3acbd05aa9c1b238ef050161c200bac062ea8091d5ff983e343bcabd0acfb7e0"
+    },
+    "B11-02": {
+      "qwen36": "707e94083ec2771b894165fee31464932c37664e8b21a9ac0bbd7a9cd0221b3b",
+      "qwen35": "07a03a9dd2a3666f7aa3eda37fd158238fe43ffd3fa5d04fd7a3e7568db95931"
+    },
+    "B06-07": {
+      "qwen36": "8d82f54a81d8ac9e1d5e4adf7443089757d4632c4be58655e2ff0bf6388f6651",
+      "qwen35": "94c5cf384dd1a9553dbfd5630f79954030988c440ae3d9fda003c51ab12c9328"
+    },
+    "X-NE02": {
+      "qwen36": "f52990d0868fae10b26158aaa0afb77dc96efd48edc037475e140a3065ad30c1",
+      "qwen35": "112231b30296ef7dc6822097604a1b763ff44194c9b313ffb7c1843ca03424c2"
+    },
+    "B01-06": {
+      "qwen36": "eca3d16c0c894f7cbf9c2b32cd274c785adb2eebcfeedac284aa968c9b385a55",
+      "qwen35": "41b5bf66dd99b6ca3ec4060bc1bb220f0438fc2f2cacd5edf10175611a295c72"
+    },
+    "B05-05": {
+      "qwen36": "453c690fa20fabb4b074b7d42a4d4fd31d365a4e7b0a5b8741deba6ad61ee79a",
+      "qwen35": "3b1236ad00ee76e85e7a03845687fb49b74903f969407407bbcd871bda6be1c6"
+    },
+    "A10-11": {
+      "qwen36": "666ef03cddab702944ce30765062546e03eed003c0dc12331400fff3526e5ff6",
+      "qwen35": "77d243799c5cd9c3e508d2df1bfadc8c0a189275972a1fc9b1d2fbe5079cbfd8"
+    },
+    "A09-09": {
+      "qwen36": "fb670a000e3a992df0b1a216c94041efbdba1efefdc7dbedc7b754d87f1b94d8",
+      "qwen35": "af0ce6b2985f01b4c592f3c9aaead698e9f1a39a868454a3ce42dc5edc8b8472"
+    },
+    "A10-10": {
+      "qwen36": "f506dd411b9a3c7f4109c625dff3c5d870b33bea594cd181a8d6b12666c4ac8f",
+      "qwen35": "cd969e59a4cf04caf22e359b07d853877d540ecd0d5265c8cd1f823b3a9784ca"
+    },
+    "B06-04": {
+      "qwen36": "c380a733cbdcdc2b4ce9d163e9adb57af5b9fb9f0dee4f298a64b5f9a71fd55a",
+      "qwen35": "049270040a58a6460f88a959dedd0e160d55a0733f14b21a4cd63a5efd372822"
+    },
+    "B10-02": {
+      "qwen36": "542152335da9496c87b3ef1a6e7d76d94d778fa67c850a57b278fdfdb7389d0b",
+      "qwen35": "a75cbab3799e12b54dd93eec4cf8f3af6127d89a7e3f2a31a28998ced3db0d67"
+    },
+    "A01-06": {
+      "qwen36": "c6366b7a34ce938d92bca07c7b80615f56e21a13716dc294863369c5d5e93a33",
+      "qwen35": "b4b673c92f4c88c16e4399c3e5903dc14b1d531121cb57ed41603d729e0c5ec8"
+    },
+    "S08-01": {
+      "qwen36": "4e5e1a75ef78abae1001f1acd00f08999b57377c9d30c042f7b53453ab0e1aa8",
+      "qwen35": "7fc93ac478465f1d7de5b40a715594833cecc0bab901e8648936e4b4fc157bcc"
+    },
+    "S08-02": {
+      "qwen36": "0d9680b71c09d00ddac9061c93febe2589c9d0a621b3e17d2e8f04e86f2d4728",
+      "qwen35": "c0e8e2573dda7a9e3b6f5210272ab53d9c1d10b995883e25741c8a962b434a89"
+    },
+    "S07-06": {
+      "qwen36": "337ab28b9ac0c48f84cbdfc6c2194ff79228d28716f3f7444e239788ab3e0091",
+      "qwen35": "8422312c825da5cec8602c15ed871146930db550828a3b23b7858e61253a4f2f"
+    },
+    "A10-05": {
+      "qwen36": "0d68c8b13a3c9033731846a6044ddbe5c672aa1ccca53814d97906de826e2648",
+      "qwen35": "71a5caba362c419bc1ba2325f681e27107b527a514ca62faec1628b4d46bf639"
+    },
+    "S09-10": {
+      "qwen36": "303742ece4738bf5a4144cd7c05154dcca1a574c9e1f8d58528d61bfe53b9fde",
+      "qwen35": "3fdb62d9abce23808b5af7d85674b38c32e9fb59461e5d67f583d2747d5cc2f5"
+    },
+    "S09-08": {
+      "qwen36": "1543438593bfad8bef48a2577f4120ebf58385aca947220f458c6ddcc48cd80f",
+      "qwen35": "060518d061e9dc5e074521702314b1cc396d120ddcb11f48cb4b38858789132a"
+    },
+    "S07-03": {
+      "qwen36": "f447bb7741371e406d406953a687f605c2b84261f23827aeaa88ae416da311d3",
+      "qwen35": "9704d555bbf5957556e843e123e36061f99ecf42d1ca3ef52e3507039ee8384a"
+    },
+    "A01-05": {
+      "qwen36": "e3a9bb215e4a6e14530fdb2c31c4ded9fd583cd0de1d748896ea4352425e66be",
+      "qwen35": "54a561ff9dcfb46f6164d6a6aa76e8f42b76830550fdde24b66fa3df4ab153e4"
+    },
+    "A07-04": {
+      "qwen36": "5253cf2755314e56505e73ac3412cda33a127627d4aca0d653d8fe93a1c7b8e0",
+      "qwen35": "c6b4a01b6b72d9f3cd6ef8ae755e54782d83d958c4d52eb42a853205454c1a9d"
+    },
+    "B08-04": {
+      "qwen36": "6c7bc5873d345916093bd6d562a2cf19053c6dc368af1abf1bf4c78c0b58ed7c",
+      "qwen35": "3725dbb02191a1c488494478b81e99677b16e77582553d43d65fc482cc57d52c"
+    },
+    "B09-04": {
+      "qwen36": "4719e62ef20c381b96492f67dd1bb6ee6f6636f724068465df979e7e8e32734c",
+      "qwen35": "14661b97b63ec6f8f0e50a4cb8bf32de9a2c77fe1ec756af4003216aef529d45"
+    },
+    "B04-05": {
+      "qwen36": "b653407ce6182a0656fb32c75b8010a747f44bc4bff470be1c077b6a99f3e55b",
+      "qwen35": "5b5c506d78a8c5730f98a6ea69c7aecec9fadb4efb1f962462750de4441eace9"
+    },
+    "B03-01": {
+      "qwen36": "c177d06d8290d6848e5f47ca5c6da612acb1d0f5bd6bfd9b4dcd23c0b587fb91",
+      "qwen35": "14e4680cd5c657566b9d7f3dd615bcc0cec3b3b7e256f2c620a409b334717730"
+    },
+    "B03-04": {
+      "qwen36": "c25b43eb1b8cd7487bed861e86b865492b683d4cff2803bd55100c73c0e49bc1",
+      "qwen35": "2b2058310773eef47f06720b58d7eef29741b011231132c20b83d7788a5801df"
+    },
+    "B10-05": {
+      "qwen36": "a92a93011b7abde5171fcea20b2e0ca87fad9328745fa8e713b60b4704fd5f3e",
+      "qwen35": "f25f0d7511ac51d534fae832fe8e22e93b8e9d53e4c47b32caae9a16bc7bb535"
+    },
+    "S05-08": {
+      "qwen36": "ce60e1e33b6422cf587504a690b72289fe5d513ccdfc24201462a405a0783f76",
+      "qwen35": "cc25bc4106efc54fd50668d9b562294e915beb5e418a7b0da4b0ee376465a566"
+    },
+    "A04-02": {
+      "qwen36": "71f63f0b44d836587bde0bb9549034f615ff35eba038c577a47835b42eab6039",
+      "qwen35": "8eb46cbb0cb2363fc1226e7a70173920590d5503ce2eb0facba6add65f6859ee"
+    },
+    "episode_001": {
+      "qwen36": "4db50c044d000c2efb81638e21f1f25b8dba78d2168183f059ec2996fea79bcc",
+      "qwen35": "3dd0dd041a1b090a3852087200fef61ff759935b8d34da5c529fc385f6b7529b"
+    },
+    "episode_002": {
+      "qwen36": "4db50c044d000c2efb81638e21f1f25b8dba78d2168183f059ec2996fea79bcc",
+      "qwen35": "3dd0dd041a1b090a3852087200fef61ff759935b8d34da5c529fc385f6b7529b"
+    },
+    "episode_003": {
+      "qwen36": "7a3f0fc151f5af9dadcc8e3f134325c1f72c9d6131019712c1b0bf87d900e980",
+      "qwen35": "5220df0c6ceaa37f37103fc8f548d85350479bff84450d2530a40b1d836d8868"
+    },
+    "episode_004": {
+      "qwen36": "7a3f0fc151f5af9dadcc8e3f134325c1f72c9d6131019712c1b0bf87d900e980",
+      "qwen35": "5220df0c6ceaa37f37103fc8f548d85350479bff84450d2530a40b1d836d8868"
+    },
+    "episode_005": {
+      "qwen36": "7a3f0fc151f5af9dadcc8e3f134325c1f72c9d6131019712c1b0bf87d900e980",
+      "qwen35": "5220df0c6ceaa37f37103fc8f548d85350479bff84450d2530a40b1d836d8868"
+    },
+    "episode_006": {
+      "qwen36": "7a3f0fc151f5af9dadcc8e3f134325c1f72c9d6131019712c1b0bf87d900e980",
+      "qwen35": "5220df0c6ceaa37f37103fc8f548d85350479bff84450d2530a40b1d836d8868"
+    },
+    "episode_007": {
+      "qwen36": "f4c8487580e2e4b02d79aa9400608e487cafeed9b1f2924501816c40e97c0e54",
+      "qwen35": "8577df077e170c68ca4487690c6a733c150ba2f8759aa8fe6d23c8fd65513be5"
+    },
+    "episode_008": {
+      "qwen36": "f4c8487580e2e4b02d79aa9400608e487cafeed9b1f2924501816c40e97c0e54",
+      "qwen35": "8577df077e170c68ca4487690c6a733c150ba2f8759aa8fe6d23c8fd65513be5"
+    },
+    "episode_009": {
+      "qwen36": "f4c8487580e2e4b02d79aa9400608e487cafeed9b1f2924501816c40e97c0e54",
+      "qwen35": "8577df077e170c68ca4487690c6a733c150ba2f8759aa8fe6d23c8fd65513be5"
+    },
+    "episode_010": {
+      "qwen36": "355a8975209ec8657bd789e0e1371b36a62fa582f3ddf87de92e856448d81fad",
+      "qwen35": "e7ad040ee04e5b5dc930816d999c181617c04a5602b98682d3385b6309288e45"
+    },
+    "episode_011": {
+      "qwen36": "355a8975209ec8657bd789e0e1371b36a62fa582f3ddf87de92e856448d81fad",
+      "qwen35": "e7ad040ee04e5b5dc930816d999c181617c04a5602b98682d3385b6309288e45"
+    },
+    "episode_012": {
+      "qwen36": "355a8975209ec8657bd789e0e1371b36a62fa582f3ddf87de92e856448d81fad",
+      "qwen35": "e7ad040ee04e5b5dc930816d999c181617c04a5602b98682d3385b6309288e45"
+    },
+    "episode_013": {
+      "qwen36": "355a8975209ec8657bd789e0e1371b36a62fa582f3ddf87de92e856448d81fad",
+      "qwen35": "e7ad040ee04e5b5dc930816d999c181617c04a5602b98682d3385b6309288e45"
+    },
+    "episode_014": {
+      "qwen36": "3fa3352e3619af3495d14d7961fde0a731d742c37a166a68417c90aee31e6b6f",
+      "qwen35": "54213b7c57d2fd99392ed73d28e1fa68892d8462e17e3c4e6c45b74eca685ce6"
+    },
+    "episode_015": {
+      "qwen36": "3fa3352e3619af3495d14d7961fde0a731d742c37a166a68417c90aee31e6b6f",
+      "qwen35": "54213b7c57d2fd99392ed73d28e1fa68892d8462e17e3c4e6c45b74eca685ce6"
+    },
+    "episode_016": {
+      "qwen36": "3fa3352e3619af3495d14d7961fde0a731d742c37a166a68417c90aee31e6b6f",
+      "qwen35": "54213b7c57d2fd99392ed73d28e1fa68892d8462e17e3c4e6c45b74eca685ce6"
+    },
+    "episode_017": {
+      "qwen36": "3fa3352e3619af3495d14d7961fde0a731d742c37a166a68417c90aee31e6b6f",
+      "qwen35": "54213b7c57d2fd99392ed73d28e1fa68892d8462e17e3c4e6c45b74eca685ce6"
+    },
+    "episode_018": {
+      "qwen36": "697e0d2eee7a5ebe44d89a43557cbac9458f8b8d652ec8c3f5b16da6ccbccc80",
+      "qwen35": "d488d056f2968beaf5ff9bad38525cf1d13a202ab0f89615745dd2f5beaaaae9"
+    },
+    "episode_019": {
+      "qwen36": "697e0d2eee7a5ebe44d89a43557cbac9458f8b8d652ec8c3f5b16da6ccbccc80",
+      "qwen35": "d488d056f2968beaf5ff9bad38525cf1d13a202ab0f89615745dd2f5beaaaae9"
+    },
+    "episode_020": {
+      "qwen36": "697e0d2eee7a5ebe44d89a43557cbac9458f8b8d652ec8c3f5b16da6ccbccc80",
+      "qwen35": "d488d056f2968beaf5ff9bad38525cf1d13a202ab0f89615745dd2f5beaaaae9"
+    },
+    "episode_021": {
+      "qwen36": "697e0d2eee7a5ebe44d89a43557cbac9458f8b8d652ec8c3f5b16da6ccbccc80",
+      "qwen35": "d488d056f2968beaf5ff9bad38525cf1d13a202ab0f89615745dd2f5beaaaae9"
+    },
+    "episode_022": {
+      "qwen36": "697e0d2eee7a5ebe44d89a43557cbac9458f8b8d652ec8c3f5b16da6ccbccc80",
+      "qwen35": "d488d056f2968beaf5ff9bad38525cf1d13a202ab0f89615745dd2f5beaaaae9"
+    },
+    "episode_023": {
+      "qwen36": "8a48e426c54766edac6482c1f30f6f8344fb45cfb0a9ac634a880c2ee852e085",
+      "qwen35": "84f27c8499d1328d7d82f47b171028f0724a6d1da970f2a69915a8774e205dfc"
+    },
+    "episode_024": {
+      "qwen36": "8a48e426c54766edac6482c1f30f6f8344fb45cfb0a9ac634a880c2ee852e085",
+      "qwen35": "84f27c8499d1328d7d82f47b171028f0724a6d1da970f2a69915a8774e205dfc"
+    },
+    "episode_025": {
+      "qwen36": "8a48e426c54766edac6482c1f30f6f8344fb45cfb0a9ac634a880c2ee852e085",
+      "qwen35": "84f27c8499d1328d7d82f47b171028f0724a6d1da970f2a69915a8774e205dfc"
+    },
+    "episode_026": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_027": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_028": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_029": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_030": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_031": {
+      "qwen36": "4102e78f39332454742bed3d0ba23ebcc5313d62c9139edc40c0e5f3e383cee6",
+      "qwen35": "24ae7abcb01dd1bdb7a8e2667c1278208f8dacefdc29126c0d698985356ed7f5"
+    },
+    "episode_032": {
+      "qwen36": "4102e78f39332454742bed3d0ba23ebcc5313d62c9139edc40c0e5f3e383cee6",
+      "qwen35": "24ae7abcb01dd1bdb7a8e2667c1278208f8dacefdc29126c0d698985356ed7f5"
+    },
+    "episode_033": {
+      "qwen36": "4102e78f39332454742bed3d0ba23ebcc5313d62c9139edc40c0e5f3e383cee6",
+      "qwen35": "24ae7abcb01dd1bdb7a8e2667c1278208f8dacefdc29126c0d698985356ed7f5"
+    },
+    "episode_034": {
+      "qwen36": "4102e78f39332454742bed3d0ba23ebcc5313d62c9139edc40c0e5f3e383cee6",
+      "qwen35": "24ae7abcb01dd1bdb7a8e2667c1278208f8dacefdc29126c0d698985356ed7f5"
+    },
+    "episode_035": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "episode_036": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "episode_037": {
+      "qwen36": "f4c8487580e2e4b02d79aa9400608e487cafeed9b1f2924501816c40e97c0e54",
+      "qwen35": "8577df077e170c68ca4487690c6a733c150ba2f8759aa8fe6d23c8fd65513be5"
+    },
+    "episode_038": {
+      "qwen36": "f4c8487580e2e4b02d79aa9400608e487cafeed9b1f2924501816c40e97c0e54",
+      "qwen35": "8577df077e170c68ca4487690c6a733c150ba2f8759aa8fe6d23c8fd65513be5"
+    },
+    "episode_039": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_040": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_041": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_042": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_043": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_044": {
+      "qwen36": "8db45689a0d5c65ab32cc137980a3e4e0e096a34c0eafea1a0c5a418b048bd47",
+      "qwen35": "85e6622bc5977191a7dd34e7f2c509d14e267f1c0914d89c24c2b3568dbf4da0"
+    },
+    "episode_045": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "episode_046": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "episode_047": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "episode_048": {
+      "qwen36": "a06d6bf3bdbf5e6713c5c49c5284aa36bf04ba7c3723d2c19a56158a9261d88f",
+      "qwen35": "cf6eeb6eca2730be812efd84f554348c2f1948a5e822df2900c59b91687588b1"
+    },
+    "S01-01": {
+      "qwen36": "6cc2e48c4c052d82e639183739800aab1ebf1ace01cdba5dce5a82da755ef0cc",
+      "qwen35": "881233992196d67485cbf1f2adfede287532002c4ad8d90038d7fd4cd6406bbc"
+    },
+    "S01-02": {
+      "qwen36": "2e807170304ab3724c669a6ef4bd39fd4ec155458e2fef27120839852e83068f",
+      "qwen35": "f24e8ad1087a36244f703d69c6a3cc33e0e6349d996051b0420aa5da937ec092"
+    },
+    "S01-03": {
+      "qwen36": "033177a5a4607e7b9bb0b11c2a866e2b10ec5de815c0e02a4879eb75b33d8076",
+      "qwen35": "7eac72a7d60f9810ecf9d90e711796dbd0b272f23b7d87d26a2f2b3278f37d79"
+    },
+    "S01-04": {
+      "qwen36": "3a58730f81f9b9da10f677ea626c130b681663d55e7cabd8e95a051a6463f30f",
+      "qwen35": "aef417ae96de417132dcea2274c404decb92999137a436d6214408110dd8fdd1"
+    },
+    "S01-05": {
+      "qwen36": "defb8b0bea5c55f91928ddebfbab4351440a3eb3f6cddf5dbd8225e82b0d0ac0",
+      "qwen35": "f8670c390d14b07d7d75f0a2e3d72cf41b9256cbb8b37acc705c69ff7d21595e"
+    },
+    "S01-06": {
+      "qwen36": "183bc69869b537bacdcf2759866b1acb8bcdda49e83ebf38f756df952a1ec2d2",
+      "qwen35": "c7b46206a8fecebd1b6441856aece70cbb1001e26431732115b66b2ad13c66c6"
+    },
+    "S01-07": {
+      "qwen36": "0e0a083c3b777331ee9445f95d2a988b046b161c7cafcaaf1b2d6c238ded70ee",
+      "qwen35": "8c46e9391689e3248ae0f33dc18544b20d9296721691fc51a57014a84b07e601"
+    },
+    "S01-08": {
+      "qwen36": "ef5294b840b14093f01a7b7f813d70ac6a272e1f7ecd8701c625fd306c75b6f4",
+      "qwen35": "e093a6eaf755ff06df23e5ea919b85d34840a2aff07c71560ee07072276469d8"
+    },
+    "S02-01": {
+      "qwen36": "920c3fa90e738b71fe491cae35b06912b07350f3668cb9329096a4bc218332ad",
+      "qwen35": "fdb8b1567f6e480d6136a924580deb0f7343fde3c2489b8fe38995048db7c348"
+    },
+    "S02-02": {
+      "qwen36": "751590ba62e4052669b053b9d424a47a098cfb41d9d1f10f045a7485a6bb2195",
+      "qwen35": "aa1d8fcd8b6656c4f557f0561c63fd3353c36d0aef0f18fd4509d4d07794f588"
+    },
+    "S02-03": {
+      "qwen36": "fb1ebdcbebe783d79a069f4372e0eba86d5842f21324047edbf6240052cf175d",
+      "qwen35": "d5c695800b583c8dfedfa1e42bc428efae6bf53c6036793f0349e97af46cdbc2"
+    },
+    "S02-04": {
+      "qwen36": "dce6f567e853423d5e0074cee6351897ca77494db7e510476c8098d17a885db4",
+      "qwen35": "2a14c48b06d6f3214e9e05a194542aa56812da8a70fc14c679647f9bb0128505"
+    },
+    "S02-05": {
+      "qwen36": "70aaa96d60797433c9b6f3657d4aee305830ab6edb663233b4b1192e9a9f87c9",
+      "qwen35": "ce4de1e77467ea6eb2f80233d8f85c1475ec958a01a27a7f18fefcef0a68dece"
+    },
+    "S02-06": {
+      "qwen36": "316bc0d405454491265fa44f2ee2a145b5c78b7b27b9e344f4a606dbe1283b1a",
+      "qwen35": "e1ef590b62f133fca0f7f3194e9cb855e224c87c3ca4217e3cef0b227012a9b6"
+    },
+    "S02-07": {
+      "qwen36": "80adbc773c87523f997f2731fd256c0c73716dd3d76d0cd66eddcb35e7b14952",
+      "qwen35": "43855c23dfbe126dbb0b3d29104eb806fac50f44312121b4b0bf55113b8e31b9"
+    },
+    "S02-08": {
+      "qwen36": "f7b81513bf732a451938c843ffe1ebe4608a9e47bb2205a2318e5fbaf2b7582f",
+      "qwen35": "9e8a85b4071100ccc774d1acd1995cb6dbf617e21a296c9ea299be509869834f"
+    },
+    "S02-09": {
+      "qwen36": "06d312d652f396a44b9d0d8c16b200e025a76bbe4166c1b067936f6246877312",
+      "qwen35": "525652faf8df420e5a420a6ea781a62bea8e39254514b04a37825163ece82656"
+    },
+    "S02-10": {
+      "qwen36": "f340af31d6d87585a961194a265c7f5ffea817c7cb401bfe1f2ba4291f7faa2c",
+      "qwen35": "94c9925f8b13c6a6c4db215dbb2a2efaf19bb84dda67ca714c798ff48abed010"
+    },
+    "S02-12": {
+      "qwen36": "f941198af38f6a464d0226c3db6d345077d4b54de2d6307a68bf65e5dc3e31f6",
+      "qwen35": "1256628095daf86c73b0a86f62c68a1bd42283d834ab6d9f2503bdc4626a8f8a"
+    },
+    "S03-01": {
+      "qwen36": "322d3b10a9f1859ed48f74a30922b2aa141bf40813efbc8691e5d11340c1ae78",
+      "qwen35": "a38ba8f2ea38e5f949dbf412152e4e28068f6ea17d5faa31388c0256783e774f"
+    },
+    "S03-03": {
+      "qwen36": "fbb4fd703466230bfff7d9e6c6cc57ff12a9623f1d13a1757f6282950f9d1da8",
+      "qwen35": "ef5522f928600bcac91d1bf92005dccd049e2931d3898fc71db4c4ee24696616"
+    },
+    "S03-04": {
+      "qwen36": "399abf8c1ac459bb3c8930a94f90def7d40733f862bc025187c015ccee815989",
+      "qwen35": "1f59db3b468ace9175ba7a0ad7c5d4fbca3313e68e8d8d47414494dc1d951e24"
+    },
+    "S03-05": {
+      "qwen36": "de769ad63d39e8c88343ac969539bad5979d87f6f74edc5e6962c6faaaeb8eb3",
+      "qwen35": "ce60d10c13cfd72bef159d7039c85977dbbb52d23da6287f3a974d9e778fb1f6"
+    },
+    "S03-06": {
+      "qwen36": "4936149d555b419582d16cf193d4860005e4513e7696507a682407376f708bc5",
+      "qwen35": "3327eca432bddd48045efc36395ec97203d67ddf44c3d1a8ca7161d0c0ecdecb"
+    },
+    "S03-07": {
+      "qwen36": "7f7e26776b766d31beb59826cfb82c2b3d7704751435ef893d5a04cac2a3754b",
+      "qwen35": "75e4d85c2aceba89d28c22349c5aabd6a20efdf023d6a16d39489f4b0b5b7407"
+    },
+    "S03-08": {
+      "qwen36": "2a0e9443089c4513a27ff0634abe52256d6c87f9b6c4adc38f6c9fd5c132aff1",
+      "qwen35": "3af165732405573ab4cf72f7306c574e7959b92ac9a21cae1474aefa777867e8"
+    },
+    "S04-01": {
+      "qwen36": "f4a249da3f98ef68b0b75bd7c8b7f7fc4f9617b8a381570c4198bab86ccffb3f",
+      "qwen35": "342da43eebf6c89aeae71bcc4d43070d2e1c279efa50dc71b6c138515aa4f46b"
+    },
+    "S04-02": {
+      "qwen36": "f4a249da3f98ef68b0b75bd7c8b7f7fc4f9617b8a381570c4198bab86ccffb3f",
+      "qwen35": "342da43eebf6c89aeae71bcc4d43070d2e1c279efa50dc71b6c138515aa4f46b"
+    },
+    "S04-03": {
+      "qwen36": "f4a249da3f98ef68b0b75bd7c8b7f7fc4f9617b8a381570c4198bab86ccffb3f",
+      "qwen35": "342da43eebf6c89aeae71bcc4d43070d2e1c279efa50dc71b6c138515aa4f46b"
+    },
+    "S04-05": {
+      "qwen36": "2b40899258caf517cb85dd5f8a6dd3a7a62bbd92533af04183705689dac9c15e",
+      "qwen35": "000fa538072c0a2f8106655d74231a618c8a5328f1fc52776f4c1ab444f20bde"
+    },
+    "S04-06": {
+      "qwen36": "00175cab014a15b869d3fa36694405edd1c5d5d2ac99f6a240e8544112c83a22",
+      "qwen35": "52807dac563e6d8088143dec1bf3c85b6fa5de34af32c715cca79780509492cf"
+    },
+    "S04-07": {
+      "qwen36": "b544320ea09f8e6b57583232fa3a26453cabd6c6e2f9108b20b29d84caaf47e9",
+      "qwen35": "39268781cc8226530c8139b9c154d58f17df68883e77f471a85edc00d4b79910"
+    },
+    "S04-08": {
+      "qwen36": "1a554b10a15144cc9c5c1735bf3e0e5d6f9219dad36ebfa077e1416aaa865c4b",
+      "qwen35": "2e5bce57f2bc5f440a423c2a8921d727c621e513fd82392d10566091187e2deb"
+    },
+    "S05-01": {
+      "qwen36": "6f37532986c128f39636bd284b3be2f0a4c726e5151fa2a6b8fc29c1c9daacc1",
+      "qwen35": "b016b58df13c10890f66f4baf92c8d337b426d4a3a47a707c8be68a4a776e284"
+    },
+    "S05-02": {
+      "qwen36": "12e811813782b7168e7d5818912a33589ce6f3188f5dfc6975d0c539deee81f9",
+      "qwen35": "e77ef9fe0ea92f6e21c102ecd7f4add1431a74cca8f032c8ea049f15fa6b6de8"
+    },
+    "S05-04": {
+      "qwen36": "e7437d20fcacefb6dea2995f192fbb1e87b389b03ed675b18f000e8e2d84d69d",
+      "qwen35": "2091f5952f9bbd5160fdad2abdc6c60bcdd935f0f72fd9590581fde66b0e8872"
+    },
+    "S05-05": {
+      "qwen36": "8def947044842c016040cc7222c87734ff7ee9a90e2cdcc4e66eba50d14c3084",
+      "qwen35": "9683ca5073aa1a2f5405b6c7fe5ca9d58288a1d9b9e9dd764b1c22858ee6ae59"
+    },
+    "S05-06": {
+      "qwen36": "6f37532986c128f39636bd284b3be2f0a4c726e5151fa2a6b8fc29c1c9daacc1",
+      "qwen35": "b016b58df13c10890f66f4baf92c8d337b426d4a3a47a707c8be68a4a776e284"
+    },
+    "S05-07": {
+      "qwen36": "6f37532986c128f39636bd284b3be2f0a4c726e5151fa2a6b8fc29c1c9daacc1",
+      "qwen35": "b016b58df13c10890f66f4baf92c8d337b426d4a3a47a707c8be68a4a776e284"
+    },
+    "S06-01": {
+      "qwen36": "26573e8033ce782f61b938f1b261c15d057beea29035c4a0ec8e853b1b9ac987",
+      "qwen35": "3865c66884d45cf3ca87389c5d1d0d7bd470c22a6c9d6c9bd0e7b4553e631320"
+    },
+    "S06-02": {
+      "qwen36": "26573e8033ce782f61b938f1b261c15d057beea29035c4a0ec8e853b1b9ac987",
+      "qwen35": "3865c66884d45cf3ca87389c5d1d0d7bd470c22a6c9d6c9bd0e7b4553e631320"
+    },
+    "S06-03": {
+      "qwen36": "26573e8033ce782f61b938f1b261c15d057beea29035c4a0ec8e853b1b9ac987",
+      "qwen35": "3865c66884d45cf3ca87389c5d1d0d7bd470c22a6c9d6c9bd0e7b4553e631320"
+    },
+    "S06-04": {
+      "qwen36": "708273646e487c8a0e5b64abb534d7c7685494b5aa00e6dc022d3eada98d143a",
+      "qwen35": "e8d2b9a149847c5d348f03259867e05e88b3d62be0a605ec0eacb8048a2e4fce"
+    },
+    "S06-05": {
+      "qwen36": "26573e8033ce782f61b938f1b261c15d057beea29035c4a0ec8e853b1b9ac987",
+      "qwen35": "3865c66884d45cf3ca87389c5d1d0d7bd470c22a6c9d6c9bd0e7b4553e631320"
+    },
+    "S06-06": {
+      "qwen36": "d9866650fb1b6c57df3b83a0026a7b925b118eed04b9318dde3ef86655b41d48",
+      "qwen35": "fc001ba300fd1c11628ca5ab3a81237e19cfb87e7e6a59ee902d8d6f8f0b0413"
+    },
+    "S06-07": {
+      "qwen36": "4c1e3ea7637427265a52906572f93e30b72beec98af1025f28a42b9c5f1d4cbf",
+      "qwen35": "660fdb57196d755dcc4b1cfdac883567de46ee07ba1c4227ea2f07c6b868b2ec"
+    },
+    "S07-02": {
+      "qwen36": "3a3df46f9ed5a453da4441b125b65d64547ad04af6837dcca412487a766cc379",
+      "qwen35": "7ea64de5c59da008d62bdc7e11052af5f44d27732e39b6b01a34ce88db2697b0"
+    },
+    "S07-04": {
+      "qwen36": "0063be8a8e3dc963f8683a5d6c90d854d55e3961d744d3689d0b2e29dac3a0b0",
+      "qwen35": "b12c3613378c92b2904394f840b272ea9d4c5c26d267b03e2776af6b928269db"
+    },
+    "S07-05": {
+      "qwen36": "65ac0fa5bca5c7206cd6b0cc455caadb99376bf1385aa167521efd15738e1ae0",
+      "qwen35": "e4573a4ecf0867a1700c8c8eae83bcf278d38c6c0b51f148f977a22508bc6d9c"
+    },
+    "S08-04": {
+      "qwen36": "4093630689706a3423db6924ed8c18dac02738d580f5f75981ee20a75712933c",
+      "qwen35": "c014721998aa071d16a2a1e6dc1d1ba50b3caa5022814a1f0611a3f1199dd1ef"
+    },
+    "S08-06": {
+      "qwen36": "3e9824915728fc5efe9e572b1fad9855cbeea8781173531589cfe0d81cdf007a",
+      "qwen35": "f9700e507a92a2b51bb8e04b20f9270fa2666accbd77d8276f8389cadc7de987"
+    },
+    "S08-07": {
+      "qwen36": "3e9824915728fc5efe9e572b1fad9855cbeea8781173531589cfe0d81cdf007a",
+      "qwen35": "f9700e507a92a2b51bb8e04b20f9270fa2666accbd77d8276f8389cadc7de987"
+    },
+    "S08-09": {
+      "qwen36": "3e9824915728fc5efe9e572b1fad9855cbeea8781173531589cfe0d81cdf007a",
+      "qwen35": "f9700e507a92a2b51bb8e04b20f9270fa2666accbd77d8276f8389cadc7de987"
+    },
+    "S08-10": {
+      "qwen36": "d88dce4ee4ac538f743dbcf5730ae8e8e9b54bfd586e6e9dbe4249e6bc619802",
+      "qwen35": "40848c319df714595e5e8ac99afe0d70ff021049e003b696fc580bbaa85bf16f"
+    },
+    "S08-11": {
+      "qwen36": "5d98f993aa18c85af447dc4974e4b162f2e3a55f3c16869f0089e4dddcf74c58",
+      "qwen35": "02053329b2df1abfb248c75035ca602036695816683503e5413f9c254a87319b"
+    },
+    "S08-12": {
+      "qwen36": "5d98f993aa18c85af447dc4974e4b162f2e3a55f3c16869f0089e4dddcf74c58",
+      "qwen35": "02053329b2df1abfb248c75035ca602036695816683503e5413f9c254a87319b"
+    },
+    "S09-01": {
+      "qwen36": "862413e8db1c89efb678c974320b5cd91fcf51026cc9311e4224d589ea74278f",
+      "qwen35": "fc5071af36feeba6f420b27df9130b15475f49664b20053011e36bfcd7956bde"
+    },
+    "S09-03": {
+      "qwen36": "7ce6172a6076f6ad3dc4e250e4f4105388d501c69d69ae70a3045b7c5572d642",
+      "qwen35": "3a3d9c296ce08d2bdc225f17d2d9362bb4374016e6421918941741040e5a52be"
+    },
+    "S09-04": {
+      "qwen36": "42bf51f63d4f6e10d5612165fa1ed1ef7204232d60c066fd15f9fdd4e05931e2",
+      "qwen35": "e594f4adac53a0608417e0aa5b969e9f01aa83fce5d1d62f74982cd20c7a08d8"
+    },
+    "S09-05": {
+      "qwen36": "d369c8f836cef56319a41495084a53507752996c6e5d7c5dc5f004c3b8b1b3b9",
+      "qwen35": "151f9ba8e223820bb71cc249a6969efd137eaf1a7e0979404d1fb8f04802e80c"
+    },
+    "S09-06": {
+      "qwen36": "bf7684ec455033aa2e8040e37cde78119eff6fe307a5b46a797bbb5a4cb0a361",
+      "qwen35": "8d7d74ed522128b09646abdf10f21e991b0721b9a46cdf25e5c112ec175480e5"
+    },
+    "S09-07": {
+      "qwen36": "0bacd4f59935a799f3b919dd0acf8b960b5acb0238a71542286de1c499da375c",
+      "qwen35": "d4ce9fcb8af4092286b5c112785031b69d6e6034348c36ae4a0ad5578098cd8c"
+    },
+    "B01-01": {
+      "qwen36": "711c3de240b30a72e292dcd9d063b3c82f535f0bd2f493751e7a819bfdb48a10",
+      "qwen35": "d1322a865a20c2bf289a4b86248bfb523ee113433e12c1f105e54d7a04428d5b"
+    },
+    "B01-02": {
+      "qwen36": "711c3de240b30a72e292dcd9d063b3c82f535f0bd2f493751e7a819bfdb48a10",
+      "qwen35": "d1322a865a20c2bf289a4b86248bfb523ee113433e12c1f105e54d7a04428d5b"
+    },
+    "B01-03": {
+      "qwen36": "0799a253c4c14087a2f3e775118283b242c426e134c0b9cfd3350e0d97342e9d",
+      "qwen35": "64d79fa4adf5cbb1390a370a4a9eb8c7ae28c23d391a597ba447303b6e2c45cf"
+    },
+    "B01-04": {
+      "qwen36": "0799a253c4c14087a2f3e775118283b242c426e134c0b9cfd3350e0d97342e9d",
+      "qwen35": "64d79fa4adf5cbb1390a370a4a9eb8c7ae28c23d391a597ba447303b6e2c45cf"
+    },
+    "B01-05": {
+      "qwen36": "9334c61d086875db685b06463807a396ac9d198d826913dcd953609324b4546f",
+      "qwen35": "9410ceee9a80cae51dfa7a26ccf880fb40fa9873097d8c84ad1fba334e8e627b"
+    },
+    "B01-07": {
+      "qwen36": "ea3d088c3f4f20e8f86ac2ada56a5f90e0b52f1e3bd7265709c6d201bfdf93aa",
+      "qwen35": "f13b74345f672dcbde2355149447c8b6b2c57b58e3b8eadb5fef93abdb81ca27"
+    },
+    "B01-08": {
+      "qwen36": "09213d1a557c8fb86cb9deafe2289a4a6d3e3c6fcc384e3975d39afcfc70e750",
+      "qwen35": "47e2c9f8207d9248ecb3e5c73ba76d356c866626580deade04062542cb4be744"
+    },
+    "B02-01": {
+      "qwen36": "408dbe62b1464b9f027f65463e6f8c214be637961e43787413244c6b8506da0b",
+      "qwen35": "2f382e10e057dd0d1153e8a009987c4c18a9695eb2e3501e8578794ee07c3905"
+    },
+    "B02-02": {
+      "qwen36": "408dbe62b1464b9f027f65463e6f8c214be637961e43787413244c6b8506da0b",
+      "qwen35": "2f382e10e057dd0d1153e8a009987c4c18a9695eb2e3501e8578794ee07c3905"
+    },
+    "B02-04": {
+      "qwen36": "408dbe62b1464b9f027f65463e6f8c214be637961e43787413244c6b8506da0b",
+      "qwen35": "2f382e10e057dd0d1153e8a009987c4c18a9695eb2e3501e8578794ee07c3905"
+    },
+    "B02-05": {
+      "qwen36": "408dbe62b1464b9f027f65463e6f8c214be637961e43787413244c6b8506da0b",
+      "qwen35": "2f382e10e057dd0d1153e8a009987c4c18a9695eb2e3501e8578794ee07c3905"
+    },
+    "B02-06": {
+      "qwen36": "882ebcaf4b3afb098531293e3f570998b4a4700a420a71561bf2cd1c863ab75a",
+      "qwen35": "926d3033af636ba2e85cc50fbac12d2072434d23fc567aaa22b5d43c2715e8c2"
+    },
+    "B02-07": {
+      "qwen36": "882ebcaf4b3afb098531293e3f570998b4a4700a420a71561bf2cd1c863ab75a",
+      "qwen35": "926d3033af636ba2e85cc50fbac12d2072434d23fc567aaa22b5d43c2715e8c2"
+    },
+    "B02-08": {
+      "qwen36": "882ebcaf4b3afb098531293e3f570998b4a4700a420a71561bf2cd1c863ab75a",
+      "qwen35": "926d3033af636ba2e85cc50fbac12d2072434d23fc567aaa22b5d43c2715e8c2"
+    },
+    "B02-10": {
+      "qwen36": "aab6876f6d0d894ee2c1484db97b1a3d9e0c83b968ea5f0d713709067c1bad02",
+      "qwen35": "bc2e6478a8975f98e3230e20ee1325b1fe0044aa714d737e273b442ff38eee80"
+    },
+    "B02-11": {
+      "qwen36": "aab6876f6d0d894ee2c1484db97b1a3d9e0c83b968ea5f0d713709067c1bad02",
+      "qwen35": "bc2e6478a8975f98e3230e20ee1325b1fe0044aa714d737e273b442ff38eee80"
+    },
+    "B02-12": {
+      "qwen36": "41f5a7dbee62b696b2246c286fed175a4e5e6d16966c70cdc223254a56356ed2",
+      "qwen35": "bf10a48219b94db4f0fb9309897fda66e80989603eec831c2dfe627fefd51840"
+    },
+    "B03-02": {
+      "qwen36": "b57f9d7f8d27938763d41ca0bbfad72e5d72a4a8f11588a5eb2246b0c9debdd7",
+      "qwen35": "545f2ac9b12fac57a638da059d3456779b0ae1d757701fb7b9c68f4542783caf"
+    },
+    "B03-03": {
+      "qwen36": "865961597bb0d50f43838a9aa7154d2873f92434216a4397c5fb3bf38126b80d",
+      "qwen35": "d093174ea6d8bd617326b7424082417e5b0be08002d82ab03bfee6f844664686"
+    },
+    "B03-05": {
+      "qwen36": "9e717754f6e5e9cc7d59177b8290b779d2642273d342e9dacf906612776289f3",
+      "qwen35": "34a1a23791e3e9da7588abe8b05093e6d5803b2de1438731833f70d632068532"
+    },
+    "B03-06": {
+      "qwen36": "023b4e8e7a6eb8cfcd338bdd71670d44e9dac6a7d02fda8cdcacf3fc54374e7f",
+      "qwen35": "a24b07f5445dfa49a5725679fa348736537727b98d2cd3a8d1953240012d4adf"
+    },
+    "B03-07": {
+      "qwen36": "c4837c4e33e3dbf81ac0698c22da8460cbe3d7c66787b306f0a509a122b42fe2",
+      "qwen35": "0ae59e8832d82aba19a879ae2ec4e06739729e0c5caba74a789d4b909857f392"
+    },
+    "B03-08": {
+      "qwen36": "c4837c4e33e3dbf81ac0698c22da8460cbe3d7c66787b306f0a509a122b42fe2",
+      "qwen35": "0ae59e8832d82aba19a879ae2ec4e06739729e0c5caba74a789d4b909857f392"
+    },
+    "B04-01": {
+      "qwen36": "a76c9ddf74f7bda6e360a863b88344b0a53eb56dd89ed582c28491c14ee3a4f3",
+      "qwen35": "a447d6b8ea55dd1904908387151312c379b207c32ba8c03a29f5473e5a9f2838"
+    },
+    "B04-02": {
+      "qwen36": "4be63bb7f019685506cbe07a74ffbf9196847ee9efcebfb3ae5e75ce09709c7c",
+      "qwen35": "44a1c07d38f9d4219637911bb2cffa898719ddf29251149ba383f6c03d1500d6"
+    },
+    "B04-03": {
+      "qwen36": "008417d1b44aa46f9568dffb29a7db8e8b4cdc0fa5473187bc03aa9109e5cead",
+      "qwen35": "555ccf12db8e39d10a6d5ac63d7c712e45d14ec224c359d43695b63fface0875"
+    },
+    "B04-04": {
+      "qwen36": "13f56e7d66a39ba41e7ed33eae85988031752dcdbf3bffb7bcf77dfdbf1b9c36",
+      "qwen35": "6010a3aa53424f31355dbeba2ab3ad9f39939a697d976219386c6a6e4e390dc9"
+    },
+    "B04-06": {
+      "qwen36": "59c016b243cc12b788c4d91a82acd3e78ce1ab0f7de4091a1db4c83cd7b2f8b0",
+      "qwen35": "f220a8062634e0cd8c33ae80b0ff65c9e685c9c320513992b965846d0fc1d01b"
+    },
+    "B04-07": {
+      "qwen36": "4ddb27f1e5d082a0259989d318834156b79c8c10cbfe64552f26cfc21b66ddb4",
+      "qwen35": "e51c7ce682f75fce506162fd7478088a74a1d7a55136d17ab366b2343772b45c"
+    },
+    "B05-01": {
+      "qwen36": "a0629b041576be4c763919d8ce827a396006ac2af7c02390ca5cf82087ef7221",
+      "qwen35": "cc94b672994d0ca28d3ffccbfc5e985f71c31d08744784a5e854743913d489d1"
+    },
+    "B05-02": {
+      "qwen36": "a0629b041576be4c763919d8ce827a396006ac2af7c02390ca5cf82087ef7221",
+      "qwen35": "cc94b672994d0ca28d3ffccbfc5e985f71c31d08744784a5e854743913d489d1"
+    },
+    "B05-03": {
+      "qwen36": "a0629b041576be4c763919d8ce827a396006ac2af7c02390ca5cf82087ef7221",
+      "qwen35": "cc94b672994d0ca28d3ffccbfc5e985f71c31d08744784a5e854743913d489d1"
+    },
+    "B05-04": {
+      "qwen36": "453c690fa20fabb4b074b7d42a4d4fd31d365a4e7b0a5b8741deba6ad61ee79a",
+      "qwen35": "3b1236ad00ee76e85e7a03845687fb49b74903f969407407bbcd871bda6be1c6"
+    },
+    "B05-06": {
+      "qwen36": "3db6b084a68961ff64a9be6c350462ffa2824f670271143ca5e2db461f8724e6",
+      "qwen35": "5ea869b1eccfb1c412814dc4d97c79a01fa5e0f0c2f97d601bfe9895f90e70f3"
+    },
+    "B06-01": {
+      "qwen36": "e88e4b4f9319e3292d75d24ff16dd8fec6d8a7769780ef482ca7eb74aa95f0ee",
+      "qwen35": "03f710a1230a9f85ec6b4a534d28bf09431026f34c1509a117e1bcb58e0db380"
+    },
+    "B06-02": {
+      "qwen36": "c380a733cbdcdc2b4ce9d163e9adb57af5b9fb9f0dee4f298a64b5f9a71fd55a",
+      "qwen35": "049270040a58a6460f88a959dedd0e160d55a0733f14b21a4cd63a5efd372822"
+    },
+    "B06-03": {
+      "qwen36": "e88e4b4f9319e3292d75d24ff16dd8fec6d8a7769780ef482ca7eb74aa95f0ee",
+      "qwen35": "03f710a1230a9f85ec6b4a534d28bf09431026f34c1509a117e1bcb58e0db380"
+    },
+    "B06-05": {
+      "qwen36": "9b960294c70ad555add001e7cd1e7b040b8ed06d56e75cc06c84e4c072dc9734",
+      "qwen35": "2802bd3b0b1f3514b5abef7923c3212daa62f882eafe9afe5469bbef10cd826b"
+    },
+    "B06-08": {
+      "qwen36": "003dcb3fcf4a1a45662c0cce3ce386a4a8f56511980c71196f6d0c95c482b224",
+      "qwen35": "21755991a0b49bbfca05147f2998afdc414cb7bd1cc71f4a8262a1ffa87d6a17"
+    },
+    "B07-01": {
+      "qwen36": "06da9c7f81d059727934778c6845bc6b2eac178b9a3d6bef6cc2170bce7d936b",
+      "qwen35": "e5193beefc4040cfc4cee6f82b2c441d26f67644ee2115493274c8f7602e07e6"
+    },
+    "B07-02": {
+      "qwen36": "06da9c7f81d059727934778c6845bc6b2eac178b9a3d6bef6cc2170bce7d936b",
+      "qwen35": "e5193beefc4040cfc4cee6f82b2c441d26f67644ee2115493274c8f7602e07e6"
+    },
+    "B07-03": {
+      "qwen36": "06da9c7f81d059727934778c6845bc6b2eac178b9a3d6bef6cc2170bce7d936b",
+      "qwen35": "e5193beefc4040cfc4cee6f82b2c441d26f67644ee2115493274c8f7602e07e6"
+    },
+    "B07-05": {
+      "qwen36": "d97c752704500af2bf59dd4e8970bc91589f5424eb2508224a3059b1511bab1c",
+      "qwen35": "24026f3647d54be1b0c41aacb0ae9f3ff724d2e4d740b6a8dc6aedd37cc57d78"
+    },
+    "B08-01": {
+      "qwen36": "a84cfc39110457515d6eb53c4e038b023317205818e82ff99fec7edbe5cd593d",
+      "qwen35": "d312bfbd38c87512c4719e7b3257cf3c22e164bc7886cd1451b64485539d5125"
+    },
+    "B08-02": {
+      "qwen36": "a84cfc39110457515d6eb53c4e038b023317205818e82ff99fec7edbe5cd593d",
+      "qwen35": "d312bfbd38c87512c4719e7b3257cf3c22e164bc7886cd1451b64485539d5125"
+    },
+    "B08-03": {
+      "qwen36": "a84cfc39110457515d6eb53c4e038b023317205818e82ff99fec7edbe5cd593d",
+      "qwen35": "d312bfbd38c87512c4719e7b3257cf3c22e164bc7886cd1451b64485539d5125"
+    },
+    "B09-01": {
+      "qwen36": "8fa5d85b3174723d57c28e42242c8e11573886a1917af9bcbd2f64f3a96e014e",
+      "qwen35": "07f7c0cdf77f49b6c30e2c70bc90cc59aa7b1d01cfefd7111ed06b8b7a7545f1"
+    },
+    "B09-02": {
+      "qwen36": "8fa5d85b3174723d57c28e42242c8e11573886a1917af9bcbd2f64f3a96e014e",
+      "qwen35": "07f7c0cdf77f49b6c30e2c70bc90cc59aa7b1d01cfefd7111ed06b8b7a7545f1"
+    },
+    "B09-03": {
+      "qwen36": "f1cb89450ab5beb06af2ebb69647e78944ffe151fbabc146a4ba7d42e024ed82",
+      "qwen35": "78c3f7bb83cce422c46c1372d41b1cb0cd8a3fbb3245c8bd5f51fe210df7a26a"
+    },
+    "B09-05": {
+      "qwen36": "026e5da8d046c990c5ab162249c960470513a8234ce077326c5a0aa449a4957e",
+      "qwen35": "f99aa2237ccad14d09c18017ebfdadd0813ce89b63a76bba6acccbfc13456977"
+    },
+    "B09-06": {
+      "qwen36": "3a2f39cd1368b9006ef696851a57d6fe1ef262becdbb24bc76c883c21be81f04",
+      "qwen35": "c5c66ad287d0f576836506e2b674d8300f5692203f3470cda9caaa62b889b560"
+    },
+    "B10-01": {
+      "qwen36": "b22e78d07f003f1f5399083198752bfb75cf50373f1f7accff5761eaf5111565",
+      "qwen35": "a804f28506a0d1fd49d622dc7e0877b1e7d9bf10ec4247e514869f73891f7cd2"
+    },
+    "B10-03": {
+      "qwen36": "f4eb8222001860786155747a93def4da9acc28e6f24feea6f193b930688cb8c9",
+      "qwen35": "0932d40d56e4f5382243fd936cbfdfaf00bac2c62f9c198a9c07c62fcc06d6c0"
+    },
+    "B10-04": {
+      "qwen36": "b22e78d07f003f1f5399083198752bfb75cf50373f1f7accff5761eaf5111565",
+      "qwen35": "a804f28506a0d1fd49d622dc7e0877b1e7d9bf10ec4247e514869f73891f7cd2"
+    },
+    "B10-06": {
+      "qwen36": "450cf8b067c3682684c5cbfaea597b10764424b4c287059f52185277bac24324",
+      "qwen35": "aa344402535ec2ab7004cd92cf9e6915edf078c5800baf4c5a36491b070d3e11"
+    },
+    "B11-01": {
+      "qwen36": "707e94083ec2771b894165fee31464932c37664e8b21a9ac0bbd7a9cd0221b3b",
+      "qwen35": "07a03a9dd2a3666f7aa3eda37fd158238fe43ffd3fa5d04fd7a3e7568db95931"
+    },
+    "B11-04": {
+      "qwen36": "df3f6ebf97274dff421d6b004df99a39e8362976f95791c2a06e6e555eafa1b9",
+      "qwen35": "f27e1f608fdabd856db7fcc41e17c75e0d95de215691f8df07610a6553438e1f"
+    },
+    "B11-03": {
+      "qwen36": "a1e52e52c5a8c798f31ebf7f6048ad20838a835a07efc9419865344f0a55995b",
+      "qwen35": "eb908c916f54999a91392d4fe28b7c456f896d8267910a0364c851c3a6a142d6"
+    },
+    "B12-01": {
+      "qwen36": "4066f51f08d20dee1de1d4be48415c72fcf2e166b3e183a8936db84b0845b1b3",
+      "qwen35": "cce41bdc9b60c9c00bbcd64ce4192f318cac3912e47c3abb7b6ae2dbf939886a"
+    },
+    "B12-02": {
+      "qwen36": "9543971b1e70a1418881194857265741a55af26833bf1dd7e4e9de3e880d8eb7",
+      "qwen35": "fcac27031850d8d3182ec15106243bd602969778149ba62c7c02834e2a882c36"
+    },
+    "B12-03": {
+      "qwen36": "efebfd5ffc1af17711a0bca14dbf4ecdce385602e70f9e34741ae2444dc0479f",
+      "qwen35": "c828558c38dd393c489f28fd9509990b4779caf126993b9620469b532e259f36"
+    },
+    "B12-04": {
+      "qwen36": "2ef53db38244aa048a6d3d2f1854229447bd2de7e9d51f4dcb2ce81291dfc1b7",
+      "qwen35": "7626f0c483a1ad2b2307f949c6369e56f0289fd6bb84fe73309e942990977534"
+    },
+    "A01-01": {
+      "qwen36": "125b083fe27b271e79220ea12575b722162e488824f502b43812380e3819580a",
+      "qwen35": "db6143b36713acb25495a63970371bf541878ddb72891897bb69891c2e95e471"
+    },
+    "A01-02": {
+      "qwen36": "39bf3fc36fb8c50147635e4636c801efe078e085923572ef15d0c103b9b08dd8",
+      "qwen35": "72cae1239f4cb29f3b3133e959574ab25fc16d45530bd449aeb6a1f73e5d15af"
+    },
+    "A01-03": {
+      "qwen36": "702712a9de5b841a53995f0d9d2d6e06a83c896f392e4faa779b2ae3ad4a6b4b",
+      "qwen35": "8957bc8e527f2c38d5dacff78d1a8e819779623100d7fa705bdb428e58863ff3"
+    },
+    "A01-04": {
+      "qwen36": "806dc8ea6f97f33da531b743cff42b8d3eb4545c346844967d9d966adc3d6f7c",
+      "qwen35": "0e58fb1761021565a870cf4ffbe69de5b082692bd41afb3c8edbbca4de2cfd80"
+    },
+    "A02-01": {
+      "qwen36": "2376785eb5bd9dbb4660817bb93644051a604aeebdc76a8a513c88594daab01d",
+      "qwen35": "6a4197cdc14372c18b871d5577ac4c90cd66083f66ce933bf3fbb76b209a8220"
+    },
+    "A02-02": {
+      "qwen36": "d15b42e346b43fc0e46f4f627f7a360a00f981b6716065a8843441b242126432",
+      "qwen35": "e606c4fe03356c3603dea448c74502bd56b287db8f3ec4df7bf126aac3f09b44"
+    },
+    "A02-03": {
+      "qwen36": "50a718525fa01994a4f851bc21ecf8be304f73e771d878dde892adbaf5a71592",
+      "qwen35": "b8c077d29393627ea2f41fc6a185f5ca663821df9c3116b72cc59cbc9ee91f58"
+    },
+    "A02-04": {
+      "qwen36": "a406727c6f92f1db03bedc17040a96afdddd3ea746abfc5944ca0849f18780ce",
+      "qwen35": "99ca570d85697dbd6b93b926cd2900c5a747754e053c46b4d32c3c0dd75991f9"
+    },
+    "A02-05": {
+      "qwen36": "92182cf067890617276852221cfde0caad62db9e63269e10f290261d44928829",
+      "qwen35": "55305b7bc52dcd75e71a0fa95aac9fd5fb9ead4017d349222b4dfeb272b571e4"
+    },
+    "A02-06": {
+      "qwen36": "10624829625de13cc842b98aa7252643b49d00e241ceb40b78bdce488dd6b253",
+      "qwen35": "7eb56630dbf9c31e4637c3dcc53a55a5340de31c79824b87b7f7025ac48ec56d"
+    },
+    "A03-01": {
+      "qwen36": "e8dd0f791bcfb769af8636401b83bbd524d0b5277ad05c1f0855b453e554926e",
+      "qwen35": "8dac6552bee088ff6504cb50c3ace8d8be1a328d28bd7d70ae8b692ce7ced305"
+    },
+    "A03-02": {
+      "qwen36": "9d3fd2bf0ae992bd85363f64d11d790460df0a0423cc4247f6f8c021fedbf035",
+      "qwen35": "e83a2692de7f6e462ee6915f575a995228fb67a5dc019fa0f13ad20af3e2a2f8"
+    },
+    "A03-03": {
+      "qwen36": "1906b8e31117f8e8beba9532d528ab4a558809c616c8424dda956131b8a14798",
+      "qwen35": "4e4401b6bcd5e90022bba2f0fef287b2212d876913e3f16e0d163251ca5be486"
+    },
+    "A03-04": {
+      "qwen36": "66dfc3ab40fe59ad6f960d87ab60bd70f504af768b4170c108f90fea8bea967a",
+      "qwen35": "91bca73d399c9df43a30769842fd663c9a3dcadf0161fef02c7dd58f448f9e72"
+    },
+    "A03-05": {
+      "qwen36": "da8f576f350c313f52fc2c7a2201aefac4b5049fa7fb8ee32d4b8ffd0e8eeced",
+      "qwen35": "317cce35dcc0c05fce1f82983387bb2697b7559bfa07094d214065517f6559aa"
+    },
+    "A03-06": {
+      "qwen36": "e8dd0f791bcfb769af8636401b83bbd524d0b5277ad05c1f0855b453e554926e",
+      "qwen35": "8dac6552bee088ff6504cb50c3ace8d8be1a328d28bd7d70ae8b692ce7ced305"
+    },
+    "A03-07": {
+      "qwen36": "e8dd0f791bcfb769af8636401b83bbd524d0b5277ad05c1f0855b453e554926e",
+      "qwen35": "8dac6552bee088ff6504cb50c3ace8d8be1a328d28bd7d70ae8b692ce7ced305"
+    },
+    "A03-08": {
+      "qwen36": "afb882c790ff1cc42511b5ba80cf8b305332572255e71bb438dd398a3b86bc87",
+      "qwen35": "055dbb5ed2ee1f8ea9b5a0e55dfcee137f33ddef63bb9f62ca45a0638f0e8b44"
+    },
+    "A04-01": {
+      "qwen36": "1d463d5f8f4fddede121d06ae0793160a87fd8852368d3e2c734ab39d1a01d13",
+      "qwen35": "6cd2e241916292c865deab876859e35c2f3aa475da0f832c48269cf9db4ce8ad"
+    },
+    "A04-03": {
+      "qwen36": "8652fe89c0323325dfaf75f8bbd805ec69b3409756c2b704e74ffcaadb6bae70",
+      "qwen35": "0f4a0d8b38d9c35bfefe3fa4540c5eacae7eb4afb7815eeae36699959d71e66b"
+    },
+    "A04-04": {
+      "qwen36": "4142edc963cc5a5501a22798646e099591d17b00953f432b157eddb4714d9c03",
+      "qwen35": "5ece0a640c5929d3acce233a5bc8239a315c6face375a610bf32a1a9ab514884"
+    },
+    "A04-05": {
+      "qwen36": "df1006ab9e57693bff33fcd75b5fa1e25d05872a64cb02b72960f0faa708d0b0",
+      "qwen35": "b010340ee0d9d8dc8b837fad37daa2c2e55d6b38c12128605ec63911c689424f"
+    },
+    "A04-06": {
+      "qwen36": "356163718e4b13c7fa51fbaff69075e1eeeb9bc7aa0ecf0956f6764ca27114d2",
+      "qwen35": "c8caa4cac5ba40a49f058ceb2a9563b6974b56491890e3c6b09655ee610fd704"
+    },
+    "A04-07": {
+      "qwen36": "7e82ef0eb6171413c3ea07b71bb3970d28639833e5e1e2923cc2fcaf3de5043b",
+      "qwen35": "47c51658e577a76e9ba1a6a7c5d2fccc12a9fb4e05da28e19a45532cd209d72c"
+    },
+    "A04-08": {
+      "qwen36": "389033f4a8c216c457079113a167ae5b4454f9afc64b6e7ab8f56b69d9afc051",
+      "qwen35": "7a4bbb995ea8d9f69461ae86961e4209b754ce4b9622b0bb2659c226d12b7fe9"
+    },
+    "A05-01": {
+      "qwen36": "abebf2518c4821a5247f619f1baf62ece5ea2992572f10bd3a75fc1f2c65215a",
+      "qwen35": "66a3c3d73279c970a9754d93743f95d684d2a75576934b0e6dd936b1416de352"
+    },
+    "A05-02": {
+      "qwen36": "b07dc05485c4fb90f953ee43e3c1c78f0c1f658c11c2e66cb284008e2fe8a34f",
+      "qwen35": "a71b5a8418717e7c6756f591498ecaed18a39b4bd1684702a36813bda48d55d1"
+    },
+    "A05-03": {
+      "qwen36": "1d20dd5a5a34b91f411133bddd990cd24e0d4517467882d8bdea2fe02169dbb4",
+      "qwen35": "55da1ba801e9fa72dd751907f5dd59959b50b22675d92d33879134c53ebf9973"
+    },
+    "A05-04": {
+      "qwen36": "1dd83cb3442e19cdc8f2d193a44241c13fda7dae96eb5568335edae7c0156c00",
+      "qwen35": "50621703a59ba2b08b01cb9d76000c4d02de32554b2ea407a5c2c381979a0fd1"
+    },
+    "A05-05": {
+      "qwen36": "9ad419e07d5cd90396314b9f588f746fc179eeb1bdf7ad0d4d6cb2cbe54268ce",
+      "qwen35": "9ee8951092ddef8f90e49f8adc42fedeb8d6c0a044d97247d0df164894f61a93"
+    },
+    "A05-07": {
+      "qwen36": "d7c7794cda4a35bfb8e2f79c8bb27eecf44d64974d0f7530cf8c0f5c8f81cd6e",
+      "qwen35": "a0cdbbfdd48ab72fbf22b056d8d9e87c60b18ca1dd1bed404bc507a7c35fc33d"
+    },
+    "A06-01": {
+      "qwen36": "8876bf8fceac7ccb2649a7f0872704cdac4a511e8b4618531444d83acaa33d52",
+      "qwen35": "cf58e50ef6fb581a67abbf57184fec99416d4ffb9556ac6cd85ad092161aadf9"
+    },
+    "A06-02": {
+      "qwen36": "c205f98e0bd2f145d0e550352794e773415ccf289ff957d5920f3f5bfd7c5463",
+      "qwen35": "78203c601ca8aa26e67c77a67618d6cbb706f0719fdb86d190f1c6d039d86a7e"
+    },
+    "A06-03": {
+      "qwen36": "9485e1495e655a571910deafea9bc57af4e7df36cce198c7fea46304f4a65096",
+      "qwen35": "92feeee78e039867bb4d714a01f436ce6c831a38f0ee37d070a00bc874680f31"
+    },
+    "A06-04": {
+      "qwen36": "546370372ae8e8bed2e098744880537876f75c8cb0154c843aa9fd603b2e6ec9",
+      "qwen35": "fa2892f2df00a303e3090f03e05c5ea1c9d482f05a4cb2290f8b884c28aab1d6"
+    },
+    "A06-05": {
+      "qwen36": "d69f9e75eb388b25839b1ea64707992d7d1fc7dc23f77b3234cce51e74b68666",
+      "qwen35": "029f43dc4f33e7e80476888ed081323720fbec559abaf32e4189987ca3f848c2"
+    },
+    "A06-06": {
+      "qwen36": "c6ab248caef86462e041a4c2b754524477ebb2d52527c3b3d4de2cce8806093a",
+      "qwen35": "61fec8a82cf30e4a17f1f53ef55c7b3023060caeb1b48a493c3d98e16af1cfb5"
+    },
+    "A07-02": {
+      "qwen36": "a607f70ee687cab46ad5edc108e4f651c9adec71440ccc5fbdabc2d68ed8ff97",
+      "qwen35": "d67c04bcc3bdd66d356a585df3e5bab132588ddfb9fbb555a3d570ab2f6f66d2"
+    },
+    "A07-03": {
+      "qwen36": "65577e88ccf099594882f775507f851ded6e92204ea366e733dc9f3880b423fb",
+      "qwen35": "12c69709cde0ea7b2b6fdc2959f4e1fec11141cb0d1d4a19f602037e773e1fac"
+    },
+    "A07-05": {
+      "qwen36": "008991f478009a7e98086b6d0edd06f3f453d57e02f65314d9a72e228eaf5505",
+      "qwen35": "c0fdd752cc31501cd53074fd2f63b7c03ecc3bb6b11efa8750103e7ffb8c6b96"
+    },
+    "A07-06": {
+      "qwen36": "778fcc8664724f32e71e4cce00dcb764caa9ef17767c7e922a642d3c2358a4a9",
+      "qwen35": "1de41bd240ac11a17b29d4d88838da80c2dc1d4f149a7453237126a774d588a4"
+    },
+    "A07-07": {
+      "qwen36": "d007bb33b9545122e638feaece70615178aa2161e085f82c516d3283082f3fac",
+      "qwen35": "7a1bfa1cdafe34da85429c3558133836fac92168f29e59daafe8d40085aae5cc"
+    },
+    "A07-08": {
+      "qwen36": "ac2458141216144ddb8fbb7fced38b8deca804ee6d2e86abab0cdc7984102a22",
+      "qwen35": "ee6a18bbdedf02adbcf09bcbc9f3d8a3f791b6cdc0b251577979be9ae8607610"
+    },
+    "A08-01": {
+      "qwen36": "c111808fa3ed8c9b48eaba6453bd5ccebd491718be55963be3a0838f5f1cc12d",
+      "qwen35": "9a337c94bcc2976f31180be1bee5a2d9a715ab2c1bf1f61296fa1141c844b08f"
+    },
+    "A08-02": {
+      "qwen36": "0eba7a924bad5f19aa5e6f70c01063c0c1df92b9dc9917d97323ff96e5fe7cee",
+      "qwen35": "f9dd424afd552317166fd838b4fb6b9447cd50077c248e2b8dfa2fccf45bcd11"
+    },
+    "A08-03": {
+      "qwen36": "07af68b1a0ebe924213ea17e0a1044dac29c3f9508ab20eba7180ec6b3dd7e7f",
+      "qwen35": "8c5324e400e90355a7f11a4dc571d9cff885f369492062457e9f8f3da1ba81bc"
+    },
+    "A08-05": {
+      "qwen36": "268e0ffe1d4ccb6d212a14beb3e93a334577063cf24121a33970de7f1a0f5a66",
+      "qwen35": "c5d8443d4555dba1056f9e998afd44defc94c9b0e0fb59c0ac93c0e3a4c6cdf9"
+    },
+    "A08-06": {
+      "qwen36": "8bf72e1cabff863c0bf64ec19543bb46fa607d2f7a7288acee3684326d5fdd83",
+      "qwen35": "2911a4f82b3497dacbd4572fcda4a28dae1dc1823d2fc58172b9410b5ff8453c"
+    },
+    "A08-07": {
+      "qwen36": "a25bbd01d26bbf6e845e28958fcb33d247ff041ac25fa7cca55e647b05fda81b",
+      "qwen35": "195b747c18b06539805b55ce5f4ee1eea452d68a485deff658f4f201cdf68162"
+    },
+    "A08-08": {
+      "qwen36": "1594eabfc3e7f142b41010769cd0359917b74b9e9b0fb8b3257453486cc45725",
+      "qwen35": "f9257ee7a19bc3a0a001d399f03f54f2360f0a931ab37ec1c3f9bc3294a76384"
+    },
+    "A09-01": {
+      "qwen36": "37fc7e3b0a4a245c644d6857fa0dfc6c8de7eea1cf5b10daeec1ca7743919aa6",
+      "qwen35": "c1ce5ecf6f12e046302b5acaa873c5ac7801d27106cb32803f2779ed52a59565"
+    },
+    "A09-02": {
+      "qwen36": "843ddc1a837d9f213e382fd24c5820fe2889e071f8598dd1e41a1abefe857d82",
+      "qwen35": "20ad2d89ae86e33b6bbab1048111a0e7454d048b174f41e32ccd096a61d63795"
+    },
+    "A09-03": {
+      "qwen36": "7603509d58914c358edd8f04f4e142cf257f67892576d478c0fa2ced6d9312eb",
+      "qwen35": "d94f43ec5f855c2de2b6709aed9664e40c9eb7be42872e636d37c364540cef3e"
+    },
+    "A09-04": {
+      "qwen36": "60fa41340ee2cb886fde7e1e672671f70fe203a3d84d5a90f2b0cf74731b964a",
+      "qwen35": "1a5e7d9fe184aed4b892e71638c4ddde07d1b6179edcdc732953c8bd0b522446"
+    },
+    "A09-05": {
+      "qwen36": "bd60664c926d8cfcdd88af661237dc7879a044e8834da49228434bf1a1e38b39",
+      "qwen35": "7203c5ed84e5b2571ccefe1ee09a34627bc6867226a26620305ef668beccf862"
+    },
+    "A09-06": {
+      "qwen36": "1ad8f47a2954df1a5e849f6dc8851f82cd234532d0d526947f5387ea499ca16d",
+      "qwen35": "a0d22a13f6f0b5bce3bc2306c0f4f911b12edaf3b3676e309255dc266759a774"
+    },
+    "A09-07": {
+      "qwen36": "c42e8a303cb15366050bbf0ed6cfe38653ddfbe2ed9eabdd6278db53c18ee4e1",
+      "qwen35": "b567725f9bdf36a24889e0782426633337e4ee7641ca170d88db50c4f09dff7b"
+    },
+    "A09-08": {
+      "qwen36": "f52990d0868fae10b26158aaa0afb77dc96efd48edc037475e140a3065ad30c1",
+      "qwen35": "112231b30296ef7dc6822097604a1b763ff44194c9b313ffb7c1843ca03424c2"
+    },
+    "A09-10": {
+      "qwen36": "c9261c31e40c757e43ecee3e4f76b130c0f8c3e577b68cc24ad4446c7f7bb6d1",
+      "qwen35": "fb576a08ef817b2a1fd2b9481abd38edd09737f93998c6d4f60b0b587700781e"
+    },
+    "A10-01": {
+      "qwen36": "5084512271b03ec5eafd29b79d1422ab544524d50cdacb0b1d964f89d3d213de",
+      "qwen35": "99ab5535166a4a3be9bcd6035aadf4be9d06ae4da891cf75ed257a75192645e4"
+    },
+    "A10-02": {
+      "qwen36": "8567bad9be6f640c027a1e02ccbba2a38101f306509f2c09a75a68bdde9bfbc5",
+      "qwen35": "79d46cd4f297aa4b819d95df8cf1adcd1139ef8eb2d07e118fdfdcd612ae0c8e"
+    },
+    "A10-04": {
+      "qwen36": "f9dc2f28530be2f97a486132dcff50e062fe077a55f3cef94150c8c3dd416eda",
+      "qwen35": "a7fd3b9e9315fc7830d539419cd4bcb8b3147686af62dbd22b02a27312e812ae"
+    },
+    "A10-06": {
+      "qwen36": "b93fea263edd3e80ae4638644e9f1035301f64fb91c5fb09674b65ee35a25c66",
+      "qwen35": "ef1605750405b69da0a5783791844057023adbade77909cefb7db5f55c510aa1"
+    },
+    "A10-07": {
+      "qwen36": "93881a9e04dc21912299236f68fe22815d1cf20cb5c4b935bcdef7b7cb648033",
+      "qwen35": "1c42ccd84f75c9b16575dfbd490ebabf4129a0322864d9b529cc4f61e5efe229"
+    },
+    "A10-08": {
+      "qwen36": "94e4bf000be1fdb2a3739d05f6a0a5d0d555920af9a30ab37f150bec5fb33084",
+      "qwen35": "0ee2801e9f2c9e5d0a2513d45ba4caf18ca32cb705f60e20cb7b51a4b2f5dbfd"
+    },
+    "A10-09": {
+      "qwen36": "ec5c1e7f7753ba228c877615d3c852fe37b6961143fbef5d6f7018a41e5ca0fb",
+      "qwen35": "07ded77a04771d7d4e33313c929fce794334f266978befb4d4fb46bbc356ab96"
+    },
+    "A10-12": {
+      "qwen36": "666ef03cddab702944ce30765062546e03eed003c0dc12331400fff3526e5ff6",
+      "qwen35": "77d243799c5cd9c3e508d2df1bfadc8c0a189275972a1fc9b1d2fbe5079cbfd8"
+    },
+    "X-NO01": {
+      "qwen36": "ea3d088c3f4f20e8f86ac2ada56a5f90e0b52f1e3bd7265709c6d201bfdf93aa",
+      "qwen35": "f13b74345f672dcbde2355149447c8b6b2c57b58e3b8eadb5fef93abdb81ca27"
+    },
+    "X-PR01": {
+      "qwen36": "41f5a7dbee62b696b2246c286fed175a4e5e6d16966c70cdc223254a56356ed2",
+      "qwen35": "bf10a48219b94db4f0fb9309897fda66e80989603eec831c2dfe627fefd51840"
+    },
+    "X-PR02": {
+      "qwen36": "41f5a7dbee62b696b2246c286fed175a4e5e6d16966c70cdc223254a56356ed2",
+      "qwen35": "bf10a48219b94db4f0fb9309897fda66e80989603eec831c2dfe627fefd51840"
+    },
+    "X-RE01": {
+      "qwen36": "9b960294c70ad555add001e7cd1e7b040b8ed06d56e75cc06c84e4c072dc9734",
+      "qwen35": "2802bd3b0b1f3514b5abef7923c3212daa62f882eafe9afe5469bbef10cd826b"
+    },
+    "X-TX01": {
+      "qwen36": "a1e52e52c5a8c798f31ebf7f6048ad20838a835a07efc9419865344f0a55995b",
+      "qwen35": "eb908c916f54999a91392d4fe28b7c456f896d8267910a0364c851c3a6a142d6"
+    },
+    "X-C01": {
+      "qwen36": "d8a1be6c11b480c837bd1ae94ad81a69609b566df9793db13b0ca05849c5c2ee",
+      "qwen35": "a58e2e00220eff29991242dc47a5477711d2f4c67ca1d745f8798ab6682bbc77"
+    },
+    "X-NE01": {
+      "qwen36": "c42e8a303cb15366050bbf0ed6cfe38653ddfbe2ed9eabdd6278db53c18ee4e1",
+      "qwen35": "b567725f9bdf36a24889e0782426633337e4ee7641ca170d88db50c4f09dff7b"
+    }
+  },
+  "eligible_first_worlds": [
+    "S08-03",
+    "S08-01",
+    "S08-02",
+    "S02-03",
+    "S02-04",
+    "S02-05",
+    "S02-06",
+    "S02-07",
+    "S08-04",
+    "S08-10",
+    "S08-11",
+    "S08-12",
+    "B07-01",
+    "B07-02",
+    "B07-03",
+    "A08-05"
+  ],
+  "historical_reference_only": "R19 used server-default unspecified sampling fields; not a paired control."
+}

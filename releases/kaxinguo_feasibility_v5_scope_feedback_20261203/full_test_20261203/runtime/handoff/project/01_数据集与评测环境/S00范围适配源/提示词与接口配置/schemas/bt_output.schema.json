@@ -1,0 +1,1846 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kaxinguo_feasibility_v5:bt_output",
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "kaxinguo_feasibility_v5"
+        },
+        "decision": {
+          "const": "PLAN"
+        },
+        "task_id": {
+          "type": "string",
+          "pattern": "^task_[A-Za-z0-9_]+$"
+        },
+        "behavior_tree": {
+          "$ref": "#/$defs/tree"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "decision",
+        "task_id",
+        "behavior_tree"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "kaxinguo_feasibility_v5"
+        },
+        "decision": {
+          "const": "NEEDS_RESOLUTION"
+        },
+        "task_id": {
+          "type": "string",
+          "pattern": "^task_[A-Za-z0-9_]+$"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "missing_information": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "protocol_version",
+        "decision",
+        "task_id",
+        "message",
+        "missing_information"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "kaxinguo_feasibility_v5"
+        },
+        "decision": {
+          "const": "UNSUPPORTED"
+        },
+        "task_id": {
+          "type": "string",
+          "pattern": "^task_[A-Za-z0-9_]+$"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "decision",
+        "task_id",
+        "message"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "node": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "enum": [
+                "SEQUENCE",
+                "SELECTOR"
+              ]
+            },
+            "children": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+                "maxLength": 64
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "children"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "CONDITION"
+            },
+            "condition": {
+              "$ref": "#/$defs/predicate"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "condition"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_TO"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "location_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "bedroom_top_left",
+                        "bedroom_top_center",
+                        "study_top_right",
+                        "kitchen_left_upper",
+                        "balcony_left",
+                        "bathroom_left_middle_upper",
+                        "bathroom_left_middle_lower",
+                        "bedroom_bottom_left",
+                        "dining_area_top_center",
+                        "central_hall_center",
+                        "living_room_bottom_center",
+                        "balcony_bottom",
+                        "home_entry_right"
+                      ]
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "location_id"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "FOLLOW"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "target_ref": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                },
+                "stop_condition": {
+                  "$ref": "#/$defs/planned_stop_condition"
+                }
+              },
+              "required": [
+                "target_ref",
+                "stop_condition"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "OBSERVE"
+            },
+            "args": {
+              "$ref": "#/$defs/planned_observe_args"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "WAIT"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "duration_seconds": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "duration_seconds"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "SAY"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "$ref": "#/$defs/text_expr"
+                }
+              },
+              "required": [
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "const": "FORWARD"
+                },
+                "distance_m": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "distance_m"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "const": "BACKWARD"
+                },
+                "distance_m": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "distance_m"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "const": "ROTATE_CW"
+                },
+                "angle_deg": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "angle_deg"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "const": "ROTATE_CCW"
+                },
+                "angle_deg": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "angle_deg"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "$ref": "#/$defs/result_ref"
+                },
+                "distance_m": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "distance_m"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ACTION"
+            },
+            "skill": {
+              "const": "MOVE_RELATIVE"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "motion": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "ROTATE_CW",
+                        "ROTATE_CCW"
+                      ]
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                },
+                "angle_deg": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "motion",
+                "angle_deg"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "skill",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "ASK"
+            },
+            "question": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "reply_spec": {
+              "$ref": "#/$defs/reply_spec"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "question",
+            "reply_spec"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "type": {
+              "const": "END"
+            },
+            "outcome": {
+              "enum": [
+                "completed",
+                "unresolved"
+              ]
+            },
+            "message": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "outcome",
+            "message"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "planned_observe_args": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "view_id": {
+                  "type": "string",
+                  "enum": [
+                    "view_bedroom_top_left_overview",
+                    "view_bedroom_top_center_overview",
+                    "view_study_top_right_overview",
+                    "view_kitchen_overview",
+                    "view_kitchen_work_area",
+                    "view_balcony_left_overview",
+                    "view_bathroom_upper_from_entry",
+                    "view_bathroom_lower_from_entry",
+                    "view_bedroom_bottom_left_overview",
+                    "view_dining_area_overview",
+                    "view_living_room_overview",
+                    "view_balcony_bottom_overview",
+                    "view_home_entry_inside",
+                    "view_balcony_left_outdoor"
+                  ]
+                },
+                "region_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "view_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/result_ref"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "view_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "view_bedroom_top_left_overview",
+                        "view_bedroom_top_center_overview",
+                        "view_study_top_right_overview",
+                        "view_kitchen_overview",
+                        "view_kitchen_work_area",
+                        "view_balcony_left_overview",
+                        "view_bathroom_upper_from_entry",
+                        "view_bathroom_lower_from_entry",
+                        "view_bedroom_bottom_left_overview",
+                        "view_dining_area_overview",
+                        "view_living_room_overview",
+                        "view_balcony_bottom_overview",
+                        "view_home_entry_inside",
+                        "view_balcony_left_outdoor"
+                      ]
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                },
+                "region_ref": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "view_id"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "question": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "answer_type": {
+                  "enum": [
+                    "BOOLEAN",
+                    "NUMBER",
+                    "TEXT",
+                    "LIST",
+                    "RECORD"
+                  ]
+                }
+              },
+              "required": [
+                "question",
+                "answer_type"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/result_ref"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "question": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                },
+                "answer_type": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "BOOLEAN",
+                        "NUMBER",
+                        "TEXT",
+                        "LIST",
+                        "RECORD"
+                      ]
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "question",
+                "answer_type"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "subjects": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "ref": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "binding": {
+                    "enum": [
+                      "UNIQUE",
+                      "SET"
+                    ]
+                  }
+                },
+                "required": [
+                  "name",
+                  "ref",
+                  "binding"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "$ref": "#/$defs/result_ref"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "ref": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      {
+                        "$ref": "#/$defs/result_ref"
+                      }
+                    ]
+                  },
+                  "binding": {
+                    "enum": [
+                      "UNIQUE",
+                      "SET"
+                    ]
+                  }
+                },
+                "required": [
+                  "name",
+                  "ref",
+                  "binding"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "scope",
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "planned_stop_condition": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/result_ref"
+        },
+        {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "REACH_LOCATION"
+                },
+                "location_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "bedroom_top_left",
+                        "bedroom_top_center",
+                        "study_top_right",
+                        "kitchen_left_upper",
+                        "balcony_left",
+                        "bathroom_left_middle_upper",
+                        "bathroom_left_middle_lower",
+                        "bedroom_bottom_left",
+                        "dining_area_top_center",
+                        "central_hall_center",
+                        "living_room_bottom_center",
+                        "balcony_bottom",
+                        "home_entry_right"
+                      ]
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "kind",
+                "location_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "DURATION"
+                },
+                "duration_seconds": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "$ref": "#/$defs/result_ref"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "kind",
+                "duration_seconds"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "ANY_OF"
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "const": "REACH_LOCATION"
+                      },
+                      "location_id": {
+                        "type": "string",
+                        "enum": [
+                          "bedroom_top_left",
+                          "bedroom_top_center",
+                          "study_top_right",
+                          "kitchen_left_upper",
+                          "balcony_left",
+                          "bathroom_left_middle_upper",
+                          "bathroom_left_middle_lower",
+                          "bedroom_bottom_left",
+                          "dining_area_top_center",
+                          "central_hall_center",
+                          "living_room_bottom_center",
+                          "balcony_bottom",
+                          "home_entry_right"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "location_id"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "const": "DURATION"
+                      },
+                      "duration_seconds": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "duration_seconds"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "contains": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "DURATION"
+                  }
+                },
+                "required": [
+                  "kind"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            }
+          },
+          "required": [
+            "kind",
+            "conditions"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "predicate": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "EQ",
+                "GT",
+                "LT"
+              ]
+            },
+            "left": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "$ref": "#/$defs/result_ref"
+                }
+              ]
+            },
+            "right": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "$ref": "#/$defs/result_ref"
+                }
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "left",
+            "right"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "AND",
+                "OR"
+              ]
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/predicate"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "op",
+            "conditions"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "NOT"
+            },
+            "condition": {
+              "$ref": "#/$defs/predicate"
+            }
+          },
+          "required": [
+            "op",
+            "condition"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "reply_spec": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "LOCATION"
+            },
+            "allowed_location_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              },
+              "minItems": 2,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "kind",
+            "allowed_location_ids"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "CONTINUE_OR_STOP"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "TARGET_REF"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "FOLLOW_PARAMS"
+            },
+            "requested_fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "target_ref",
+                  "stop_condition"
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 2,
+              "uniqueItems": true
+            },
+            "known_values": {
+              "type": "object",
+              "properties": {
+                "target_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "stop_condition": {
+                  "anyOf": [
+                    {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "kind": {
+                              "const": "REACH_LOCATION"
+                            },
+                            "location_id": {
+                              "type": "string",
+                              "enum": [
+                                "bedroom_top_left",
+                                "bedroom_top_center",
+                                "study_top_right",
+                                "kitchen_left_upper",
+                                "balcony_left",
+                                "bathroom_left_middle_upper",
+                                "bathroom_left_middle_lower",
+                                "bedroom_bottom_left",
+                                "dining_area_top_center",
+                                "central_hall_center",
+                                "living_room_bottom_center",
+                                "balcony_bottom",
+                                "home_entry_right"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "kind",
+                            "location_id"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "kind": {
+                              "const": "DURATION"
+                            },
+                            "duration_seconds": {
+                              "type": "number",
+                              "exclusiveMinimum": 0
+                            }
+                          },
+                          "required": [
+                            "kind",
+                            "duration_seconds"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "const": "ANY_OF"
+                        },
+                        "conditions": {
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "const": "REACH_LOCATION"
+                                  },
+                                  "location_id": {
+                                    "type": "string",
+                                    "enum": [
+                                      "bedroom_top_left",
+                                      "bedroom_top_center",
+                                      "study_top_right",
+                                      "kitchen_left_upper",
+                                      "balcony_left",
+                                      "bathroom_left_middle_upper",
+                                      "bathroom_left_middle_lower",
+                                      "bedroom_bottom_left",
+                                      "dining_area_top_center",
+                                      "central_hall_center",
+                                      "living_room_bottom_center",
+                                      "balcony_bottom",
+                                      "home_entry_right"
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "location_id"
+                                ],
+                                "additionalProperties": false
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "const": "DURATION"
+                                  },
+                                  "duration_seconds": {
+                                    "type": "number",
+                                    "exclusiveMinimum": 0
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "duration_seconds"
+                                ],
+                                "additionalProperties": false
+                              }
+                            ]
+                          },
+                          "minItems": 2,
+                          "maxItems": 2,
+                          "contains": {
+                            "type": "object",
+                            "properties": {
+                              "kind": {
+                                "const": "DURATION"
+                              }
+                            },
+                            "required": [
+                              "kind"
+                            ]
+                          },
+                          "minContains": 1,
+                          "maxContains": 1
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "conditions"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "requested_fields",
+            "known_values"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "OBSERVE_PARAMS"
+            },
+            "requested_fields": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "scope",
+                  "query",
+                  "subjects"
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 3,
+              "uniqueItems": true
+            },
+            "known_values": {
+              "type": "object",
+              "properties": {
+                "scope": {
+                  "type": "object",
+                  "properties": {
+                    "view_id": {
+                      "type": "string",
+                      "enum": [
+                        "view_bedroom_top_left_overview",
+                        "view_bedroom_top_center_overview",
+                        "view_study_top_right_overview",
+                        "view_kitchen_overview",
+                        "view_kitchen_work_area",
+                        "view_balcony_left_overview",
+                        "view_bathroom_upper_from_entry",
+                        "view_bathroom_lower_from_entry",
+                        "view_bedroom_bottom_left_overview",
+                        "view_dining_area_overview",
+                        "view_living_room_overview",
+                        "view_balcony_bottom_overview",
+                        "view_home_entry_inside",
+                        "view_balcony_left_outdoor"
+                      ]
+                    },
+                    "region_ref": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  },
+                  "required": [
+                    "view_id"
+                  ],
+                  "additionalProperties": false
+                },
+                "query": {
+                  "type": "object",
+                  "properties": {
+                    "question": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "answer_type": {
+                      "enum": [
+                        "BOOLEAN",
+                        "NUMBER",
+                        "TEXT",
+                        "LIST",
+                        "RECORD"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "question",
+                    "answer_type"
+                  ],
+                  "additionalProperties": false
+                },
+                "subjects": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      "ref": {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      "binding": {
+                        "enum": [
+                          "UNIQUE",
+                          "SET"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "ref",
+                      "binding"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "allowed_view_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "view_bedroom_top_left_overview",
+                  "view_bedroom_top_center_overview",
+                  "view_study_top_right_overview",
+                  "view_kitchen_overview",
+                  "view_kitchen_work_area",
+                  "view_balcony_left_overview",
+                  "view_bathroom_upper_from_entry",
+                  "view_bathroom_lower_from_entry",
+                  "view_bedroom_bottom_left_overview",
+                  "view_dining_area_overview",
+                  "view_living_room_overview",
+                  "view_balcony_bottom_overview",
+                  "view_home_entry_inside",
+                  "view_balcony_left_outdoor"
+                ]
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "kind",
+            "requested_fields",
+            "known_values",
+            "allowed_view_ids"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "NUMBER"
+            },
+            "quantity": {
+              "enum": [
+                "DISTANCE_M",
+                "ANGLE_DEG",
+                "DURATION_SECONDS",
+                "REPEAT_COUNT"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "quantity"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "CHOICE"
+            },
+            "allowed_values": {
+              "anyOf": [
+                {
+                  "const": [
+                    "ROTATE_CW",
+                    "ROTATE_CCW"
+                  ]
+                },
+                {
+                  "const": [
+                    "ROTATE_CCW",
+                    "ROTATE_CW"
+                  ]
+                },
+                {
+                  "const": [
+                    "EACH_TIME",
+                    "AT_END"
+                  ]
+                },
+                {
+                  "const": [
+                    "AT_END",
+                    "EACH_TIME"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "allowed_values"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "result_ref": {
+      "type": "object",
+      "properties": {
+        "ref": {
+          "type": "object",
+          "properties": {
+            "node_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+              "maxLength": 64
+            },
+            "path": {
+              "enum": [
+                [
+                  "data",
+                  "value"
+                ],
+                [
+                  "data",
+                  "summary"
+                ],
+                [
+                  "data",
+                  "arrived_location_id"
+                ],
+                [
+                  "data",
+                  "spoken_text"
+                ],
+                [
+                  "data",
+                  "raw_text"
+                ],
+                [
+                  "data",
+                  "value",
+                  "target_ref"
+                ],
+                [
+                  "data",
+                  "value",
+                  "stop_condition"
+                ],
+                [
+                  "data",
+                  "completion_reason"
+                ],
+                [
+                  "data",
+                  "triggered_condition_index"
+                ],
+                [
+                  "data",
+                  "value",
+                  "scope"
+                ],
+                [
+                  "data",
+                  "value",
+                  "scope",
+                  "view_id"
+                ],
+                [
+                  "data",
+                  "value",
+                  "query"
+                ],
+                [
+                  "data",
+                  "value",
+                  "query",
+                  "question"
+                ],
+                [
+                  "data",
+                  "value",
+                  "query",
+                  "answer_type"
+                ],
+                [
+                  "robot_state",
+                  "current_location_id"
+                ],
+                [
+                  "data",
+                  "answer",
+                  "value"
+                ],
+                [
+                  "data",
+                  "answer_status"
+                ],
+                [
+                  "data",
+                  "sampled_at_seconds"
+                ],
+                [
+                  "data",
+                  "bindings"
+                ],
+                [
+                  "data",
+                  "value",
+                  "subjects"
+                ],
+                [
+                  "data",
+                  "value",
+                  "subjects",
+                  0,
+                  "ref"
+                ]
+              ]
+            }
+          },
+          "required": [
+            "node_id",
+            "path"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "ref"
+      ],
+      "additionalProperties": false
+    },
+    "text_expr": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "$ref": "#/$defs/result_ref"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "concat": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  {
+                    "$ref": "#/$defs/result_ref"
+                  }
+                ]
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "concat"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "tree": {
+      "type": "object",
+      "properties": {
+        "task_name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "root_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "maxLength": 64
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          },
+          "minItems": 2,
+          "maxItems": 256
+        }
+      },
+      "required": [
+        "task_name",
+        "root_id",
+        "nodes"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

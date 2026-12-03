@@ -1,0 +1,84 @@
+{
+  "scope": "STATIC_AND_REGENERATION_CHECKS",
+  "dataset_id": "home_branch_planning_dataset_v6",
+  "generated_at": "2026-10-27T08:49:49.417033+00:00",
+  "python": "3.10.12",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "运行代码与说明/generate_schemas.py"
+    ],
+    [
+      "/usr/bin/python3",
+      "运行代码与说明/generate_testset_schema.py"
+    ],
+    [
+      "/usr/bin/python3",
+      "运行代码与说明/build_single_task_suite.py"
+    ],
+    [
+      "/usr/bin/python3",
+      "运行代码与说明/build_reference_plans.py"
+    ],
+    [
+      "/usr/bin/python3",
+      "运行代码与说明/generate_examples.py"
+    ],
+    [
+      "/usr/bin/python3",
+      "-m",
+      "compileall",
+      "-q",
+      "运行代码与说明",
+      "tests"
+    ],
+    [
+      "git",
+      "diff",
+      "--check"
+    ]
+  ],
+  "regenerated_file_count": 34,
+  "regeneration_byte_identical": true,
+  "generated_sha256": {
+    "提示词与接口配置/example/bt_http_request.json": "79e36ebb74075abb96e387831cfaaa493776629a090511e9f3f52a42fea28523",
+    "提示词与接口配置/example/bt_initial_input.json": "70677dd61ec363348bff3d25895a6cfab40cfc9bd32ef51592efbecb69381299",
+    "提示词与接口配置/example/bt_sdk_request.json": "a96d5c06115c535b99b1ebcf67116ff6c9a2818fc474ee7dd04f106097dce0dd",
+    "提示词与接口配置/example/skill_completed_examples.json": "a6cb15b382f14f724fc6c8441508954fa94b57851690fd281bc5f53d2ed02625",
+    "提示词与接口配置/example/step_after_reply_example_output.json": "06de3d41b719dd2889af1332bd38bf87052b933331854a08775cf2e6ae2cabcb",
+    "提示词与接口配置/example/step_after_reply_simulated_input.json": "cc6b91f825bc8591d229fad87d351ac52768e3e3d9b720f4e0c2e8c41285d540",
+    "提示词与接口配置/example/step_http_request.json": "5866c0a0f01cdc171a9dfbc18bb29dd3c990b51e6efccbb9813ceeb6863bb06d",
+    "提示词与接口配置/example/step_initial_input.json": "33198e97c116c06b8de6502d12e5fe47306765eb381306511b0f734a36fdfe54",
+    "提示词与接口配置/example/step_sdk_request.json": "fa70915ce738d32f845dc2b578b933b60d682475e8927346436fc335b3511332",
+    "提示词与接口配置/schemas/bt_input.schema.json": "20c944439ea365aacb61617c4b42afaa5a3e4ce89058b349e9eb8bda9ba2ac1f",
+    "提示词与接口配置/schemas/bt_output.schema.json": "e8171b51d8d4f76cf9697e4f07dbeb61d76fbbd183a477cc0e565f96462dc781",
+    "提示词与接口配置/schemas/decision.schema.json": "4619e14b756e692a9c8c80ab07ad89211d6c8b7127c8f03b2114539e859045a1",
+    "提示词与接口配置/schemas/result.schema.json": "d0bf326bab812782dad5e3db3cf1bc1098b59ed05af9e508b4a3b5b9880baf16",
+    "提示词与接口配置/schemas/step_input.schema.json": "6abef8bcd91700689071a8f0b84d4a5db42a2e86b84e85f08693de2557e22052",
+    "提示词与接口配置/schemas/step_output.schema.json": "fb0ef1a1a787f2d1dc0fed8b3f12bdb15bdb88614152984d77329e44250c7155",
+    "数据集及参考计划/architecture_manifest.json": "970e43c1698da050cc1b9b98cebb9a43ecec86b6d937eef62141588d5bddab84",
+    "数据集及参考计划/blueprint_map.json": "1cb81c114d635ddb3f59d19b42c096f92881bbaac4a407d669803e1bf3202c3c",
+    "数据集及参考计划/branch_manifest.json": "50c4afb21176530a01b16d71ca2b7d04825ce3701158d1e59bff60e36951b8b4",
+    "数据集及参考计划/catalog_manifest.json": "766c4c5b5eeb4f495be8e1f1b21d00ce3f9f4b557eeb509c3928b9ca1dee96f9",
+    "数据集及参考计划/coverage_matrix.json": "4ad5a4b1f86c04a245ff6eb5c4bd8ceca0d9ea48c85c731103e212ea07240aaf",
+    "数据集及参考计划/coverage_summary.json": "86cda628da175d7b75166e4e463f52311ac0d1d87b86e4c70d3bad9026ecd88e",
+    "数据集及参考计划/dedup_report.json": "4fdde16e3e38225edabab0ebb7bc516c3781273c1ca6f047b5ddc1d228ae2dfe",
+    "数据集及参考计划/fixture.schema.json": "ed12e6c9b4338087ff017b4705e229f317d22deedbac3cbf8d0265b901577188",
+    "数据集及参考计划/legacy_baseline_v5.json": "d1af79452893d204ded5bed32feed9f0462cdcab84e00b39073eeb08939df048",
+    "数据集及参考计划/legacy_case_map.json": "557bd25a60fa7725e3affb2a5fc1c9bc9184d133ea767a2bba7d80b59c993722",
+    "数据集及参考计划/length_composition_report.json": "a5048ac1a194701d97a2017f028f80623c8308601cc71f33506cac448b7d44fe",
+    "数据集及参考计划/minimal_contrasts.json": "80ce221c9f6273d454c67ee378b1b28db49ea05d307db0889cb4efb5cbc86195",
+    "数据集及参考计划/model_results_template.json": "c9efec3e06c46bba871469eab682881959b12305b3bc7c2523ac1d763d4c94fb",
+    "数据集及参考计划/reference_plans.json": "22719bb29ffe4552b6413e6607a32c10ce96d14b74e2c1645f5ffd452ec5bad3",
+    "数据集及参考计划/split_integrity_report.json": "fdc03f700698a098f20ee892fbd34bfd868c62c9c7fff4f9ddb875403a7b14bf",
+    "数据集及参考计划/split_manifest.json": "3995fa589101ff16a46f157415b79b30dad6de64c5bfb01b3d8e5338abc1c9d2",
+    "数据集及参考计划/step_snapshots.json": "6224a21579dc86f54866791751e5186782e2acf093c0322e0a9eee1135bffab0",
+    "数据集及参考计划/test_inputs.json": "b1b9cbebeac3a81dfc8826a04364854f9a35e7746285e235c3c194d5f49ae125",
+    "数据集及参考计划/validation_data.json": "7e463997025615031ef6f5aa060208a64161aba5eae3a7ba30941bc38072be7a"
+  },
+  "standalone_schemas_checked": 7,
+  "external_schema_references": false,
+  "python_compilation_passed": true,
+  "git_diff_check_passed": true,
+  "lint_typecheck": "No repository lint/typecheck tools configured; no dependency added."
+}

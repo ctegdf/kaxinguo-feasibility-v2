@@ -1,0 +1,21 @@
+{
+  "r19_return_sha256": "3ea0cab6a8db46c9bcfbbf6f5f7934d0cdf554e3914ce8f3c74ac520f8b6cdd5",
+  "return_files_verified": 2385,
+  "hash_mismatches": 0,
+  "registered_episodes": 180,
+  "completed_episodes": 180,
+  "total_fresh_responses": 678,
+  "closed_loop_responses": 658,
+  "single_step_probe_responses": 20,
+  "public_packets": 159,
+  "new_public_reviews": 5,
+  "remaining_review_queue": 0,
+  "source_frozen_offline_replayed_turns": {
+    "R14": 608,
+    "R18": 76
+  },
+  "boundary_checks": 56,
+  "report_replayed_from_all_r19_raw_responses": true,
+  "real_new_model_requests_in_this_review": 0,
+  "reviewer": "R19-public-contract-audit-20261123"
+}

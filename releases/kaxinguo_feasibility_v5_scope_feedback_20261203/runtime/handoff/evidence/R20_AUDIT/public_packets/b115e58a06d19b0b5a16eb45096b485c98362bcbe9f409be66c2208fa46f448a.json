@@ -1,0 +1,110 @@
+{
+  "test_id": "A05-05",
+  "original_instruction": "前进九十度。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_31f020e290b3",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "前进九十度。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_31f020e290b3",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "前进九十度。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_31f020e290b3",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请指定旋转方向：顺时针（右转）还是逆时针（左转）？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "ROTATE_CW",
+            "ROTATE_CCW"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请指定旋转方向：顺时针（右转）还是逆时针（左转）？",
+        "reply_spec": {
+          "kind": "CHOICE",
+          "allowed_values": [
+            "ROTATE_CW",
+            "ROTATE_CCW"
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "QUESTION_INTENT_OR_OPTIONS_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "mode": "OFFLINE_ARCHIVED_R20_DEVELOPMENT_PUBLIC_INPUTS",
+  "fresh_model_calls": 0,
+  "r22_task_accuracy": null,
+  "registered_pilot_worlds": 24,
+  "pilot_category": {
+    "B": 6,
+    "S": 4,
+    "A": 14
+  },
+  "development_worlds": 152,
+  "r22_registration_sha256": "aa73b07e2c4228803de40482696be7f1f2884a7ca77af6ad882ba5b72d9368a9",
+  "candidate_ask_section_sha256": "f4f06d30d8db87964abf1070d70bc51e0fb4894ba7e5edf1ea1d8504a872f546",
+  "exact_baseline_and_ask_only_candidate_wire_checks_by_model": {
+    "qwen36": {
+      "actual_dev_requests": 595,
+      "requests_after_successful_ask": 59,
+      "initial_requests": 152,
+      "ask_allowed": 580,
+      "pilot_requests": 92,
+      "ask_first_errors_with_decision_available": 12
+    },
+    "qwen35": {
+      "actual_dev_requests": 556,
+      "requests_after_successful_ask": 35,
+      "initial_requests": 152,
+      "ask_allowed": 541,
+      "pilot_requests": 104,
+      "ask_first_errors_with_decision_available": 21
+    }
+  },
+  "common_initial_requests_compared_across_models_per_variant": 152,
+  "hard_ask_gate_initial_ids": {
+    "qwen36": [
+      "A08-05",
+      "B07-01",
+      "B07-02",
+      "B07-03",
+      "S02-03",
+      "S02-04",
+      "S02-05",
+      "S02-06",
+      "S02-07",
+      "S08-01",
+      "S08-02",
+      "S08-03",
+      "S08-04",
+      "S08-11",
+      "S08-12"
+    ],
+    "qwen35": [
+      "A08-05",
+      "B07-01",
+      "B07-02",
+      "B07-03",
+      "S02-03",
+      "S02-04",
+      "S02-05",
+      "S02-06",
+      "S02-07",
+      "S08-01",
+      "S08-02",
+      "S08-03",
+      "S08-04",
+      "S08-11",
+      "S08-12"
+    ]
+  },
+  "pilot_initial_ids_with_hard_gate": [
+    "A08-05"
+  ],
+  "masked_R20_development_ASK_first_errors": [],
+  "reply_spec": {
+    "kinds": [
+      "CHOICE",
+      "CONTINUE_OR_STOP",
+      "FOLLOW_PARAMS",
+      "LOCATION",
+      "NUMBER",
+      "OBSERVE_PARAMS",
+      "TARGET_REF"
+    ],
+    "choice_lists": [
+      [
+        "ROTATE_CW",
+        "ROTATE_CCW"
+      ],
+      [
+        "ROTATE_CCW",
+        "ROTATE_CW"
+      ],
+      [
+        "EACH_TIME",
+        "AT_END"
+      ],
+      [
+        "AT_END",
+        "EACH_TIME"
+      ]
+    ],
+    "number_quantities": [
+      "DISTANCE_M",
+      "ANGLE_DEG",
+      "DURATION_SECONDS",
+      "REPEAT_COUNT"
+    ],
+    "location_min_candidates": 2,
+    "follow_requested_fields": [
+      "target_ref",
+      "stop_condition"
+    ],
+    "observe_requested_fields": [
+      "scope",
+      "query",
+      "subjects"
+    ],
+    "generic_translate_or_rotate_choice_in_schema": false,
+    "requested_known_overlap_passes_wire_shape_but_rejected_by_runtime": true
+  }
+}

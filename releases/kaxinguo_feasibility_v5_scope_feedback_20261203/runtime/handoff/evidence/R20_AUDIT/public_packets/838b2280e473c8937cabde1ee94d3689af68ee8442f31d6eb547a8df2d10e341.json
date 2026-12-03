@@ -1,0 +1,112 @@
+{
+  "test_id": "A04-06",
+  "original_instruction": "跟着红衣人，至少一分钟之后再到客厅才停。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_54fddec06ba4",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "跟着红衣人，至少一分钟之后再到客厅才停。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_54fddec06ba4",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "跟着红衣人，至少一分钟之后再到客厅才停。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_54fddec06ba4",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请确认要跟随的目标描述（例如：穿红衣的人）以及停止条件（例如：到达客厅或跟随时长）。",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "target_ref",
+            "stop_condition"
+          ],
+          "known_values": {}
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请确认要跟随的目标描述（例如：穿红衣的人）以及停止条件（例如：到达客厅或跟随时长）。",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "target_ref",
+            "stop_condition"
+          ],
+          "known_values": {}
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "UNNECESSARY_QUESTION_NO_MISSING_SLOT"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

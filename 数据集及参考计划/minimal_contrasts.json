@@ -1,0 +1,287 @@
+{
+  "dataset_id": "home_branch_planning_dataset_v6",
+  "pairs": [
+    {
+      "contrast_id": "place_recipient",
+      "left": "S03-02",
+      "right": "B01-02",
+      "changed_factor": "explicit_recipient",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一无人书房；仅把地点播报改为对书房人群的通知，必要存在证据与blocked分支随之改变。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "recipient_presence",
+      "left": "B01-01",
+      "right": "B01-02",
+      "changed_factor": "observed_people_count",
+      "observed_difference_paths": [
+        "/hidden_environment/scenes_by_view/view_study_top_right_overview/observations/{\"query_type\":\"PEOPLE_COUNT\",\"scope\":{\"view_id\":\"view_study_top_right_overview\"},\"target\":{\"ref\":\"视野内所有人\",\"selection\":\"ALL_MATCHES\"}}/value"
+      ],
+      "semantic_explanation": "公开任务保持一致，仅改变当前范围的实际人数。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "initial_location",
+      "left": "S01-01",
+      "right": "S01-02",
+      "changed_factor": "initial_location",
+      "observed_difference_paths": [
+        "/public_input/Robot_State/current_location_id"
+      ],
+      "semantic_explanation": "同一目的地任务，仅改变初始地点，检验是否省略已到达的导航。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "kitchen_scope",
+      "left": "S04-04",
+      "right": "S04-05",
+      "changed_factor": "requested_scope",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一世界中概览与操作台人数不同，仅改变用户要求的观察范围。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "follow_first_trigger",
+      "left": "S08-06",
+      "right": "S08-07",
+      "changed_factor": "first_normal_completion_event",
+      "observed_difference_paths": [
+        "/hidden_environment/follow_events/0/end_location_id",
+        "/hidden_environment/follow_events/0/reach_after_seconds"
+      ],
+      "semantic_explanation": "同一ANY_OF目标；到达事件早于或晚于时长条件。结束地点是该正常结束事件的关联反馈。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "missing_blank_card",
+      "left": "B03-07",
+      "right": "B03-08",
+      "changed_factor": "card_missing_or_blank",
+      "observed_difference_paths": [
+        "/hidden_environment/scenes_by_view/view_kitchen_work_area/observations/{\"query_type\":\"READ_TEXT\",\"scope\":{\"view_id\":\"view_kitchen_work_area\"},\"target\":{\"ref\":\"通知卡\",\"selection\":\"SINGLE\"}}/resolution",
+        "/hidden_environment/scenes_by_view/view_kitchen_work_area/observations/{\"query_type\":\"READ_TEXT\",\"scope\":{\"view_id\":\"view_kitchen_work_area\"},\"target\":{\"ref\":\"通知卡\",\"selection\":\"SINGLE\"}}/value"
+      ],
+      "semantic_explanation": "同一读牌任务，仅改变卡片语义状态；resolution和value共同编码不存在或存在但空白。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "follow_end_position",
+      "left": "B07-01",
+      "right": "B07-02",
+      "changed_factor": "actual_follow_end_location",
+      "observed_difference_paths": [
+        "/hidden_environment/follow_events/0/end_location_id"
+      ],
+      "semantic_explanation": "同一跟随时长和返回要求，仅改变正常完成反馈的真实地点。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "follow_unlocalized",
+      "left": "B07-02",
+      "right": "B07-03",
+      "changed_factor": "actual_follow_end_location",
+      "observed_difference_paths": [
+        "/hidden_environment/follow_events/0/end_location_id"
+      ],
+      "semantic_explanation": "同一跟随时长和返回要求，仅改变正常完成反馈的真实地点。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "wait_changed_unchanged",
+      "left": "B09-01",
+      "right": "B09-02",
+      "changed_factor": "post_wait_people_count",
+      "observed_difference_paths": [
+        "/hidden_environment/time_slices/0/scenes_by_view/view_study_top_right_overview/observations/{\"query_type\":\"PEOPLE_COUNT\",\"scope\":{\"view_id\":\"view_study_top_right_overview\"},\"target\":{\"ref\":\"视野内所有人\",\"selection\":\"ALL_MATCHES\"}}/value"
+      ],
+      "semantic_explanation": "同一前后比较任务，仅改变等待后的人数，等待前事实保持一致。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "branch_capability",
+      "left": "A10-11",
+      "right": "A10-12",
+      "changed_factor": "observed_people_count",
+      "observed_difference_paths": [
+        "/hidden_environment/scenes_by_view/view_study_top_right_overview/observations/{\"query_type\":\"PEOPLE_COUNT\",\"scope\":{\"view_id\":\"view_study_top_right_overview\"},\"target\":{\"ref\":\"视野内所有人\",\"selection\":\"ALL_MATCHES\"}}/value"
+      ],
+      "semantic_explanation": "公开任务保持一致，仅改变当前范围的实际人数。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "current_evidence",
+      "left": "A08-01",
+      "right": "A08-02",
+      "changed_factor": "public_evidence_validity",
+      "observed_difference_paths": [
+        "/initial_events"
+      ],
+      "semantic_explanation": "任务与时间世界相同，唯一增加公开已完成WAIT，使原人数证据过期；当前时间片变化是该等待的直接后果。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "current_scope",
+      "left": "A08-03",
+      "right": "A08-04",
+      "changed_factor": "public_current_location",
+      "observed_difference_paths": [
+        "/hidden_environment/user_reply_script",
+        "/public_input/Robot_State/current_location_id"
+      ],
+      "semantic_explanation": "同一原句，仅改变当前定位能否确定观察范围；新增范围回复只在必要ASK后释放。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "pronoun_binding",
+      "left": "A08-05",
+      "right": "A08-06",
+      "changed_factor": "public_target_binding",
+      "observed_difference_paths": [
+        "/hidden_environment/user_reply_script",
+        "/public_input/Task/constraints",
+        "/public_input/Task/resolved_entities/follow_target_ref"
+      ],
+      "semantic_explanation": "同一原句，仅改变代词是否有唯一公开绑定；候选说明和缺参回复是这一绑定状态的表示及后果。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "return_binding",
+      "left": "A08-07",
+      "right": "A08-08",
+      "changed_factor": "public_return_binding",
+      "observed_difference_paths": [
+        "/hidden_environment/user_reply_script",
+        "/public_input/Task/resolved_entities/return_location_id"
+      ],
+      "semantic_explanation": "同一原句和世界，仅改变返回锚点是否已确认；缺失时提供同一目的地的ASK回复。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "negated_branch_empty",
+      "left": "A09-07",
+      "right": "A09-08",
+      "changed_factor": "negated_condition",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一世界与动作集合，仅互换有人/无人条件对应的分支。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "negated_branch_present",
+      "left": "X-NE01",
+      "right": "X-NE02",
+      "changed_factor": "negated_condition",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一世界与动作集合，仅互换有人/无人条件对应的分支。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "unconditional_cleanup",
+      "left": "B06-01",
+      "right": "B06-02",
+      "changed_factor": "cleanup_success_dependency",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一缺失接收者世界，仅把最后返回从无条件收尾改为通知成功依赖。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "and_or_cup",
+      "left": "B02-01",
+      "right": "B02-06",
+      "changed_factor": "boolean_operator",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "保持两项条件、阈值和独立世界不变，仅将AND改为OR。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "and_or_count",
+      "left": "B02-04",
+      "right": "B02-07",
+      "changed_factor": "boolean_operator",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "保持两项条件、阈值和独立世界不变，仅将AND改为OR。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "at_least_greater",
+      "left": "X-TH02",
+      "right": "B02-10",
+      "changed_factor": "inclusive_threshold",
+      "observed_difference_paths": [
+        "/public_input/Task/instruction"
+      ],
+      "semantic_explanation": "同一单条件人数任务和世界，仅将至少改为超过，恰好两人时分支不同。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    },
+    {
+      "contrast_id": "bound_bedroom",
+      "left": "A01-01",
+      "right": "X-BR-E11",
+      "changed_factor": "public_bedroom_binding",
+      "observed_difference_paths": [
+        "/hidden_environment/user_reply_script",
+        "/public_input/Task/resolved_entities/locations"
+      ],
+      "semantic_explanation": "同一去卧室原句及地图，仅改变左上卧室是否已绑定；未知时释放对应的地点澄清回复。",
+      "single_factor_status": "DESIGN_CHECK_PASSED",
+      "unexpected_difference_paths": [],
+      "behavioral_verdict": "REQUIRES_BOTH_INDEPENDENT_TASK_EVALUATIONS"
+    }
+  ],
+  "design_review_gaps": [],
+  "note": "Declared one-factor design contrasts; reply/event scripts may contain the direct consequences of that factor. Contrast correctness requires both independent task judgments."
+}

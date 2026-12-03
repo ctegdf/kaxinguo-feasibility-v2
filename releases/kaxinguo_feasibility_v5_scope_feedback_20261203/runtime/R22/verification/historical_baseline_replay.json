@@ -1,0 +1,13 @@
+{
+  "source": "R20 base only",
+  "historical_episodes": {
+    "qwen36": 24,
+    "qwen35": 24
+  },
+  "archived_responses": {
+    "qwen36": 92,
+    "qwen35": 104
+  },
+  "all_public_packet_hashes_match": true,
+  "new_model_calls": 0
+}

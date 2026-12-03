@@ -1,0 +1,617 @@
+{
+  "test_id": "A01-01",
+  "original_instruction": "去卧室",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_06fa7e311e74",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去卧室",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "bedroom_bottom_left"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "bedroom_bottom_left"
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "bedroom_top_left",
+              "bedroom_top_center",
+              "bedroom_bottom_left"
+            ]
+          },
+          "raw_text": "左上卧室",
+          "raw_turns": [
+            "左上卧室"
+          ],
+          "value": "bedroom_top_left"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "bedroom_bottom_left"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "bedroom_bottom_left"
+                  ]
+                },
+                "raw_text": "左上卧室",
+                "raw_turns": [
+                  "左上卧室"
+                ],
+                "value": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "bedroom_bottom_left"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "bedroom_bottom_left"
+                  ]
+                },
+                "raw_text": "左上卧室",
+                "raw_turns": [
+                  "左上卧室"
+                ],
+                "value": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "bedroom_top_left"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "bedroom_top_left"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "bedroom_top_left"
+        },
+        "robot_state": {
+          "current_location_id": "bedroom_top_left",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "bedroom_top_left",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "bedroom_bottom_left"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "bedroom_bottom_left"
+                  ]
+                },
+                "raw_text": "左上卧室",
+                "raw_turns": [
+                  "左上卧室"
+                ],
+                "value": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "bedroom_top_left"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "bedroom_top_left",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "bedroom_top_left",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "bedroom_bottom_left"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "bedroom_bottom_left"
+                  ]
+                },
+                "raw_text": "左上卧室",
+                "raw_turns": [
+                  "左上卧室"
+                ],
+                "value": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "bedroom_top_left"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "bedroom_top_left",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "bedroom_top_left",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_06fa7e311e74",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去卧室",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "bedroom_top_left",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "bedroom_bottom_left"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请明确要去哪个卧室（左上卧室、上中卧室或左下卧室）？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "bedroom_bottom_left"
+                  ]
+                },
+                "raw_text": "左上卧室",
+                "raw_turns": [
+                  "左上卧室"
+                ],
+                "value": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "bedroom_top_left"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "bedroom_top_left"
+              },
+              "robot_state": {
+                "current_location_id": "bedroom_top_left",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "bedroom_top_left",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "bedroom_top_left",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

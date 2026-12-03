@@ -1,0 +1,693 @@
+{
+  "test_id": "B06-02",
+  "original_instruction": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_2c2ff4a9a725",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有没有妈妈？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "妈妈",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有没有妈妈？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "妈妈",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "书房里有没有妈妈？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "person",
+              "ref": "妈妈",
+              "binding": "UNIQUE"
+            }
+          ],
+          "answer_status": "REFERENT_NOT_FOUND",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": null
+          },
+          "bindings": [
+            {
+              "name": "person",
+              "ref": "妈妈",
+              "binding": "UNIQUE",
+              "origin": "EXPLICIT",
+              "match_status": "EMPTY",
+              "matches": []
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中未找到所指的妈妈。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中未找到所指的妈妈。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中未找到所指的妈妈。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "blocked",
+        "message": "未找到书房里的妈妈，无法完成通知任务。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "blocked",
+        "message": "未找到书房里的妈妈，无法完成通知任务。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "blocked"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_2c2ff4a9a725",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "告诉书房里的妈妈开饭，只有通知成功后才回客厅",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "书房里有没有妈妈？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "REFERENT_NOT_FOUND",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": null
+                },
+                "bindings": [
+                  {
+                    "name": "person",
+                    "ref": "妈妈",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "EMPTY",
+                    "matches": []
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中未找到所指的妈妈。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "blocked",
+              "message": "未找到书房里的妈妈，无法完成通知任务。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "blocked"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

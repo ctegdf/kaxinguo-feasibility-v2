@@ -1,0 +1,829 @@
+{
+  "test_id": "A08-03",
+  "original_instruction": "看看这里的孩子在做什么。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_bf6e1824693c",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "看看这里的孩子在做什么。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "study_top_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "这里的孩子在做什么？",
+            "answer_type": "LIST"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "孩子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "这里的孩子在做什么？",
+            "answer_type": "LIST"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "孩子",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "这里的孩子在做什么？",
+            "answer_type": "LIST"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "孩子",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "LIST",
+            "value": [
+              {
+                "target_ref": "孩子",
+                "description": "画画"
+              }
+            ],
+            "item_type": "RECORD"
+          },
+          "bindings": [
+            {
+              "name": "child",
+              "ref": "孩子",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿灰衣服的孩子"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "孩子：画画。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "LIST",
+                  "value": [
+                    {
+                      "target_ref": "孩子",
+                      "description": "画画"
+                    }
+                  ],
+                  "item_type": "RECORD"
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "孩子：画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "LIST",
+                  "value": [
+                    {
+                      "target_ref": "孩子",
+                      "description": "画画"
+                    }
+                  ],
+                  "item_type": "RECORD"
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "孩子：画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "穿灰衣服的孩子在画画。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "穿灰衣服的孩子在画画。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "穿灰衣服的孩子在画画。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "LIST",
+                  "value": [
+                    {
+                      "target_ref": "孩子",
+                      "description": "画画"
+                    }
+                  ],
+                  "item_type": "RECORD"
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "孩子：画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "穿灰衣服的孩子在画画。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "穿灰衣服的孩子在画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "LIST",
+                  "value": [
+                    {
+                      "target_ref": "孩子",
+                      "description": "画画"
+                    }
+                  ],
+                  "item_type": "RECORD"
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "孩子：画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "穿灰衣服的孩子在画画。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "穿灰衣服的孩子在画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bf6e1824693c",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "看看这里的孩子在做什么。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "这里的孩子在做什么？",
+                  "answer_type": "LIST"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "LIST",
+                  "value": [
+                    {
+                      "target_ref": "孩子",
+                      "description": "画画"
+                    }
+                  ],
+                  "item_type": "RECORD"
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "孩子",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿灰衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "孩子：画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "穿灰衣服的孩子在画画。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "穿灰衣服的孩子在画画。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

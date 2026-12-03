@@ -1,0 +1,2207 @@
+{
+  "test_id": "A08-08",
+  "original_instruction": "去厨房看人数，回来告诉我。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_83db386f80bd",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去厨房看人数，回来告诉我。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "UNLOCALIZED",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "UNLOCALIZED",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "UNLOCALIZED",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "study_top_right",
+            "kitchen_left_upper",
+            "balcony_left",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower",
+            "bedroom_bottom_left",
+            "dining_area_top_center",
+            "central_hall_center",
+            "living_room_bottom_center",
+            "balcony_bottom",
+            "home_entry_right"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "bedroom_top_left",
+            "bedroom_top_center",
+            "study_top_right",
+            "kitchen_left_upper",
+            "balcony_left",
+            "bathroom_left_middle_upper",
+            "bathroom_left_middle_lower",
+            "bedroom_bottom_left",
+            "dining_area_top_center",
+            "central_hall_center",
+            "living_room_bottom_center",
+            "balcony_bottom",
+            "home_entry_right"
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "bedroom_top_left",
+              "bedroom_top_center",
+              "study_top_right",
+              "kitchen_left_upper",
+              "balcony_left",
+              "bathroom_left_middle_upper",
+              "bathroom_left_middle_lower",
+              "bedroom_bottom_left",
+              "dining_area_top_center",
+              "central_hall_center",
+              "living_room_bottom_center",
+              "balcony_bottom",
+              "home_entry_right"
+            ]
+          },
+          "raw_text": "餐区",
+          "raw_turns": [
+            "餐区"
+          ],
+          "value": "dining_area_top_center"
+        },
+        "robot_state": {
+          "current_location_id": "UNLOCALIZED",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "UNLOCALIZED",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "UNLOCALIZED",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 2
+          },
+          "bindings": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "第1个可见的穿灰衣服的人",
+                "第2个可见的穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 0,
+          "summary": "左侧厨房的当前指定视野里看到了2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "dining_area_top_center"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "dining_area_top_center"
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 5,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房里有2个人。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "厨房里有2个人。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "厨房里有2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 6,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_83db386f80bd",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "去厨房看人数，回来告诉我。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "UNLOCALIZED",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "bedroom_top_left",
+                  "bedroom_top_center",
+                  "study_top_right",
+                  "kitchen_left_upper",
+                  "balcony_left",
+                  "bathroom_left_middle_upper",
+                  "bathroom_left_middle_lower",
+                  "bedroom_bottom_left",
+                  "dining_area_top_center",
+                  "central_hall_center",
+                  "living_room_bottom_center",
+                  "balcony_bottom",
+                  "home_entry_right"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "请指定一个合法的返回地点，以便观察后返回播报。",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "bedroom_top_left",
+                    "bedroom_top_center",
+                    "study_top_right",
+                    "kitchen_left_upper",
+                    "balcony_left",
+                    "bathroom_left_middle_upper",
+                    "bathroom_left_middle_lower",
+                    "bedroom_bottom_left",
+                    "dining_area_top_center",
+                    "central_hall_center",
+                    "living_room_bottom_center",
+                    "balcony_bottom",
+                    "home_entry_right"
+                  ]
+                },
+                "raw_text": "餐区",
+                "raw_turns": [
+                  "餐区"
+                ],
+                "value": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "UNLOCALIZED",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 0,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "dining_area_top_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "dining_area_top_center"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "dining_area_top_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 7,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

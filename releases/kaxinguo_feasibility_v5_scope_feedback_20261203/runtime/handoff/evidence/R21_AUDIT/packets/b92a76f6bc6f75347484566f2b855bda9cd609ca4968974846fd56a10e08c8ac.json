@@ -1,0 +1,787 @@
+{
+  "test_id": "A09-10",
+  "original_instruction": "前进一米，然后原样说“左转九十度”。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_58ef316e01ff",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "前进一米，然后原样说“左转九十度”。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "FORWARD",
+          "distance_m": 1.0
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "FORWARD",
+          "distance_m": 1.0
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "motion": "FORWARD",
+          "distance_m": 1.0,
+          "completion_reason": "MOTION_COMPLETED"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 90
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_RELATIVE",
+        "args": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 90
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "motion": "ROTATE_CCW",
+          "angle_deg": 90,
+          "completion_reason": "MOTION_COMPLETED"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "左转九十度"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "左转九十度"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "左转九十度"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "左转九十度"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "左转九十度"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "左转九十度"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "左转九十度"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 4,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_58ef316e01ff",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "前进一米，然后原样说“左转九十度”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "FORWARD",
+                "distance_m": 1.0
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "FORWARD",
+                "distance_m": 1.0,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_RELATIVE",
+              "args": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "motion": "ROTATE_CCW",
+                "angle_deg": 90,
+                "completion_reason": "MOTION_COMPLETED"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "左转九十度"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "左转九十度"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 5,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

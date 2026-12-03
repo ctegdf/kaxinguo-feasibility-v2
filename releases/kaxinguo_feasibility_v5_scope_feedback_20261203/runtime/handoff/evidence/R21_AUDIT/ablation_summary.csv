@@ -1,0 +1,9 @@
+﻿model,variant,registered,correct,rate,ask_failures_correct,delivery_and_branch_failures_correct,passing_controls_correct,gains_vs_base,losses_vs_base,net_change_vs_base
+qwen36,base,24,8,0.3333333333333333,0,0,8,,,0
+qwen36,ask,24,9,0.375,1,2,6,A01-06;S09-08;S09-10,B10-02;X-NE02,1
+qwen36,delivery,24,9,0.375,1,1,7,A01-06;S09-10,B01-05,1
+qwen36,combined,24,11,0.4583333333333333,2,3,6,A01-06;A06-05;B08-02;S09-08;S09-10,B10-02;S06-07,3
+qwen35,base,24,6,0.25,0,2,4,,,0
+qwen35,ask,24,5,0.20833333333333334,0,3,2,B05-06,B06-02;B10-02,-1
+qwen35,delivery,24,8,0.3333333333333333,0,2,6,A05-04;S09-08;X-NE02,B02-03,2
+qwen35,combined,24,9,0.375,1,3,5,A01-06;A05-04;B01-05;S09-08,B06-02,3

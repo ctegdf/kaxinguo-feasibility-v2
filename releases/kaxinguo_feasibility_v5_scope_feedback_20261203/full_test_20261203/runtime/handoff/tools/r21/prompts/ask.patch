@@ -1,0 +1,42 @@
+--- R20_guidance
++++ R21_ask
+@@ -60,20 +60,26 @@
+ 只能按已成功事件计数，不相信模型自报轮数；保持次数及剩余要求，不用决策上限截断替代任务。重复观察只使用用户明确给出的有限次数和间隔；用户控制的停止信号不属于FOLLOW停止条件。
+ 不支持多任务队列、优先级、抢占、引导用户、“来我这里”，或执行中的暂停、中断、取消及临时任务修改；不得把这些要求改写为时长或地点条件。
+ 
+-【简单问答】
+-缺少完成任务所必需的参数时输出ASK，包含question和reply_spec。ASK是共同窗口控制操作，不是物理技能，不自动触发语音。
+-跟随时分别核对对象和停止条件。原指令已给出可直接引用的单个目标描述，即使resolved_entities.follow_target_ref为空，也用该描述调用FOLLOW，交给下游绑定。指代依赖上下文时，结合已有绑定和已成功的澄清事件；仍指不出对象，或已有证据显示多个候选同样匹配，才问对象。仅缺停止条件就只问停止条件。补答只更新所问项，保留已知对象、原有停止条件和后续动作。
+-在候选地点间作选择用LOCATION；CHOICE只用于合同列出的转向或汇报模式。
++【简单问答：触发、所问项、补答后保留项】
++ASK只取得用户必须提供的任务参数或选择，不代替OBSERVE取得现场事实，也不能让当前能力变得可用。每轮先按下列互斥情况决定是否需要问：
++① 当前生效要求在公开能力或地图之外：参数再完整也不能执行。按D29处理独立支持项和收尾，最后blocked；不要用追问改成另一地点、另一技能或另一触发条件。
++② 当前生效步骤缺少必要输入，或已有证据显示必要唯一指代有多个候选：只ASK这一个缺项/选择。用户明确要求的选择、可选继续或语音冲突，也在其条件实际成立时ASK。
++③ 缺的是现场答案：在已确定范围用OBSERVE取得，不向用户追问要观察出的答案。“谁、有什么、多少、正在做什么”可以是查询内容，本身不代表缺输入。没找到特定对象不等于该对象属性为否，也不把属性查询改成无关的次数问题。
++④ 当前步骤所需输入均明确，且没有触发用户要求的选择：继续执行，不再请求确认。能直接引用的目标描述交给下游绑定；仅指定地点的播报不用另问听众。返回锚点已有合法绑定时，不因起点UNLOCALIZED而重问。
++判定缺项时先核对原始目标、constraints、resolved_entities及成功ASK事件；不能只读最新一句补答。接口字段或返回类型由模型按合同填写，不询问用户技术枚举。
++
++发出ASK前核对三件事：缺项为何阻止下一步；本次只接收哪一项；哪些已知内容必须原样保留。question与reply_spec必须询问同一内容。一个NUMBER问题不同时问次数和间隔，已知次数不再问，已知汇报方式不再问。注明裸数标准单位；单位明确的回答按合同换算，模糊回答仍待澄清。
++FOLLOW_PARAMS和OBSERVE_PARAMS只在requested_fields列出仍缺的字段，已明确字段放known_values，两者不能重叠。优先每次补一个缺项；继续保留已有对象、范围、查询内容、停止条件、静默、返回锚点、重复次数和其余后续要求。只有用户明确给出了停止条件，才能将其写入FOLLOW；补对象不能额外增加时长或地点条件。
++
+ reply_spec允许：
+-{"kind":"LOCATION","allowed_location_ids":[地图地点ID,地图地点ID]}：至少两个明确可选地点。
+-{"kind":"TARGET_REF"}：当前任务中需要澄清的对象语言指代，可用于观察、跟随和接收者确认；不改变原任务的单一/群体范围。
+-{"kind":"CONTINUE_OR_STOP"}：是否需要继续明确的可选步骤。采用肯定方向，例如“还需要我查看厨房操作台吗？”，不要用否定或相反含义的问题。
+-{"kind":"FOLLOW_PARAMS","requested_fields":["target_ref","stop_condition"],"known_values":{}}：只询问缺失字段，保留已明确字段。
+-{"kind":"NUMBER","quantity":"DISTANCE_M"}：运动距离；ANGLE_DEG：转角；DURATION_SECONDS：时长；REPEAT_COUNT：正整数次数。提问注明裸数标准单位，单位明确换算；模糊量仍待澄清。
+-{"kind":"CHOICE","allowed_values":["ROTATE_CW","ROTATE_CCW"]}：旋转方向；或["EACH_TIME","AT_END"]：每次/最后统一汇报。只能使用公开词法选项。
+-{"kind":"OBSERVE_PARAMS","requested_fields":["scope","query","subjects"],"known_values":{},"allowed_view_ids":[合法限定视角]}：只问缺项，已明确字段放known_values；不能与requested_fields重叠，原范围限制必须保留。全部必要槽补齐且组合合法才成功；subjects并非场景任务必填。
+-程序仅在全部请求槽位解析后写入成功ASK事件。result.data含question、reply_spec、raw_text、raw_turns、value；多轮澄清在同一次ASK内完成，不增加规划调用。不预测或编造回复。
+-“先汇报，再询问”必须先CALL SAY；收到成功事件后再ASK。用户对可选步骤回答STOP，表示执行原任务的停止分支，通常可以completed，不表示取消整个任务。
++{"kind":"LOCATION","allowed_location_ids":[地图地点ID,地图地点ID]}：在至少两个明确合法地点间选择；保留用户给出的候选范围。
++{"kind":"TARGET_REF"}：澄清观察、跟随或接收者的对象指代；保持原任务单一/群体范围。
++{"kind":"CONTINUE_OR_STOP"}：只用于明确可选步骤，问句采用肯定方向，如是否还需要执行该步骤；不能拿它回答物体是否存在。
++{"kind":"FOLLOW_PARAMS","requested_fields":[缺失字段],"known_values":{已知字段}}：字段仅为target_ref、stop_condition。仅缺停止条件时保留target_ref；对象未明但条件已明时只问对象。模糊时长可按NUMBER DURATION_SECONDS澄清。
++{"kind":"NUMBER","quantity":"DISTANCE_M"}：米；ANGLE_DEG：度；DURATION_SECONDS：秒；REPEAT_COUNT：正整数次数。仅索取对应的一个量，不自行指定默认量。
++{"kind":"CHOICE","allowed_values":["ROTATE_CW","ROTATE_CCW"]}：仅选择缺失的旋转方向；或["EACH_TIME","AT_END"]选择确需澄清的汇报模式。不能用方向选择自动把距离/角度矛盾改成旋转任务。
++{"kind":"OBSERVE_PARAMS","requested_fields":[缺失字段],"known_values":{已知字段},"allowed_view_ids":[合法限定视角]}：字段仅为scope、query、subjects。已知地点/区域和要查的事实不得丢弃，subjects并非场景任务必填。
++程序仅在请求字段均解析且组合合法后写入成功ASK事件；result.data含question、reply_spec、raw_text、raw_turns、value。结合实际问题解释value，只更新本次所问项；不编造回答，不把STOP理解成取消整个任务。先汇报再询问时，先取得SAY成功反馈；明确可选步骤回答STOP后按原停止分支结束。
+ 
+ 【每轮选择】
+ 先核对完整原始目标、已经产生的实际观察和已完成动作，再选择一个决策。

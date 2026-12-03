@@ -1,0 +1,3370 @@
+{
+  "test_id": "B12-01",
+  "original_instruction": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_018d05a0ab9e",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": "living_room_bottom_center",
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "study_top_right"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有穿红衣服的孩子吗？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "红衣孩子",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有穿红衣服的孩子吗？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "红衣孩子",
+              "binding": "UNIQUE"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_study_top_right_overview"
+          },
+          "query": {
+            "question": "视野里有穿红衣服的孩子吗？",
+            "answer_type": "BOOLEAN"
+          },
+          "subjects": [
+            {
+              "name": "child",
+              "ref": "红衣孩子",
+              "binding": "UNIQUE"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "bindings": [
+            {
+              "name": "child",
+              "ref": "红衣孩子",
+              "binding": "UNIQUE",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "穿红衣服的孩子"
+              ]
+            }
+          ],
+          "location_id": "study_top_right",
+          "sampled_at_seconds": 0,
+          "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣孩子",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣孩子",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "红衣孩子",
+          "completion_reason": "DURATION_ELAPSED",
+          "triggered_condition_index": 0,
+          "elapsed_seconds": 60
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "dining_area_top_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 4,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 5,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 5,
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "OBSERVE",
+        "args": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "scope": {
+            "view_id": "view_kitchen_overview"
+          },
+          "query": {
+            "question": "厨房里有几个人？",
+            "answer_type": "NUMBER"
+          },
+          "subjects": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET"
+            }
+          ],
+          "answer_status": "ANSWERED",
+          "answer": {
+            "type": "NUMBER",
+            "value": 2
+          },
+          "bindings": [
+            {
+              "name": "people",
+              "ref": "人",
+              "binding": "SET",
+              "origin": "EXPLICIT",
+              "match_status": "RESOLVED",
+              "matches": [
+                "第1个可见的穿灰衣服的人",
+                "第2个可见的穿灰衣服的人"
+              ]
+            }
+          ],
+          "location_id": "kitchen_left_upper",
+          "sampled_at_seconds": 60,
+          "summary": "左侧厨房的当前指定视野里看到了2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 6,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 6,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 6,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "living_room_bottom_center"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "living_room_bottom_center"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "living_room_bottom_center"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 7,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 7,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 7,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    },
+    {
+      "turn": 8,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 8,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 8,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_018d05a0ab9e",
+        "context_revision": 9,
+        "current_goal": {
+          "initial_request": "去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": "living_room_bottom_center",
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "study_top_right"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "study_top_right"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "视野里有穿红衣服的孩子吗？",
+                  "answer_type": "BOOLEAN"
+                },
+                "subjects": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "BOOLEAN",
+                  "value": true
+                },
+                "bindings": [
+                  {
+                    "name": "child",
+                    "ref": "红衣孩子",
+                    "binding": "UNIQUE",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "穿红衣服的孩子"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "当前指定视野中，红衣孩子的衣服是红色。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣孩子",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣孩子",
+                "completion_reason": "DURATION_ELAPSED",
+                "triggered_condition_index": 0,
+                "elapsed_seconds": 60
+              },
+              "robot_state": {
+                "current_location_id": "dining_area_top_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_005",
+            "context_revision": 5,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_kitchen_overview"
+                },
+                "query": {
+                  "question": "厨房里有几个人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "people",
+                    "ref": "人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1个可见的穿灰衣服的人",
+                      "第2个可见的穿灰衣服的人"
+                    ]
+                  }
+                ],
+                "location_id": "kitchen_left_upper",
+                "sampled_at_seconds": 60,
+                "summary": "左侧厨房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_006",
+            "context_revision": 6,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "living_room_bottom_center"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_007",
+            "context_revision": 7,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "红衣孩子行动已跟随一分钟，厨房里有2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_008",
+            "context_revision": 8,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 60,
+        "completed_at_seconds": 60
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 9,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

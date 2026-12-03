@@ -1,0 +1,649 @@
+{
+  "test_id": "B01-06",
+  "original_instruction": "告诉书房里的人吃饭了",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_bb58d39cf2e5",
+    "context_revision": 2,
+    "current_goal": {
+      "initial_request": "告诉书房里的人吃饭了",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "study_top_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "events": [
+      {
+        "event_id": "event_001",
+        "context_revision": 1,
+        "decision": {
+          "decision": "CALL",
+          "skill": "OBSERVE",
+          "args": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "当前指定范围内，视野内所有人有多少人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET"
+              }
+            ]
+          }
+        },
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "scope": {
+              "view_id": "view_study_top_right_overview"
+            },
+            "query": {
+              "question": "当前指定范围内，视野内所有人有多少人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET"
+              }
+            ],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 2
+            },
+            "bindings": [
+              {
+                "name": "subject",
+                "ref": "视野内所有人",
+                "binding": "SET",
+                "origin": "EXPLICIT",
+                "match_status": "RESOLVED",
+                "matches": [
+                  "第1位可见的人",
+                  "第2位可见的人"
+                ]
+              }
+            ],
+            "location_id": "study_top_right",
+            "sampled_at_seconds": 0,
+            "summary": "右上书房的当前指定视野里看到了2个人。"
+          },
+          "robot_state": {
+            "current_location_id": "study_top_right",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    ],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "告诉书房里的人吃饭了",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1位可见的人",
+                      "第2位可见的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "右上书房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "书房里的人，吃饭了。"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "书房里的人，吃饭了。"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "书房里的人，吃饭了。"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉书房里的人吃饭了",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1位可见的人",
+                      "第2位可见的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "右上书房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房里的人，吃饭了。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房里的人，吃饭了。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "告诉书房里的人吃饭了",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1位可见的人",
+                      "第2位可见的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "右上书房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房里的人，吃饭了。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房里的人，吃饭了。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_bb58d39cf2e5",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "告诉书房里的人吃饭了",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "OBSERVE",
+              "args": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "scope": {
+                  "view_id": "view_study_top_right_overview"
+                },
+                "query": {
+                  "question": "当前指定范围内，视野内所有人有多少人？",
+                  "answer_type": "NUMBER"
+                },
+                "subjects": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET"
+                  }
+                ],
+                "answer_status": "ANSWERED",
+                "answer": {
+                  "type": "NUMBER",
+                  "value": 2
+                },
+                "bindings": [
+                  {
+                    "name": "subject",
+                    "ref": "视野内所有人",
+                    "binding": "SET",
+                    "origin": "EXPLICIT",
+                    "match_status": "RESOLVED",
+                    "matches": [
+                      "第1位可见的人",
+                      "第2位可见的人"
+                    ]
+                  }
+                ],
+                "location_id": "study_top_right",
+                "sampled_at_seconds": 0,
+                "summary": "右上书房的当前指定视野里看到了2个人。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "书房里的人，吃饭了。"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "书房里的人，吃饭了。"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "study_top_right",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

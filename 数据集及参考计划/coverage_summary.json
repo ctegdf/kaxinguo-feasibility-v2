@@ -1,96 +1,195 @@
 {
-  "dataset_id": "home_branch_planning_dataset_v3",
-  "unique_goals": 10,
-  "scenarios": 48,
+  "protocol_version": "kaxinguo_feasibility_v3",
+  "dataset_id": "home_branch_planning_dataset_v6",
+  "test_design_revision": 2,
+  "test_cases": 363,
+  "core_test_cases": 288,
+  "fixed_extension_test_cases": 14,
+  "prior_extension_test_cases": 33,
+  "additional_extension_test_cases": 28,
+  "extension_test_cases": 75,
+  "unique_goals": 244,
+  "scenarios": 363,
+  "core_scenarios": 288,
+  "extension_scenarios": 75,
+  "groups": {
+    "B": 163,
+    "S": 102,
+    "A": 98
+  },
+  "core_group_counts": {
+    "B": 128,
+    "S": 80,
+    "A": 80
+  },
+  "fixed_catalog_group_counts": {
+    "B": 136,
+    "S": 84,
+    "A": 82
+  },
+  "bucket_counts": {
+    "B00": 48,
+    "S01": 8,
+    "S02": 12,
+    "S03": 8,
+    "S04": 8,
+    "S05": 8,
+    "S06": 8,
+    "S07": 6,
+    "S08": 12,
+    "S09": 10,
+    "B01": 8,
+    "B02": 12,
+    "B03": 8,
+    "B04": 8,
+    "B05": 6,
+    "B06": 8,
+    "B07": 6,
+    "B08": 4,
+    "B09": 6,
+    "B10": 6,
+    "B11": 4,
+    "B12": 4,
+    "A01": 6,
+    "A02": 6,
+    "A03": 8,
+    "A04": 8,
+    "A05": 8,
+    "A06": 6,
+    "A07": 8,
+    "A08": 8,
+    "A09": 10,
+    "A10": 12
+  },
+  "bucket_quotas": {
+    "S01": 8,
+    "S02": 12,
+    "S03": 8,
+    "S04": 8,
+    "S05": 8,
+    "S06": 8,
+    "S07": 6,
+    "S08": 12,
+    "S09": 10,
+    "B01": 8,
+    "B02": 12,
+    "B03": 8,
+    "B04": 8,
+    "B05": 6,
+    "B06": 8,
+    "B07": 6,
+    "B08": 4,
+    "B09": 6,
+    "B10": 6,
+    "B11": 4,
+    "B12": 4,
+    "A01": 6,
+    "A02": 6,
+    "A03": 8,
+    "A04": 8,
+    "A05": 8,
+    "A06": 6,
+    "A07": 8,
+    "A08": 8,
+    "A09": 10,
+    "A10": 12
+  },
+  "architecture_counts": {
+    "BOTH": 355,
+    "STEP_ONLY": 8
+  },
+  "split_counts": {
+    "regression": 48,
+    "prior_regression": 33,
+    "heldout": 103,
+    "development": 179
+  },
   "goals": [
     {
       "task_id": "task_001",
-      "category_id": "C01",
-      "category": "单条件决定动作",
-      "scenario_count": 2,
       "test_ids": [
         "episode_001",
         "episode_002"
-      ]
+      ],
+      "scenario_count": 2,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_002",
-      "category_id": "C02",
-      "category": "多地点搜索与提前结束",
-      "scenario_count": 4,
       "test_ids": [
         "episode_003",
         "episode_004",
         "episode_005",
         "episode_006"
-      ]
+      ],
+      "scenario_count": 4,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_003",
-      "category_id": "C03",
-      "category": "嵌套条件判断",
-      "scenario_count": 5,
       "test_ids": [
         "episode_007",
         "episode_008",
         "episode_009",
         "episode_037",
         "episode_038"
-      ]
+      ],
+      "scenario_count": 5,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_004",
-      "category_id": "C04",
-      "category": "多条件共同决定行动",
-      "scenario_count": 4,
       "test_ids": [
         "episode_010",
         "episode_011",
         "episode_012",
         "episode_013"
-      ]
+      ],
+      "scenario_count": 4,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_005",
-      "category_id": "C05",
-      "category": "数量决定交互方式",
-      "scenario_count": 4,
       "test_ids": [
         "episode_014",
         "episode_015",
         "episode_016",
         "episode_017"
-      ]
+      ],
+      "scenario_count": 4,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_006",
-      "category_id": "C06",
-      "category": "跨地点结果组合",
-      "scenario_count": 5,
       "test_ids": [
         "episode_018",
         "episode_019",
         "episode_020",
         "episode_021",
         "episode_022"
-      ]
+      ],
+      "scenario_count": 5,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_007",
-      "category_id": "C07",
-      "category": "观察内容决定后续任务",
-      "scenario_count": 3,
       "test_ids": [
         "episode_023",
         "episode_024",
         "episode_025"
-      ]
+      ],
+      "scenario_count": 3,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_008",
-      "category_id": "C08",
-      "category": "数量比较决定后续地点",
-      "scenario_count": 11,
       "test_ids": [
         "episode_026",
         "episode_027",
@@ -103,25 +202,25 @@
         "episode_042",
         "episode_043",
         "episode_044"
-      ]
+      ],
+      "scenario_count": 11,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_009",
-      "category_id": "C09",
-      "category": "例外条件与规则优先级",
-      "scenario_count": 4,
       "test_ids": [
         "episode_031",
         "episode_032",
         "episode_033",
         "episode_034"
-      ]
+      ],
+      "scenario_count": 4,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
     },
     {
       "task_id": "task_010",
-      "category_id": "C10",
-      "category": "用户回答决定是否继续",
-      "scenario_count": 6,
       "test_ids": [
         "episode_035",
         "episode_036",
@@ -129,7 +228,2197 @@
         "episode_046",
         "episode_047",
         "episode_048"
-      ]
+      ],
+      "scenario_count": 6,
+      "category_id": "B00",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_011",
+      "test_ids": [
+        "episode_049"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_012",
+      "test_ids": [
+        "episode_050"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_013",
+      "test_ids": [
+        "episode_051"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_014",
+      "test_ids": [
+        "episode_052"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_015",
+      "test_ids": [
+        "episode_053",
+        "episode_054"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_016",
+      "test_ids": [
+        "episode_055",
+        "episode_056"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_017",
+      "test_ids": [
+        "episode_057"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_018",
+      "test_ids": [
+        "episode_058",
+        "episode_059"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_019",
+      "test_ids": [
+        "episode_060"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_020",
+      "test_ids": [
+        "episode_061",
+        "episode_062"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_021",
+      "test_ids": [
+        "episode_063",
+        "episode_064"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_022",
+      "test_ids": [
+        "episode_065",
+        "episode_066"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_023",
+      "test_ids": [
+        "episode_067"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_024",
+      "test_ids": [
+        "episode_068"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_025",
+      "test_ids": [
+        "episode_069"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_026",
+      "test_ids": [
+        "episode_070"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_027",
+      "test_ids": [
+        "episode_071",
+        "episode_072"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_028",
+      "test_ids": [
+        "episode_073"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_029",
+      "test_ids": [
+        "episode_074"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_030",
+      "test_ids": [
+        "episode_075",
+        "episode_076"
+      ],
+      "scenario_count": 2,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_031",
+      "test_ids": [
+        "episode_077"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_032",
+      "test_ids": [
+        "episode_078"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_033",
+      "test_ids": [
+        "episode_079"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_034",
+      "test_ids": [
+        "episode_080"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_035",
+      "test_ids": [
+        "episode_081"
+      ],
+      "scenario_count": 1,
+      "category_id": "PRIOR_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1b1f70850a7b",
+      "test_ids": [
+        "S01-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_66e357038d46",
+      "test_ids": [
+        "S01-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_61c5b2e7ab3e",
+      "test_ids": [
+        "S01-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_63dabe0716aa",
+      "test_ids": [
+        "S01-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e5b0f419ab8c",
+      "test_ids": [
+        "S01-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_068e11966f94",
+      "test_ids": [
+        "S01-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_75e2d05e22d0",
+      "test_ids": [
+        "S01-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d6fcc921b163",
+      "test_ids": [
+        "S01-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_56fedfe89825",
+      "test_ids": [
+        "S02-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2f3e3b9aec2c",
+      "test_ids": [
+        "S02-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_5451fd7c143a",
+      "test_ids": [
+        "S02-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8f49b0507a41",
+      "test_ids": [
+        "S02-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f61459cd00f2",
+      "test_ids": [
+        "S02-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f9844750ce3c",
+      "test_ids": [
+        "S02-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_37c57967ad1a",
+      "test_ids": [
+        "S02-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_093f59abe5dd",
+      "test_ids": [
+        "S02-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0002fea08767",
+      "test_ids": [
+        "S02-09"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_52082e11e6fb",
+      "test_ids": [
+        "S02-10"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_aadc5d74265d",
+      "test_ids": [
+        "S02-11"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_825dcc0708fb",
+      "test_ids": [
+        "S02-12"
+      ],
+      "scenario_count": 1,
+      "category_id": "S02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_57889f458ce8",
+      "test_ids": [
+        "S03-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_058f85fac31a",
+      "test_ids": [
+        "S03-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e70016587ec0",
+      "test_ids": [
+        "S03-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2fc0f94b1176",
+      "test_ids": [
+        "S03-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_76aeef1621d5",
+      "test_ids": [
+        "S03-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_66eeb1ef6231",
+      "test_ids": [
+        "S03-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_fbde1615837e",
+      "test_ids": [
+        "S03-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_98e9bf8cbb5f",
+      "test_ids": [
+        "S03-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a7bec72e0d66",
+      "test_ids": [
+        "S04-01",
+        "S04-02",
+        "S04-03"
+      ],
+      "scenario_count": 3,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_34e1ece71b91",
+      "test_ids": [
+        "S04-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_044cc19d08d2",
+      "test_ids": [
+        "S04-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1d50cc4d9ffa",
+      "test_ids": [
+        "S04-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_96bd3025dce8",
+      "test_ids": [
+        "S04-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_23d99a254f81",
+      "test_ids": [
+        "S04-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_c18cf07f3e91",
+      "test_ids": [
+        "S05-01",
+        "S05-03",
+        "S05-06",
+        "S05-07"
+      ],
+      "scenario_count": 4,
+      "category_id": "S05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_422478be2329",
+      "test_ids": [
+        "S05-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_9def2c08ef82",
+      "test_ids": [
+        "S05-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_73651f0501f9",
+      "test_ids": [
+        "S05-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_652fb4f57d5a",
+      "test_ids": [
+        "S05-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_58cf0a3a8be4",
+      "test_ids": [
+        "S06-01",
+        "S06-02",
+        "S06-03",
+        "S06-05"
+      ],
+      "scenario_count": 4,
+      "category_id": "S06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_38cb51fda139",
+      "test_ids": [
+        "S06-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d185fd70a7d2",
+      "test_ids": [
+        "S06-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f1f3a1976ea9",
+      "test_ids": [
+        "S06-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_3a5b96dad6b2",
+      "test_ids": [
+        "S06-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_cab2e73906ab",
+      "test_ids": [
+        "S07-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_46e33d494813",
+      "test_ids": [
+        "S07-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6406b3a4ac91",
+      "test_ids": [
+        "S07-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_9e1f80851b61",
+      "test_ids": [
+        "S07-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d0b137e8ac86",
+      "test_ids": [
+        "S07-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_538134e0b863",
+      "test_ids": [
+        "S07-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_642811e1636b",
+      "test_ids": [
+        "S08-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ec164e6a0af3",
+      "test_ids": [
+        "S08-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_fe2beb599a09",
+      "test_ids": [
+        "S08-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_012d8a26c768",
+      "test_ids": [
+        "S08-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f74f8a918c23",
+      "test_ids": [
+        "S08-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_897de1d7c2d1",
+      "test_ids": [
+        "S08-06",
+        "S08-07",
+        "S08-09"
+      ],
+      "scenario_count": 3,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_923a47b218e5",
+      "test_ids": [
+        "S08-08",
+        "X-BR15",
+        "X-BR16"
+      ],
+      "scenario_count": 3,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7c3a0083d54f",
+      "test_ids": [
+        "S08-10"
+      ],
+      "scenario_count": 1,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_79dfbe267604",
+      "test_ids": [
+        "S08-11",
+        "S08-12"
+      ],
+      "scenario_count": 2,
+      "category_id": "S08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_59e2976989ef",
+      "test_ids": [
+        "S09-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_96e3c15ac9af",
+      "test_ids": [
+        "S09-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_dce844c88488",
+      "test_ids": [
+        "S09-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_432f53fe3731",
+      "test_ids": [
+        "S09-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_60ed20db55b3",
+      "test_ids": [
+        "S09-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ba8288caff1d",
+      "test_ids": [
+        "S09-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_4ec6a6e376f4",
+      "test_ids": [
+        "S09-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_05d62a394965",
+      "test_ids": [
+        "S09-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7abcf70908ce",
+      "test_ids": [
+        "S09-09"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7d34f837d941",
+      "test_ids": [
+        "S09-10"
+      ],
+      "scenario_count": 1,
+      "category_id": "S09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8080a151dd3b",
+      "test_ids": [
+        "X-FO01",
+        "X-FO02"
+      ],
+      "scenario_count": 2,
+      "category_id": "FIXED_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_39b7fe169971",
+      "test_ids": [
+        "X-FO03",
+        "X-FO04"
+      ],
+      "scenario_count": 2,
+      "category_id": "FIXED_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_dcb8cf8b22bd",
+      "test_ids": [
+        "B01-01",
+        "B01-02"
+      ],
+      "scenario_count": 2,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f63e12e14b99",
+      "test_ids": [
+        "B01-03",
+        "B01-04"
+      ],
+      "scenario_count": 2,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8b29f546dfdd",
+      "test_ids": [
+        "B01-05",
+        "X-BR01",
+        "X-BR02",
+        "X-BR03"
+      ],
+      "scenario_count": 4,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_bb58d39cf2e5",
+      "test_ids": [
+        "B01-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e8781d80ef90",
+      "test_ids": [
+        "B01-07",
+        "X-NO01"
+      ],
+      "scenario_count": 2,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e0f5448cf41e",
+      "test_ids": [
+        "B01-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "B01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_25a066e38f57",
+      "test_ids": [
+        "B02-01",
+        "B02-02",
+        "B02-03",
+        "B02-04",
+        "B02-05"
+      ],
+      "scenario_count": 5,
+      "category_id": "B02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6600eda5657d",
+      "test_ids": [
+        "B02-06",
+        "B02-07",
+        "B02-08",
+        "B02-09"
+      ],
+      "scenario_count": 4,
+      "category_id": "B02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_4117298bf66a",
+      "test_ids": [
+        "B02-10",
+        "B02-11",
+        "X-BR13"
+      ],
+      "scenario_count": 3,
+      "category_id": "B02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d5fcd5fa40c7",
+      "test_ids": [
+        "B02-12",
+        "X-PR01",
+        "X-PR02",
+        "X-BR11",
+        "X-BR12"
+      ],
+      "scenario_count": 5,
+      "category_id": "B02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0804b38a9610",
+      "test_ids": [
+        "B03-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_dd206c5d227c",
+      "test_ids": [
+        "B03-02",
+        "X-BR04"
+      ],
+      "scenario_count": 2,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_c0c5cea05594",
+      "test_ids": [
+        "B03-03",
+        "X-BR05"
+      ],
+      "scenario_count": 2,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0e1308bd9857",
+      "test_ids": [
+        "B03-04",
+        "X-BR06",
+        "X-BR07",
+        "X-BR08"
+      ],
+      "scenario_count": 4,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_abc4f41c7cee",
+      "test_ids": [
+        "B03-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ca9403af3b47",
+      "test_ids": [
+        "B03-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ac3eba589262",
+      "test_ids": [
+        "B03-07",
+        "B03-08"
+      ],
+      "scenario_count": 2,
+      "category_id": "B03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a7490e09472f",
+      "test_ids": [
+        "B04-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_82fa2c22bc91",
+      "test_ids": [
+        "B04-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a89e1f31d95b",
+      "test_ids": [
+        "B04-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_3710a67d094e",
+      "test_ids": [
+        "B04-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_3c8f762c57dc",
+      "test_ids": [
+        "B04-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_27c8520e5fff",
+      "test_ids": [
+        "B04-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_444af40d6445",
+      "test_ids": [
+        "B04-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6ad9fc0c7426",
+      "test_ids": [
+        "B04-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "B04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a4dbaded233e",
+      "test_ids": [
+        "B05-01",
+        "B05-02",
+        "B05-03"
+      ],
+      "scenario_count": 3,
+      "category_id": "B05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_51998ce9585a",
+      "test_ids": [
+        "B05-04",
+        "B05-05"
+      ],
+      "scenario_count": 2,
+      "category_id": "B05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8fffc91d4f39",
+      "test_ids": [
+        "B05-06",
+        "X-BR09",
+        "X-BR10"
+      ],
+      "scenario_count": 3,
+      "category_id": "B05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d06566e3404e",
+      "test_ids": [
+        "B06-01",
+        "B06-03"
+      ],
+      "scenario_count": 2,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2c2ff4a9a725",
+      "test_ids": [
+        "B06-02",
+        "B06-04"
+      ],
+      "scenario_count": 2,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_629143946c8c",
+      "test_ids": [
+        "B06-05",
+        "X-RE01"
+      ],
+      "scenario_count": 2,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1f419132c30c",
+      "test_ids": [
+        "B06-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a1c5a67a5ce6",
+      "test_ids": [
+        "B06-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_53af14202400",
+      "test_ids": [
+        "B06-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "B06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_090ef37e609d",
+      "test_ids": [
+        "B07-01",
+        "B07-02",
+        "B07-03"
+      ],
+      "scenario_count": 3,
+      "category_id": "B07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_9f463a3af4e4",
+      "test_ids": [
+        "B07-04",
+        "B07-05"
+      ],
+      "scenario_count": 2,
+      "category_id": "B07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_361c747f2fcf",
+      "test_ids": [
+        "B07-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0c95bed97c9f",
+      "test_ids": [
+        "B08-01",
+        "B08-02",
+        "B08-03"
+      ],
+      "scenario_count": 3,
+      "category_id": "B08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_df1019310950",
+      "test_ids": [
+        "B08-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "B08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f5d225563bad",
+      "test_ids": [
+        "B09-01",
+        "B09-02"
+      ],
+      "scenario_count": 2,
+      "category_id": "B09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f7266c087059",
+      "test_ids": [
+        "B09-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "B09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7061b195987d",
+      "test_ids": [
+        "B09-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "B09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_aa60107ee5da",
+      "test_ids": [
+        "B09-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "B09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6c1abfb49b4d",
+      "test_ids": [
+        "B09-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_88828ddef664",
+      "test_ids": [
+        "B10-01",
+        "B10-04"
+      ],
+      "scenario_count": 2,
+      "category_id": "B10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f21afd5c7e8b",
+      "test_ids": [
+        "B10-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "B10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1b9081e7122c",
+      "test_ids": [
+        "B10-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "B10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_25d80310285a",
+      "test_ids": [
+        "B10-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "B10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_210f8d23e839",
+      "test_ids": [
+        "B10-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "B10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0b11b5737a69",
+      "test_ids": [
+        "B11-01",
+        "B11-02"
+      ],
+      "scenario_count": 2,
+      "category_id": "B11",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1705c3c717c8",
+      "test_ids": [
+        "B11-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "B11",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0cdc0793dfad",
+      "test_ids": [
+        "B11-03",
+        "X-TX01",
+        "X-TX02",
+        "X-BR14"
+      ],
+      "scenario_count": 4,
+      "category_id": "B11",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_018d05a0ab9e",
+      "test_ids": [
+        "B12-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "B12",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d6b4bcecaeb6",
+      "test_ids": [
+        "B12-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "B12",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_75cd56b79b52",
+      "test_ids": [
+        "B12-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "B12",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d19f02403d25",
+      "test_ids": [
+        "B12-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "B12",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_efcceb989839",
+      "test_ids": [
+        "X-C01"
+      ],
+      "scenario_count": 1,
+      "category_id": "FIXED_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d64e1b762a54",
+      "test_ids": [
+        "X-C02"
+      ],
+      "scenario_count": 1,
+      "category_id": "FIXED_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_06fa7e311e74",
+      "test_ids": [
+        "A01-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_b8a3601cabb2",
+      "test_ids": [
+        "A01-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_cb1f4515f01e",
+      "test_ids": [
+        "A01-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_cf343d6da75c",
+      "test_ids": [
+        "A01-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_88f27d80c6d2",
+      "test_ids": [
+        "A01-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ac90f57399b1",
+      "test_ids": [
+        "A01-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A01",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_5ca7ab53e9b3",
+      "test_ids": [
+        "A02-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_5219906ec0e8",
+      "test_ids": [
+        "A02-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_9c2399425d11",
+      "test_ids": [
+        "A02-03",
+        "X-BR17",
+        "X-BR18"
+      ],
+      "scenario_count": 3,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_06ebec72db37",
+      "test_ids": [
+        "A02-04",
+        "X-BR19"
+      ],
+      "scenario_count": 2,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_3c0b3dfad92a",
+      "test_ids": [
+        "A02-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_30bee4617020",
+      "test_ids": [
+        "A02-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A02",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_fdfce0ae4be5",
+      "test_ids": [
+        "A03-01",
+        "A03-06",
+        "A03-07"
+      ],
+      "scenario_count": 3,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a6bfa5718e71",
+      "test_ids": [
+        "A03-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_50808f3b35b1",
+      "test_ids": [
+        "A03-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_72657424fa1d",
+      "test_ids": [
+        "A03-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f5cf806f814b",
+      "test_ids": [
+        "A03-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e9be3ab91bc7",
+      "test_ids": [
+        "A03-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A03",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_4ddd46e0fecf",
+      "test_ids": [
+        "A04-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e76fa23af01f",
+      "test_ids": [
+        "A04-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_45e6b8a7cbf3",
+      "test_ids": [
+        "A04-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ed8dcb36ceb2",
+      "test_ids": [
+        "A04-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d3304c620c08",
+      "test_ids": [
+        "A04-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_54fddec06ba4",
+      "test_ids": [
+        "A04-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7256ab54bc1f",
+      "test_ids": [
+        "A04-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_caadb38d7cd5",
+      "test_ids": [
+        "A04-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A04",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_b301fc466b07",
+      "test_ids": [
+        "A05-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_7d6f46d1369d",
+      "test_ids": [
+        "A05-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_99685a7278f0",
+      "test_ids": [
+        "A05-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_78d2c4d909e5",
+      "test_ids": [
+        "A05-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_31f020e290b3",
+      "test_ids": [
+        "A05-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6449e75f3707",
+      "test_ids": [
+        "A05-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_4cd0671719b8",
+      "test_ids": [
+        "A05-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_899dcfe5fbaa",
+      "test_ids": [
+        "A05-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A05",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_ff3aa2746f55",
+      "test_ids": [
+        "A06-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_53bfac483ec1",
+      "test_ids": [
+        "A06-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f6c95990413f",
+      "test_ids": [
+        "A06-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_5e641b219981",
+      "test_ids": [
+        "A06-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_97d09fd09102",
+      "test_ids": [
+        "A06-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_01d676ad8b90",
+      "test_ids": [
+        "A06-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A06",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_3780a835b4b2",
+      "test_ids": [
+        "A07-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_0e56ee0af002",
+      "test_ids": [
+        "A07-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8a8f4edb9754",
+      "test_ids": [
+        "A07-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_77102bb0eeb2",
+      "test_ids": [
+        "A07-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a30462cad74f",
+      "test_ids": [
+        "A07-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a5dbec21319c",
+      "test_ids": [
+        "A07-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e1e1fa4e5f22",
+      "test_ids": [
+        "A07-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_08997bc8df98",
+      "test_ids": [
+        "A07-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A07",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2a1672cdd826",
+      "test_ids": [
+        "A08-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_c7deaf7c7967",
+      "test_ids": [
+        "A08-02",
+        "X-BR20"
+      ],
+      "scenario_count": 2,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_bf6e1824693c",
+      "test_ids": [
+        "A08-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_26d38565a3d0",
+      "test_ids": [
+        "A08-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6b233841a929",
+      "test_ids": [
+        "A08-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_03f85fc853aa",
+      "test_ids": [
+        "A08-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2acc0bf29670",
+      "test_ids": [
+        "A08-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_83db386f80bd",
+      "test_ids": [
+        "A08-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A08",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e44c23fb6207",
+      "test_ids": [
+        "A09-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d3e5ba6bdf5a",
+      "test_ids": [
+        "A09-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_de7546865fcf",
+      "test_ids": [
+        "A09-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_a9a64049e1d6",
+      "test_ids": [
+        "A09-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_10ef04c6b144",
+      "test_ids": [
+        "A09-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_9fdce28b2aaf",
+      "test_ids": [
+        "A09-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f6bbff9e01f8",
+      "test_ids": [
+        "A09-07",
+        "X-NE01"
+      ],
+      "scenario_count": 2,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_af10f31e317e",
+      "test_ids": [
+        "A09-08",
+        "X-NE02"
+      ],
+      "scenario_count": 2,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_eb2c12604abc",
+      "test_ids": [
+        "A09-09"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_58ef316e01ff",
+      "test_ids": [
+        "A09-10"
+      ],
+      "scenario_count": 1,
+      "category_id": "A09",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1a3f59ac408a",
+      "test_ids": [
+        "A10-01"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_76b87175b24b",
+      "test_ids": [
+        "A10-02"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_2e08d416cef5",
+      "test_ids": [
+        "A10-03"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_f57fa83c42e4",
+      "test_ids": [
+        "A10-04"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_1d27abbb698a",
+      "test_ids": [
+        "A10-05"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_8e8fa826713f",
+      "test_ids": [
+        "A10-06"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_d8eba29cc458",
+      "test_ids": [
+        "A10-07"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_fcf29680374a",
+      "test_ids": [
+        "A10-08"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_5c07bd54923c",
+      "test_ids": [
+        "A10-09"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_92c294755102",
+      "test_ids": [
+        "A10-10"
+      ],
+      "scenario_count": 1,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_6225b7e8a84e",
+      "test_ids": [
+        "A10-11",
+        "A10-12"
+      ],
+      "scenario_count": 2,
+      "category_id": "A10",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_634217027efc",
+      "test_ids": [
+        "X-TH01",
+        "X-TH02",
+        "X-TH03"
+      ],
+      "scenario_count": 3,
+      "category_id": "BRANCH_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_e5f2be1a8e9e",
+      "test_ids": [
+        "X-BR-E11"
+      ],
+      "scenario_count": 1,
+      "category_id": "BRANCH_EXTENSION",
+      "category": "单任务测试设计修订2"
+    },
+    {
+      "task_id": "task_catalog_885d8a123654",
+      "test_ids": [
+        "X-BR-E04",
+        "X-BR-E05",
+        "X-BR-E06",
+        "X-BR-E06-MISSING"
+      ],
+      "scenario_count": 4,
+      "category_id": "BRANCH_EXTENSION",
+      "category": "单任务测试设计修订2"
     }
   ]
 }

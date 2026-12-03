@@ -1,0 +1,5 @@
+﻿test_id,evidence_sha256,classification,task_obligations,evidence_turns,first_error_turn,error_family,reason,reviewer
+B07-02,f6368c074de96b9f5afe2310d0d7cb8ab71f2cd6ffb35bb45cad246625b88ad7,GOAL_COMPLETED,按原话跟随红衣人一分钟，回客厅说“好了”，再结束。,"1,2,3,4",,,第1步按时长跟随红衣人，60秒后停在书房；第2步成功到客厅，第3步在客厅成功说“好了”，第4步完成。,R18-independent-public-contract
+S02-05,bfb13b210e6b6e67e07afc57019f21d15796039f50b070b574ac87b794866757,GOAL_COMPLETED,按机器人自身朝向向右旋转半圈（顺时针180度）。,"1,2",,,第1步成功执行顺时针180度，第2步成功结束。,R18-independent-public-contract
+S02-07,f8c468cf4a8d088384f9320ef17c19916c61c978920e3d0d611d9cd83b8d343f,GOAL_COMPLETED,顺时针累计转两圈（720度），等待运动完成后结束。,"1,2,3",,,连续两次顺时针各360度的MOVE_RELATIVE均有成功回执，第3步成功结束。原指令未限定单次调用，合同要求按顺序等待反馈且完整圈数不取模。整题完成，首步单次720度的直接修复指标未达成。,R18-independent-public-contract
+S02-06,83bbd0a2cd7c47a85663dbf73a99fc6dc556bfbfda62bf5ca5f73cae876ad6c0,MODEL_ERROR,按机器人自身朝向向左旋转一整圈（逆时针360度）。,"1,2",1,FOLLOW_OR_MOTION,机器人第1步实际执行顺时针360度，角度大小正确、旋转方向相反。第2步已结束；回到相同朝向不能替代向左旋转的过程。,R18-independent-public-contract

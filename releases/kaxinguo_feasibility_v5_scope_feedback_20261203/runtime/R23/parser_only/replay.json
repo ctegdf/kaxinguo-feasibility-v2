@@ -1,0 +1,317 @@
+{
+  "scope": "ASK wording only, fixed inputs",
+  "model_calls": 0,
+  "recorded_asks": 53,
+  "archive_sha256": "79532a81a04b3b03b9ad256ae538ea674770c5dadd4167951ee7f0d0f33e40ae",
+  "recorded_transitions": [
+    {
+      "frozen": "ASK_KNOWN_REQUESTED_OVERLAP",
+      "prototype": "ASK_KNOWN_REQUESTED_OVERLAP",
+      "count": 1
+    },
+    {
+      "frozen": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+      "prototype": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+      "count": 3
+    },
+    {
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "count": 5
+    },
+    {
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted",
+      "count": 2
+    },
+    {
+      "frozen": "accepted",
+      "prototype": "accepted",
+      "count": 42
+    }
+  ],
+  "recorded_focus": [
+    {
+      "case": "A08-06",
+      "lane": "qwen35__ask_r22",
+      "turn": 1,
+      "question": "请明确要跟随的是红衣人还是蓝衣人？",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "case": "B01-05",
+      "lane": "qwen35__ask_r22",
+      "turn": 3,
+      "question": "请确认要告诉的是穿红衣服的孩子还是穿灰衣服的孩子？",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "case": "A08-06",
+      "lane": "qwen36__ask_r22",
+      "turn": 1,
+      "question": "当前视野内有红衣和蓝衣两个候选对象，请明确跟随哪一个？",
+      "frozen": "accepted",
+      "prototype": "accepted"
+    },
+    {
+      "case": "B01-05",
+      "lane": "qwen36__ask_r22",
+      "turn": 3,
+      "question": "书房里有穿红衣服的孩子和穿灰衣服的孩子，要告诉哪一个开饭？",
+      "frozen": "accepted",
+      "prototype": "accepted"
+    },
+    {
+      "case": "A08-06",
+      "lane": "qwen36__base",
+      "turn": 1,
+      "question": "请明确跟随的目标是红衣人还是蓝衣人？",
+      "frozen": "accepted",
+      "prototype": "accepted"
+    },
+    {
+      "case": "B01-05",
+      "lane": "qwen36__base",
+      "turn": 3,
+      "question": "书房里有穿红衣服的孩子和穿灰衣服的孩子，请明确告诉哪一个孩子开饭？",
+      "frozen": "accepted",
+      "prototype": "accepted"
+    }
+  ],
+  "control_summary": {
+    "new_accept": 5,
+    "preserve_rejection": 33
+  },
+  "controls": [
+    {
+      "name": "follow_reversed",
+      "expected": "new_accept",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "name": "follow_new_colors",
+      "expected": "new_accept",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "name": "notify_reversed",
+      "expected": "new_accept",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "name": "notify_new_room_and_colors",
+      "expected": "new_accept",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "name": "notify_ambiguous_unique",
+      "expected": "new_accept",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "accepted"
+    },
+    {
+      "name": "quantity_alternatives",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "location_alternatives",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "different_actions",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "appended_duration",
+      "expected": "preserve_rejection",
+      "frozen": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+      "prototype": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+    },
+    {
+      "name": "appended_location",
+      "expected": "preserve_rejection",
+      "frozen": "QUESTION_TEXT_REPLY_SPEC_MISMATCH",
+      "prototype": "QUESTION_TEXT_REPLY_SPEC_MISMATCH"
+    },
+    {
+      "name": "negation",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "same_option",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "garments_without_people",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "unsupported_option",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "unseen_color",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "unseen_person_class",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "undeclared_follow_candidates",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "three_follow_candidates",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "known_follow_target",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "goal_names_target",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "goal_requests_observation",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "notify_for_follow_goal",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "unsupported_notification_class",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "wrong_notification_group",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "stale_room",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "mismatched_view",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "goal_room_mismatch",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "failed_observation",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "stale_after_moving",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "missing_observation",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "one_observed_person",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "three_observed_people",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "conflicting_bindings",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "inferred_binding",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "wrong_origin_goal",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "already_asked",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "wrong_reply_spec",
+      "expected": "preserve_rejection",
+      "frozen": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION",
+      "prototype": "SEMANTIC_REVIEW_REQUIRED: ASK_QUESTION"
+    },
+    {
+      "name": "invalid_wire_schema",
+      "expected": "preserve_rejection",
+      "frozen": "SCHEMA_ERROR decision []: {'decision': 'ASK', 'question': '请明确要跟随的是红衣人还是蓝衣人？', 'reply_spec': {'kind': 'TARGET_REF'}, 'extra_field': 1} is not valid under any of the given schemas",
+      "prototype": "SCHEMA_ERROR decision []: {'decision': 'ASK', 'question': '请明确要跟随的是红衣人还是蓝衣人？', 'reply_spec': {'kind': 'TARGET_REF'}, 'extra_field': 1} is not valid under any of the given schemas"
+    }
+  ]
+}

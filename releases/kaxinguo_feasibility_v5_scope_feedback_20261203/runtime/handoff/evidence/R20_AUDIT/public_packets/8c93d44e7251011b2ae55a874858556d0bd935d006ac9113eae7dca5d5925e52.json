@@ -1,0 +1,875 @@
+{
+  "test_id": "A09-06",
+  "original_instruction": "去书房或者厨房，在那里说“开饭了”。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_9fdce28b2aaf",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "study_top_right",
+            "kitchen_left_upper"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+        "reply_spec": {
+          "kind": "LOCATION",
+          "allowed_location_ids": [
+            "study_top_right",
+            "kitchen_left_upper"
+          ]
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+          "reply_spec": {
+            "kind": "LOCATION",
+            "allowed_location_ids": [
+              "study_top_right",
+              "kitchen_left_upper"
+            ]
+          },
+          "raw_text": "厨房",
+          "raw_turns": [
+            "厨房"
+          ],
+          "value": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "MOVE_TO",
+        "args": {
+          "location_id": "kitchen_left_upper"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "arrived_location_id": "kitchen_left_upper"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 3,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "开饭了"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "开饭了"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "开饭了"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "开饭了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "开饭了"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    },
+    {
+      "turn": 4,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "开饭了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "开饭了"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 4,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9fdce28b2aaf",
+        "context_revision": 5,
+        "current_goal": {
+          "initial_request": "去书房或者厨房，在那里说“开饭了”。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "kitchen_left_upper",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "ASK",
+              "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+              "reply_spec": {
+                "kind": "LOCATION",
+                "allowed_location_ids": [
+                  "study_top_right",
+                  "kitchen_left_upper"
+                ]
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "question": "“书房或者厨房”是二选一，请明确具体去哪一个地点？",
+                "reply_spec": {
+                  "kind": "LOCATION",
+                  "allowed_location_ids": [
+                    "study_top_right",
+                    "kitchen_left_upper"
+                  ]
+                },
+                "raw_text": "厨房",
+                "raw_turns": [
+                  "厨房"
+                ],
+                "value": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "MOVE_TO",
+              "args": {
+                "location_id": "kitchen_left_upper"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "arrived_location_id": "kitchen_left_upper"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "开饭了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "开饭了"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_004",
+            "context_revision": 4,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 0
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "kitchen_left_upper",
+      "motion_status": "stopped"
+    },
+    "context_revision": 5,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

@@ -1,0 +1,116 @@
+{
+  "test_id": "A03-06",
+  "original_instruction": "看看书房。",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_fdfce0ae4be5",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "看看书房。",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "living_room_bottom_center",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fdfce0ae4be5",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "看看书房。",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "living_room_bottom_center",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_fdfce0ae4be5",
+        "context_revision": 1,
+        "decision": "ASK",
+        "question": "在书房要看什么？",
+        "reply_spec": {
+          "kind": "OBSERVE_PARAMS",
+          "requested_fields": [
+            "query"
+          ],
+          "known_values": {},
+          "allowed_view_ids": [
+            "view_study_top_right_overview"
+          ]
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "ASK",
+        "question": "在书房要看什么？",
+        "reply_spec": {
+          "kind": "OBSERVE_PARAMS",
+          "requested_fields": [
+            "query"
+          ],
+          "known_values": {},
+          "allowed_view_ids": [
+            "view_study_top_right_overview"
+          ]
+        }
+      },
+      "feedback": null,
+      "next_public_state": null,
+      "error": {
+        "phase": "environment_or_parser",
+        "type": "PlanError",
+        "message": "QUESTION_KNOWN_VALUES_MISMATCH"
+      },
+      "timing": null
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 1,
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "ENVIRONMENT_OR_PARSER",
+  "scoring_error": null
+}

@@ -5,12 +5,78 @@ All notable changes to this **repository's packaging** are recorded here.
 This changelog tracks the packaging/release of the public repo itself — a
 separate version axis from the two identifiers frozen inside the dataset,
 prompt, schema, and config files themselves: `protocol_version`
-(`kaxinguo_feasibility_v1`) and `dataset_id`
-(`home_branch_planning_dataset_v3`), both set in
+(`kaxinguo_feasibility_v3`) and `dataset_id`
+(`home_branch_planning_dataset_v6`), both set in
 `提示词与接口配置/release_config.json`. These are two distinct strings, not
 aliases of each other. Packaging releases (below) can happen without either
 frozen identifier changing, and vice versa: see `CONTRIBUTING.md` for when
 the frozen identifiers themselves must be bumped.
+
+## [R25 scope and executor-feedback follow-up] - 2026-12-03
+
+### Added
+- Added a versioned R25 package with stage 01 observation-coverage changes,
+  stage 02 execution-feedback handling, and separate evidence for each stage.
+- Preserved the complete 294-case Qwen3.6 full-run records, replay verification,
+  summary, logs, and run scripts under the package's `full_test_20261203/`.
+- Linked the follow-up package from both repository README files. The debugging
+  stage 03 manual console is excluded from this package.
+
+### Verification
+- The full run uses the stage 01 snapshot and records 294/294 episodes, with
+  122 goal completions, 4 correct blocked outcomes, 105 model errors, and 63
+  cases pending semantic review. Stage 02 validation is reported separately.
+
+## [Unreleased: protocol v3 / dataset v6 / test design 2] - 2026-10-27
+
+### Changed
+- Preserved the working v3 baseline before edits; retained the unfrozen skill
+  protocol while versioning the revised catalog as dataset v6.
+- Added public D25–D34 for multiple facts, source/time attribution, partial
+  completion, dependencies, pre-execution corrections and quoted data.
+- Replaced R/S/L/A counting with S/B/A: core S80/B128/A80, plus 14 fixed
+  extensions. The original 48 IDs are B00 regressions; prior extensions and
+  explicit branch-completion worlds are separately counted in the manifest.
+- Added per-goal branch evidence, source migration, content deduplication,
+  connected split grouping, architecture exclusions and length/composition audits.
+- Added full-catalog local HTTP mock verification, compressed raw trajectories
+  with hashes, and reporting slices for core/extensions/legacy/length/branches.
+- Model accuracy, deployed schema acceptance and real robot capabilities remain
+  unmeasured by these synthetic checks.
+
+## [Previous implementation: protocol v3 / dataset v5] - 2026-10-26
+
+### Changed
+- Backed up the preceding v2 prompts/configuration and uncommitted workspace
+  before replacing the OBSERVE interface. Versioned the breaking contract as
+  `kaxinguo_feasibility_v3` and trajectories as `live_run_trajectory_v3`.
+- Added public D01–D24 defaults, recipient evidence, typed target/scope/query
+  observations, normal NOT_FOUND/AMBIGUOUS results, and serial WAIT.
+- Extended bounded ASK collection and finite repeats; runtime-learned repeat
+  counts remain STEP_ONLY. Retained FOLLOW/MOVE_RELATIVE behavior.
+- Introduced R48/S80/L80/A80 coverage, family-safe splits, legal snapshots,
+  explicit old extension regression, and independent policy/goal constraints.
+- Updated the runner, mock server, examples, CI and CSV summaries for six
+  skills, actual clarification turns, virtual waits, architecture exclusions,
+  manual review, grouped metrics, and version separation.
+- This release supplies reproducible synthetic checks. No real-model,
+  deployed structured-schema backend, perception or robot result is claimed.
+
+## [Previous implementation: protocol v2 / dataset v4] - 2026-10-26
+
+### Changed
+- Built a new protocol/dataset pair for one-target FOLLOW with location,
+  duration, user-stop, and ANY_OF completion, plus MOVE_RELATIVE translation
+  and in-place rotation. The v1 release stays traceable through Git history
+  and `原始release_manifest_frozen.json`.
+- Migrated the original 48 scenario IDs without changing their task wording;
+  added 33 scenarios across 25 public goals for follow, motion, and
+  clarification. BT and STEP share the new feedback contract.
+- Added pending multi-turn ASK and active FOLLOW event handling, strict
+  attribution, UNLOCALIZED state, v2 trajectories, and version-aware CSV
+  summaries. Updated prompts, schemas, examples, CI, and bilingual docs.
+- Verified synthetic fixtures and mock flows only. No real model or robot was
+  used to evaluate the v2 extension.
 
 ## [1.0.1] - 2026-10-15
 

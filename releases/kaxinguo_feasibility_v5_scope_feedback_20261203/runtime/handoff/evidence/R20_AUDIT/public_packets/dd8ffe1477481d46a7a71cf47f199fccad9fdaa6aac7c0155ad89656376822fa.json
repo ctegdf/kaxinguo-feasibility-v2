@@ -1,0 +1,613 @@
+{
+  "test_id": "B07-04",
+  "original_instruction": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+  "initial_public_state": {
+    "protocol_version": "kaxinguo_feasibility_v5",
+    "task_id": "task_catalog_9f463a3af4e4",
+    "context_revision": 1,
+    "current_goal": {
+      "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+      "constraints": [],
+      "completion_description": null
+    },
+    "task_context": {
+      "start_location_id": "study_top_right",
+      "resolved_entities": {
+        "locations": [],
+        "return_location_id": null,
+        "follow_target_ref": null
+      }
+    },
+    "robot_state": {
+      "current_location_id": "study_top_right",
+      "motion_status": "stopped"
+    },
+    "events": [],
+    "runtime": {
+      "state": "DECIDING",
+      "active_call_id": null
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 1,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        },
+        "events": [],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 1,
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "红衣人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "living_room_bottom_center"
+              }
+            ]
+          }
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "红衣人",
+          "completion_reason": "REACHED_LOCATION",
+          "triggered_condition_index": 1,
+          "arrived_location_id": "living_room_bottom_center"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 0,
+        "completed_at_seconds": 20
+      }
+    },
+    {
+      "turn": 2,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 2,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 2,
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "到了"
+        }
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "CALL",
+        "skill": "SAY",
+        "args": {
+          "text": "到了"
+        }
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "spoken_text": "到了"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "到了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "到了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 20,
+        "completed_at_seconds": 20
+      }
+    },
+    {
+      "turn": 3,
+      "public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 3,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "到了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "到了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "DECIDING",
+          "active_call_id": null
+        }
+      },
+      "proposal": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 3,
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "unparsed_content": null,
+      "accepted": {
+        "decision": "FINISH",
+        "outcome": "completed",
+        "message": "任务完成。"
+      },
+      "feedback": {
+        "status": "SUCCESS",
+        "data": {
+          "outcome": "completed"
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        }
+      },
+      "next_public_state": {
+        "protocol_version": "kaxinguo_feasibility_v5",
+        "task_id": "task_catalog_9f463a3af4e4",
+        "context_revision": 4,
+        "current_goal": {
+          "initial_request": "跟着红衣人，到客厅或满一分钟任一先到就停；因到达停止说“到了”，因到时停止说“时间到了”",
+          "constraints": [],
+          "completion_description": null
+        },
+        "task_context": {
+          "start_location_id": "study_top_right",
+          "resolved_entities": {
+            "locations": [],
+            "return_location_id": null,
+            "follow_target_ref": null
+          }
+        },
+        "robot_state": {
+          "current_location_id": "living_room_bottom_center",
+          "motion_status": "stopped"
+        },
+        "events": [
+          {
+            "event_id": "event_001",
+            "context_revision": 1,
+            "decision": {
+              "decision": "CALL",
+              "skill": "FOLLOW",
+              "args": {
+                "target_ref": "红衣人",
+                "stop_condition": {
+                  "kind": "ANY_OF",
+                  "conditions": [
+                    {
+                      "kind": "DURATION",
+                      "duration_seconds": 60
+                    },
+                    {
+                      "kind": "REACH_LOCATION",
+                      "location_id": "living_room_bottom_center"
+                    }
+                  ]
+                }
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "followed_target_ref": "红衣人",
+                "completion_reason": "REACHED_LOCATION",
+                "triggered_condition_index": 1,
+                "arrived_location_id": "living_room_bottom_center"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_002",
+            "context_revision": 2,
+            "decision": {
+              "decision": "CALL",
+              "skill": "SAY",
+              "args": {
+                "text": "到了"
+              }
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "spoken_text": "到了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          },
+          {
+            "event_id": "event_003",
+            "context_revision": 3,
+            "decision": {
+              "decision": "FINISH",
+              "outcome": "completed",
+              "message": "任务完成。"
+            },
+            "result": {
+              "status": "SUCCESS",
+              "data": {
+                "outcome": "completed"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              }
+            }
+          }
+        ],
+        "runtime": {
+          "state": "FINISHED",
+          "active_call_id": null
+        }
+      },
+      "error": null,
+      "timing": {
+        "started_at_seconds": 20,
+        "completed_at_seconds": 20
+      }
+    }
+  ],
+  "final_state": {
+    "robot_state": {
+      "current_location_id": "living_room_bottom_center",
+      "motion_status": "stopped"
+    },
+    "context_revision": 4,
+    "runtime": {
+      "state": "FINISHED",
+      "active_call_id": null
+    }
+  },
+  "execution_outcome": "FINISHED",
+  "scoring_error": null
+}

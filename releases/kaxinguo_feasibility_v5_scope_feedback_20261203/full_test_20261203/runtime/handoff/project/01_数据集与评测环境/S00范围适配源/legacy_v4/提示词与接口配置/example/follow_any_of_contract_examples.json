@@ -1,0 +1,131 @@
+{
+  "authorship": "SYNTHETIC_CONTRACT_EXAMPLES_NOT_MODEL_TRAJECTORIES",
+  "ask_known_stop_examples": [
+    {
+      "decision": {
+        "decision": "ASK",
+        "question": "要跟随谁？",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "target_ref"
+          ],
+          "known_values": {
+            "stop_condition": {
+              "kind": "ANY_OF",
+              "conditions": [
+                {
+                  "kind": "DURATION",
+                  "duration_seconds": 60
+                },
+                {
+                  "kind": "REACH_LOCATION",
+                  "location_id": "study_top_right"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "decision": {
+        "decision": "ASK",
+        "question": "要跟随谁？",
+        "reply_spec": {
+          "kind": "FOLLOW_PARAMS",
+          "requested_fields": [
+            "target_ref"
+          ],
+          "known_values": {
+            "stop_condition": {
+              "kind": "ANY_OF",
+              "conditions": [
+                {
+                  "kind": "REACH_LOCATION",
+                  "location_id": "study_top_right"
+                },
+                {
+                  "kind": "DURATION",
+                  "duration_seconds": 60
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "decision": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "穿红衣服的人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              },
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "study_top_right"
+              }
+            ]
+          }
+        }
+      },
+      "completed_result": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "穿红衣服的人",
+          "completion_reason": "REACHED_LOCATION",
+          "triggered_condition_index": 1,
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      }
+    },
+    {
+      "decision": {
+        "decision": "CALL",
+        "skill": "FOLLOW",
+        "args": {
+          "target_ref": "穿红衣服的人",
+          "stop_condition": {
+            "kind": "ANY_OF",
+            "conditions": [
+              {
+                "kind": "REACH_LOCATION",
+                "location_id": "study_top_right"
+              },
+              {
+                "kind": "DURATION",
+                "duration_seconds": 60
+              }
+            ]
+          }
+        }
+      },
+      "completed_result": {
+        "status": "SUCCESS",
+        "data": {
+          "followed_target_ref": "穿红衣服的人",
+          "completion_reason": "REACHED_LOCATION",
+          "triggered_condition_index": 0,
+          "arrived_location_id": "study_top_right"
+        },
+        "robot_state": {
+          "current_location_id": "study_top_right",
+          "motion_status": "stopped"
+        }
+      }
+    }
+  ]
+}

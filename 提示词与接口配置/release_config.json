@@ -1,7 +1,7 @@
 {
-  "protocol_version": "kaxinguo_feasibility_v1",
-  "status": "FROZEN_FOR_FIRST_FEASIBILITY_RUN",
-  "dataset_id": "home_branch_planning_dataset_v3",
+  "protocol_version": "kaxinguo_feasibility_v3",
+  "status": "DEVELOPMENT_V3_TESTSET_REVISION_2",
+  "dataset_id": "home_branch_planning_dataset_v6",
   "model_name": null,
   "endpoint": null,
   "backend_version": null,
@@ -30,5 +30,7 @@
     "bt": "提示词与接口配置/schemas/bt_output.schema.json",
     "step": "提示词与接口配置/schemas/step_output.schema.json"
   },
-  "backend_request_documentation": "https://docs.vllm.ai/en/latest/features/structured_outputs/"
+  "backend_request_documentation": "https://docs.vllm.ai/en/latest/features/structured_outputs/",
+  "observation_semantic_resolution_cases_included": true,
+  "test_design_revision": 2
 }
