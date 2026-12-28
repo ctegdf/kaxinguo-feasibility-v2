@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "status": "FINISHED",
+  "event_count": 4,
+  "effect_counts": {
+    "MOVE_TO": 1,
+    "OBSERVE": 1,
+    "SAY": 1
+  },
+  "spoken": [
+    "没找到"
+  ]
+}

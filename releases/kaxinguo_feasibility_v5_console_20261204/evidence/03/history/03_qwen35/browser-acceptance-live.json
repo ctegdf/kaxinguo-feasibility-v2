@@ -1,0 +1,438 @@
+{
+  "browser": "Firefox",
+  "tested_at": "2026-12-03T07:05:59.464948+00:00",
+  "address": "http://127.0.0.1:51723",
+  "mode": "live",
+  "cases": [
+    {
+      "name": "live_cups_yes",
+      "mode": "live",
+      "instruction": "去厨房看看有没有杯子，有就在厨房说“找到了”，没有就说“没找到”。",
+      "steps": [
+        {
+          "step": 1,
+          "action": "开始规划",
+          "revision": 1,
+          "status": "EXECUTING",
+          "call_id": "event_001",
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "page_status": "第 1 轮 · 等待执行器回报",
+          "page_message": null
+        },
+        {
+          "step": 2,
+          "action": "提交执行回报 '到了厨房'",
+          "revision": 2,
+          "status": "EXECUTING",
+          "call_id": "event_002",
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "这里有没有杯子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": [
+                {
+                  "name": "item",
+                  "ref": "杯子",
+                  "binding": "SET"
+                }
+              ]
+            }
+          },
+          "page_status": "第 2 轮 · 等待执行器回报",
+          "page_message": "执行回执已接收。"
+        },
+        {
+          "step": 3,
+          "action": "提交执行回报 '有'",
+          "revision": 3,
+          "status": "EXECUTING",
+          "call_id": "event_003",
+          "decision": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "找到了"
+            }
+          },
+          "page_status": "第 3 轮 · 等待执行器回报",
+          "page_message": "执行回执已接收。"
+        },
+        {
+          "step": 4,
+          "action": "提交执行回报 '已播报'",
+          "revision": 5,
+          "status": "FINISHED",
+          "call_id": null,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务完成。"
+          },
+          "page_status": "第 4 轮 · 已结束",
+          "page_message": "执行回执已接收。"
+        }
+      ],
+      "session_id": "569ad3df09d14730b3f73aec6d8e4072",
+      "record_path": "sessions/569ad3df09d14730b3f73aec6d8e4072/session.json",
+      "expected": {
+        "observation": true,
+        "spoken_text": "找到了",
+        "outcome": "completed"
+      },
+      "actual": {
+        "status": "FINISHED",
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务完成。"
+        },
+        "event_count": 4,
+        "effects_count": 3,
+        "last_receipt": {
+          "status": "ACCEPTED",
+          "task_id": "task_569ad3df09d14730b3f73aec6d8e4072",
+          "call_id": "event_003",
+          "raw_receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "找到了"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_569ad3df09d14730b3f73aec6d8e4072"
+          },
+          "receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "找到了"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_569ad3df09d14730b3f73aec6d8e4072"
+          }
+        },
+        "location": "kitchen_left_upper"
+      },
+      "first_deviation": null
+    },
+    {
+      "name": "live_cups_no",
+      "mode": "live",
+      "instruction": "去厨房看看有没有杯子，有就在厨房说“找到了”，没有就说“没找到”。",
+      "steps": [
+        {
+          "step": 1,
+          "action": "开始规划",
+          "revision": 1,
+          "status": "EXECUTING",
+          "call_id": "event_001",
+          "decision": {
+            "decision": "CALL",
+            "skill": "MOVE_TO",
+            "args": {
+              "location_id": "kitchen_left_upper"
+            }
+          },
+          "page_status": "第 1 轮 · 等待执行器回报",
+          "page_message": null
+        },
+        {
+          "step": 2,
+          "action": "提交执行回报 '到了厨房'",
+          "revision": 2,
+          "status": "EXECUTING",
+          "call_id": "event_002",
+          "decision": {
+            "decision": "CALL",
+            "skill": "OBSERVE",
+            "args": {
+              "query": {
+                "question": "操作台上有没有杯子？",
+                "answer_type": "BOOLEAN"
+              },
+              "subjects": [
+                {
+                  "name": "item",
+                  "ref": "杯子",
+                  "binding": "SET"
+                }
+              ]
+            }
+          },
+          "page_status": "第 2 轮 · 等待执行器回报",
+          "page_message": "执行回执已接收。"
+        },
+        {
+          "step": 3,
+          "action": "提交执行回报 '无'",
+          "revision": 3,
+          "status": "EXECUTING",
+          "call_id": "event_003",
+          "decision": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "没找到"
+            }
+          },
+          "page_status": "第 3 轮 · 等待执行器回报",
+          "page_message": "执行回执已接收。"
+        },
+        {
+          "step": 4,
+          "action": "提交执行回报 '已播报'",
+          "revision": 5,
+          "status": "FINISHED",
+          "call_id": null,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务完成。"
+          },
+          "page_status": "第 4 轮 · 已结束",
+          "page_message": "执行回执已接收。"
+        }
+      ],
+      "session_id": "12d46f7690644fd4bcd6fb220211ad37",
+      "record_path": "sessions/12d46f7690644fd4bcd6fb220211ad37/session.json",
+      "expected": {
+        "observation": false,
+        "spoken_text": "没找到",
+        "outcome": "completed"
+      },
+      "actual": {
+        "status": "FINISHED",
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务完成。"
+        },
+        "event_count": 4,
+        "effects_count": 3,
+        "last_receipt": {
+          "status": "ACCEPTED",
+          "task_id": "task_12d46f7690644fd4bcd6fb220211ad37",
+          "call_id": "event_003",
+          "raw_receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "没找到"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_12d46f7690644fd4bcd6fb220211ad37"
+          },
+          "receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "没找到"
+              },
+              "robot_state": {
+                "current_location_id": "kitchen_left_upper",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_12d46f7690644fd4bcd6fb220211ad37"
+          }
+        },
+        "location": "kitchen_left_upper"
+      },
+      "first_deviation": null
+    },
+    {
+      "name": "live_ask",
+      "mode": "live",
+      "instruction": "过一会儿说“好了”。先问我需要等几秒。",
+      "steps": [
+        {
+          "step": 1,
+          "action": "开始规划",
+          "revision": 1,
+          "status": "WAITING_USER",
+          "call_id": "event_001",
+          "decision": {
+            "decision": "ASK",
+            "question": "需要等待几秒？",
+            "reply_spec": {
+              "kind": "NUMBER",
+              "quantity": "DURATION_SECONDS"
+            }
+          },
+          "page_status": "第 1 轮 · 等待用户补答",
+          "page_message": null
+        },
+        {
+          "step": 2,
+          "action": "提交用户答复 '3秒'",
+          "revision": 2,
+          "status": "EXECUTING",
+          "call_id": "event_002",
+          "decision": {
+            "decision": "CALL",
+            "skill": "WAIT",
+            "args": {
+              "duration_seconds": 3.0
+            }
+          },
+          "page_status": "第 2 轮 · 等待执行器回报",
+          "page_message": "已接收补答。"
+        },
+        {
+          "step": 3,
+          "action": "提交执行回报 '等了3秒'",
+          "revision": 3,
+          "status": "EXECUTING",
+          "call_id": "event_003",
+          "decision": {
+            "decision": "CALL",
+            "skill": "SAY",
+            "args": {
+              "text": "好了"
+            }
+          },
+          "page_status": "第 3 轮 · 等待执行器回报",
+          "page_message": "执行回执已接收。"
+        },
+        {
+          "step": 4,
+          "action": "提交执行回报 '已播报'",
+          "revision": 5,
+          "status": "FINISHED",
+          "call_id": null,
+          "decision": {
+            "decision": "FINISH",
+            "outcome": "completed",
+            "message": "任务完成。"
+          },
+          "page_status": "第 4 轮 · 已结束",
+          "page_message": "执行回执已接收。"
+        }
+      ],
+      "session_id": "2933a0bfad5c49db8cd883bf5f19ae48",
+      "record_path": "sessions/2933a0bfad5c49db8cd883bf5f19ae48/session.json",
+      "expected": {
+        "assistant_action": "ASK",
+        "reply": "3秒",
+        "next_skill": "WAIT",
+        "outcome": "completed"
+      },
+      "actual": {
+        "status": "FINISHED",
+        "decision": {
+          "decision": "FINISH",
+          "outcome": "completed",
+          "message": "任务完成。"
+        },
+        "event_count": 4,
+        "effects_count": 2,
+        "last_receipt": {
+          "status": "ACCEPTED",
+          "task_id": "task_2933a0bfad5c49db8cd883bf5f19ae48",
+          "call_id": "event_003",
+          "raw_receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "好了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_2933a0bfad5c49db8cd883bf5f19ae48"
+          },
+          "receipt": {
+            "call_id": "event_003",
+            "result": {
+              "data": {
+                "spoken_text": "好了"
+              },
+              "robot_state": {
+                "current_location_id": "living_room_bottom_center",
+                "motion_status": "stopped"
+              },
+              "status": "SUCCESS"
+            },
+            "task_id": "task_2933a0bfad5c49db8cd883bf5f19ae48"
+          }
+        },
+        "location": "living_room_bottom_center"
+      },
+      "first_deviation": null
+    }
+  ],
+  "browser_version": "155.0.1",
+  "browser_teardown_error": "WebDriver DELETE timed out after the three cases passed. Offline replays were verified separately.",
+  "offline_replays": {
+    "live_cups_yes": {
+      "ok": true,
+      "result": {
+        "status": "FINISHED",
+        "event_count": 4,
+        "effect_counts": {
+          "MOVE_TO": 1,
+          "OBSERVE": 1,
+          "SAY": 1
+        },
+        "differences": []
+      },
+      "saved_receipt_rejections": []
+    },
+    "live_cups_no": {
+      "ok": true,
+      "result": {
+        "status": "FINISHED",
+        "event_count": 4,
+        "effect_counts": {
+          "MOVE_TO": 1,
+          "OBSERVE": 1,
+          "SAY": 1
+        },
+        "differences": []
+      },
+      "saved_receipt_rejections": []
+    },
+    "live_ask": {
+      "ok": true,
+      "result": {
+        "status": "FINISHED",
+        "event_count": 4,
+        "effect_counts": {
+          "WAIT": 1,
+          "SAY": 1
+        },
+        "differences": []
+      },
+      "saved_receipt_rejections": []
+    }
+  }
+}

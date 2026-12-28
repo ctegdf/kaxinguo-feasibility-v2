@@ -1,0 +1,512 @@
+{
+  "passed": 32,
+  "cases": [
+    {
+      "case": "navigate",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_navigate",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "arrived_location_id": "kitchen_left_upper"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "navigate_failed",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_navigate_failed",
+        "call_id": "event_001",
+        "result": {
+          "status": "FAILED",
+          "data": {
+            "reason": "没到厨房，仍在客厅",
+            "effects": {},
+            "location_status": "CONFIRMED",
+            "last_confirmed_location_id": "living_room_bottom_center"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "navigate_unknown",
+      "status": "NEEDS_INPUT",
+      "missing": [
+        "location"
+      ]
+    },
+    {
+      "case": "wait",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_wait",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "elapsed_seconds": 18,
+            "completion_reason": "DURATION_ELAPSED"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "wait_interrupted",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_wait_interrupted",
+        "call_id": "event_001",
+        "result": {
+          "status": "PARTIAL",
+          "data": {
+            "reason": "等了7秒，故障中断",
+            "effects": {
+              "elapsed_seconds": 7
+            },
+            "location_status": "CONFIRMED",
+            "last_confirmed_location_id": "living_room_bottom_center"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "follow",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_follow",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "followed_target_ref": "红衣人",
+            "completion_reason": "DURATION_ELAPSED",
+            "triggered_condition_index": 0,
+            "elapsed_seconds": 12
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "rotate",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_rotate",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "motion": "ROTATE_CCW",
+            "angle_deg": 90,
+            "completion_reason": "MOTION_COMPLETED"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "rotate_wrong_amount",
+      "status": "REJECTED",
+      "receipt": {
+        "task_id": "task_manual_rotate_wrong_amount",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "motion": "ROTATE_CCW",
+            "angle_deg": 30,
+            "completion_reason": "MOTION_COMPLETED"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "translate",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_translate",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "motion": "FORWARD",
+            "distance_m": 0.5,
+            "completion_reason": "MOTION_COMPLETED"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "say",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_say",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "spoken_text": "找到了"
+          },
+          "robot_state": {
+            "current_location_id": "living_room_bottom_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "count",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_count",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_dining_area_overview",
+              "region_ref": null
+            },
+            "query": {
+              "question": "这里有几个人？",
+              "answer_type": "NUMBER"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "NUMBER",
+              "value": 3
+            },
+            "bindings": [],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围的查询结果为3。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "no_cup",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_no_cup",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_kitchen_overview",
+              "region_ref": null
+            },
+            "query": {
+              "question": "厨房里有没有杯子？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "bindings": [],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "对问题“厨房里有没有杯子？”的观察结果为否。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "unclear",
+      "status": "NEEDS_INPUT",
+      "missing": [
+        "answer_status",
+        "coverage_region"
+      ]
+    },
+    {
+      "case": "shortage",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_shortage",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "INSUFFICIENT",
+              "view_id": "view_dining_area_overview",
+              "region_ref": "TABLETOP_LEFT"
+            },
+            "query": {
+              "question": "餐桌上有没有杯子？",
+              "answer_type": "BOOLEAN"
+            },
+            "subjects": [],
+            "answer_status": "INSUFFICIENT_COVERAGE",
+            "answer": {
+              "type": "BOOLEAN",
+              "value": null
+            },
+            "bindings": [],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "实际观察范围不足，无法回答本次问题。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "empty_text",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_empty_text",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "WORK_AREA"
+            },
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "bindings": [],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "对象存在，但没有文字。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "missing",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_missing",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_kitchen_work_area",
+              "region_ref": "WORK_AREA"
+            },
+            "query": {
+              "question": "通知卡上写着什么文字？",
+              "answer_type": "TEXT"
+            },
+            "subjects": [],
+            "answer_status": "REFERENT_NOT_FOUND",
+            "answer": {
+              "type": "TEXT",
+              "value": null
+            },
+            "bindings": [],
+            "location_id": "kitchen_left_upper",
+            "sampled_at_seconds": 0,
+            "summary": "当前指定范围内未找到所需对象。"
+          },
+          "robot_state": {
+            "current_location_id": "kitchen_left_upper",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "empty_list",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_empty_list",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_dining_area_overview",
+              "region_ref": "TABLETOP"
+            },
+            "query": {
+              "question": "餐桌上有哪些种类的物品？",
+              "answer_type": "LIST"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "LIST",
+              "value": [],
+              "item_type": "TEXT"
+            },
+            "bindings": [],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "当前查询没有符合条件的结果。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "record",
+      "status": "ACCEPTED",
+      "receipt": {
+        "task_id": "task_manual_record",
+        "call_id": "event_001",
+        "result": {
+          "status": "SUCCESS",
+          "data": {
+            "coverage": {
+              "status": "COMPLETE",
+              "view_id": "view_dining_area_overview",
+              "region_ref": null
+            },
+            "query": {
+              "question": "红衣孩子现在在做什么？",
+              "answer_type": "RECORD"
+            },
+            "subjects": [],
+            "answer_status": "ANSWERED",
+            "answer": {
+              "type": "RECORD",
+              "value": {
+                "target_ref": "红衣孩子",
+                "description": "画画"
+              }
+            },
+            "bindings": [],
+            "location_id": "dining_area_top_center",
+            "sampled_at_seconds": 0,
+            "summary": "target_ref：红衣孩子；description：画画。"
+          },
+          "robot_state": {
+            "current_location_id": "dining_area_top_center",
+            "motion_status": "stopped"
+          }
+        }
+      }
+    },
+    {
+      "case": "dog_present",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "dog_absent",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "dog_coverage_shortage",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "glass",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "tripod_without_subjects",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "kaleidoscope_count",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "unusual_object",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "partial_toy_view",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "self_to_bedroom",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "person_to_bedroom",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "person_for_minute",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "self_missing_stop",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "person_missing_stop",
+      "status": "ACCEPTED"
+    },
+    {
+      "case": "ambiguous_target",
+      "status": "ACCEPTED"
+    }
+  ]
+}

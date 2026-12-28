@@ -2,9 +2,17 @@
 
 本项目比较一次生成行为树的 BT 与每次收到完成事件后输出一个决策的 STEP。当前协议为尚未冻结的 `kaxinguo_feasibility_v3`，数据集为 `home_branch_planning_dataset_v6`，采用测试设计修订 2。
 
-## 最新单任务优化包
+## R25 调试台与模型实测
 
-[R25 观察范围与执行回执优化包](releases/kaxinguo_feasibility_v5_scope_feedback_20261203/README.md)收录后续阶段 01/02 的实现及 2026-12-03 全量实测。全量实测基于阶段 01 快照，记录 294/294 题；阶段 02 的验证证据单独保存。仍在调试的阶段 03 人工控制台没有纳入此包。
+| 日期 | 发布包 | 内容 |
+| --- | --- | --- |
+| 2026-12-24 | [Qwen4 与 Qwen3.6 对比报告](releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md) | 同题四组共 1,176 条轨迹，[Excel 明细](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen4与Qwen3.6_四组对比.xlsx)与[离线复核方法](releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md) |
+| 2026-12-04 | [中文调试台](releases/kaxinguo_feasibility_v5_console_20261204/README.md) | 阶段 03 的网页、命令行、语义地图、执行回报和会话回放，可用预置决策离线体验 |
+| 2026-12-03 | [观察范围与执行回执](releases/kaxinguo_feasibility_v5_scope_feedback_20261203/README.md) | 阶段 01 的 294 题实测和阶段 02 的回执验证 |
+
+12 月 24 日四组实验均使用阶段 01 快照，每步最多输出 2,048 个词元。关闭思考时，Qwen4 和 Qwen3.6 分别自动确认正确 **146/294** 和 **127/294**。开启思考时分别为 **151/294** 和 **125/294**。确认正确包括目标达成和正确受阻，AI 补充复核单独统计。开启思考时的差距集中在发生截断的题目上。
+
+## 根目录 v3 测试集
 
 固定蓝图为 **288 条核心场景＋14 条固定扩展**。核心一级分类仅保留 S80（简单子技能）、B128（新增分支／长程80＋原始回归48）、A80（模糊语义／能力边界）。每条场景只计入一个一级分类。前轮33条 FOLLOW／MOVE_RELATIVE 与额外补分支场景分别保留，不挤占核心和固定扩展；实际总量、分类与全部ID见 [catalog_manifest.json](数据集及参考计划/catalog_manifest.json)。
 

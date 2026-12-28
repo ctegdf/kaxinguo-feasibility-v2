@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>开心果单任务联调</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/semantic-map.css">
+  <script src="/semantic-map.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <h1>开心果单任务联调</h1>
+      <button id="new-session" class="quiet" type="button" hidden>新会话</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+    <div id="start-layout" class="start-layout">
+    <section id="start-panel" class="start-panel" aria-labelledby="start-heading">
+      <h2 id="start-heading">开始会话</h2>
+      <form id="start-form">
+        <fieldset id="start-fields" disabled>
+          <div class="grid-two">
+            <label>起点<select id="start-location" required></select></label>
+            <label>规划模式<select id="session-mode">
+              <option value="live">真实模型</option>
+              <option value="fixed">预置决策</option>
+            </select></label>
+            <label id="model-field">模型<select id="model"></select></label>
+            <label id="scenario-field" hidden>验收场景<select id="fixed-scenario"></select></label>
+          </div>
+          <label for="instruction">任务原文</label>
+          <textarea id="instruction" rows="4" required></textarea>
+          <div class="actions">
+            <button id="start-session" class="primary" type="submit">开始规划</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+    <aside id="map-panel"></aside>
+    </div>
+
+    <section id="session-panel" aria-label="当前会话" hidden>
+      <div class="task-strip">
+        <div>
+          <p class="caption">任务原文</p>
+          <p id="task-instruction" class="task-instruction"></p>
+        </div>
+        <span id="mode-badge" class="tag"></span>
+      </div>
+      <div class="work-grid">
+        <section aria-labelledby="round-heading" class="round">
+          <div class="heading-row">
+            <h2 id="round-heading">本轮决定</h2>
+            <span id="session-status" class="status" aria-live="polite"></span>
+          </div>
+          <div id="decision"></div>
+          <section id="reply-panel" class="input-panel" hidden>
+            <h3>用户答复</h3>
+            <p id="ask-progress" class="minor" hidden></p>
+            <form id="reply-form">
+              <label for="reply-text">自然语言补答</label>
+              <textarea id="reply-text" rows="2" required></textarea>
+              <div class="actions"><button id="submit-reply" class="primary" type="submit">提交答复</button></div>
+            </form>
+          </section>
+          <section id="report-panel" class="input-panel" hidden>
+            <h3>模拟执行器回报</h3>
+            <form id="report-form">
+              <div id="report-fields" class="grid-two"></div>
+              <div class="actions"><button id="submit-report" class="primary" type="submit">提交回报</button></div>
+            </form>
+            <details id="raw-details">
+              <summary>原始回执</summary>
+              <form id="raw-form">
+                <label for="raw-receipt">完整 JSON 回执</label>
+                <textarea id="raw-receipt" rows="6" spellcheck="false" required></textarea>
+                <div class="actions"><button id="submit-raw" type="submit">提交原始回执</button></div>
+              </form>
+            </details>
+            <div class="actions tools">
+              <button id="query-call" type="button">核查原调用</button>
+              <button id="speak-timeout" type="button" hidden>模拟已播报，回执超时</button>
+            </div>
+          </section>
+          <div id="resume-panel" class="actions" hidden>
+            <button id="resume-model" type="button">继续规划</button>
+          </div>
+        </section>
+
+        <aside id="session-sidebar" class="session-context" aria-labelledby="context-heading">
+          <h2 id="context-heading">会话状态</h2>
+          <dl class="facts">
+            <div><dt>当前位置</dt><dd id="current-location"></dd></div>
+            <div><dt>位置可信度</dt><dd id="location-status"></dd></div>
+            <div id="last-location-row" hidden><dt>上次确认位置</dt><dd id="last-confirmed-location"></dd></div>
+            <div><dt>虚拟用时</dt><dd id="elapsed-time"></dd></div>
+            <div><dt>待处理调用</dt><dd id="active-call"></dd></div>
+          </dl>
+          <section id="observation" class="observation" aria-labelledby="observation-heading" hidden>
+            <h3 id="observation-heading">最近观察</h3>
+            <dl class="facts">
+              <div><dt>模型问句</dt><dd id="observed-question"></dd></div>
+              <div><dt>实际覆盖</dt><dd id="observed-coverage"></dd></div>
+              <div><dt>观察回报</dt><dd id="observed-answer"></dd></div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+
+      <section class="history-band" aria-labelledby="history-heading">
+        <div class="heading-row">
+          <h2 id="history-heading">会话经过</h2>
+          <details id="record-details">
+            <summary>会话记录</summary>
+            <p><code id="session-id"></code></p>
+            <p><code id="record-path"></code></p>
+          </details>
+        </div>
+        <div id="history"></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

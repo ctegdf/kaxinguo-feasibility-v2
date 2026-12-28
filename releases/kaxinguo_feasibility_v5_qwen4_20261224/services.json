@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-24T08:16:33.679464+00:00",
+  "qwen4": {
+    "/version": {
+      "version": "0.1.dev26393+gf247de72b",
+      "rust_frontend_version": "0.1.dev26393+gf247de72b"
+    },
+    "/v1/models": {
+      "object": "list",
+      "data": [
+        {
+          "id": "qwen4-35b-a3b-fp8",
+          "object": "model",
+          "created": 1798100143,
+          "owned_by": "vllm-frontend-rs",
+          "root": "/models/Qwen4-35B-A3B-FP8",
+          "parent": null,
+          "max_model_len": 32768
+        }
+      ]
+    }
+  },
+  "qwen36": {
+    "/version": {
+      "version": "0.29.0"
+    },
+    "/v1/models": {
+      "object": "list",
+      "data": [
+        {
+          "id": "qwen3.6-35b-a3b",
+          "object": "model",
+          "created": 1798100143,
+          "owned_by": "vllm",
+          "root": "/models/Qwen3.6-35B-A3B-FP8",
+          "parent": null,
+          "max_model_len": 32768,
+          "permission": [
+            {
+              "id": "modelperm-90194b54cc6d0d2a",
+              "object": "model_permission",
+              "created": 1798100143,
+              "allow_create_engine": false,
+              "allow_sampling": true,
+              "allow_logprobs": true,
+              "allow_search_indices": false,
+              "allow_view": true,
+              "allow_fine_tuning": false,
+              "organization": "*",
+              "group": null,
+              "is_blocking": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

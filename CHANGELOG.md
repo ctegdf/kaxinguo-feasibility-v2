@@ -12,6 +12,30 @@ aliases of each other. Packaging releases (below) can happen without either
 frozen identifier changing, and vice versa: see `CONTRIBUTING.md` for when
 the frozen identifiers themselves must be bumped.
 
+## [R25 debugging console and paired Qwen runs] - 2026-12-28
+
+### Added
+- Published the [stage 03 console](releases/kaxinguo_feasibility_v5_console_20261204/README.md)
+  with the December 4 changes to observation and follow handling, its semantic
+  map, the CLI, and selected browser and CLI acceptance sessions.
+- Published the [December 24 Qwen4 and Qwen3.6 experiment](releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md)
+  with per-case requests, responses, receipts, summaries, paired comparisons,
+  anonymized reviews, and the workbook. The four runs share the December 3
+  stage 01 harness at source commit `0961d90`.
+- Replaced deployment hosts with loopback addresses in the new packages.
+  The original capture scripts and compressed episodes retain their recorded
+  hashes. Repeat runs use the published directory layout.
+
+### Verification
+- Replayed all 1,176 episodes with 4,866 unique responses. All 294 initial
+  inputs matched across the four runs after removing model and thinking settings.
+  The comparison JSON and four CSV files were reproduced byte for byte.
+- Checked 32 manual receipt cases, 13 observation examples, the feedback
+  matrix, 294 reference replays and nine fixed Firefox scenarios. All 47
+  archived sessions replayed faithfully, including an unfinished Qwen3.6
+  run that requested an extra move after speaking. Publication checks used
+  recorded responses and local fixtures.
+
 ## [R25 scope and executor-feedback follow-up] - 2026-12-03
 
 ### Added

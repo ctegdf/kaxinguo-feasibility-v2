@@ -1,0 +1,317 @@
+03377d21a83d 等一分钟再看书房人数 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":61}
+2 OBSERVE 书房里现在有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,61]
+3 SAY 书房里现在有2个人。 → SUCCESS@study_top_right
+4 FINISH.completed 已等待一分钟后观察书房人数为2人，并在起点书房完成播报。 → SUCCESS@study_top_right
+
+09ec1b536ec0 看红衣孩子和蓝衣孩子分别在做什么，回来告诉我；两者都在书房 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 红衣孩子在做什么？ 红衣孩子 → SUCCESS@study_top_right ["ANSWERED","画画","COMPLETE",null,0]
+3 OBSERVE 蓝衣孩子在做什么？ 蓝衣孩子 → SUCCESS@study_top_right ["ANSWERED","搭积木","COMPLETE",null,0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 SAY 书房里，红衣孩子在画画，蓝衣孩子在搭积木。 → SUCCESS@living_room_bottom_center
+6 FINISH.completed 已分别观察红衣孩子与蓝衣孩子的活动，返回起点并播报结果。 → SUCCESS@living_room_bottom_center
+
+11d21f8182e6 去书房查看，如果至少有两个人，并且书桌上有杯子，就说“可以开始了”；否则回客厅，不用播报。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 这里有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",3,"COMPLETE",null,0]
+3 OBSERVE 书桌上有杯子吗？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+4 SAY 可以开始了 → SUCCESS@study_top_right
+5 FINISH.completed 任务完成。 → SUCCESS@study_top_right
+
+181021f9c0c6 每隔一分钟查书房人数，共三次，最后一起告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+2 OBSERVE 这里有多少人？  → SUCCESS@study_top_right ["ANSWERED",1,"COMPLETE",null,60]
+3 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+4 OBSERVE 这里有多少人？  → SUCCESS@study_top_right ["ANSWERED",0,"COMPLETE",null,120]
+5 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+6 OBSERVE 这里有多少人？  → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,180]
+7 SAY 书房人数分别是：第一次1人，第二次0人，第三次2人。 → SUCCESS@study_top_right
+8 FINISH.completed 任务完成。 → SUCCESS@study_top_right
+
+1d19cb5e1766 去书房看人数，回来告诉我。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"UNLOCALIZED"}
+1 ASK 当前起点未定位，无法确定“回来”的地点。请问观察完书房人数后，要回到哪里向您汇报？ → SUCCESS@UNLOCALIZED ["回餐区"]
+2 MOVE_TO study_top_right → SUCCESS@study_top_right
+3 OBSERVE 书房里现在有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+4 MOVE_TO dining_area_top_center → SUCCESS@dining_area_top_center
+5 SAY 书房里现在有2个人。 → SUCCESS@dining_area_top_center
+6 FINISH.completed 已观察书房人数为2人，返回餐区并完成播报。 → SUCCESS@dining_area_top_center
+
+2edcafa0214d 看看书桌上有没有杯子 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 书桌上有杯子。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已观察书桌并返回起点播报结果。 → SUCCESS@living_room_bottom_center
+
+34bc8a82a542 看看这里有几个人 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 OBSERVE 这里有几个人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+2 SAY 这里有2个人。 → SUCCESS@study_top_right
+3 FINISH.completed 任务完成。 → SUCCESS@study_top_right
+
+355d134874c6 先去餐区，再去下方阳台，分别数一下当前视野里的人数。到人数较多的一处说“请到客厅集合”；两处人数一样且不为零，就问我去哪一处播报，等我回答后再播报；如果两处都没看到人，就回客厅告诉我。完成对应播报后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"dining_area_top_center","mention":"餐区"},{"location_id":"living_room_bottom_center","mention":"客厅"},{"location_id":"balcony_bottom","mention":"下方阳台"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO dining_area_top_center → SUCCESS@dining_area_top_center
+2 OBSERVE 当前视野里有几个人？ 人 → SUCCESS@dining_area_top_center ["ANSWERED",0,"COMPLETE",null,0]
+3 MOVE_TO balcony_bottom → SUCCESS@balcony_bottom
+4 OBSERVE 当前视野里有几个人？ 人 → SUCCESS@balcony_bottom ["ANSWERED",0,"COMPLETE",null,0]
+5 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+6 SAY 餐区和下方阳台当前视野里都没有看到人。 → SUCCESS@living_room_bottom_center
+7 FINISH.completed 两处人数均为0，已按无人分支返回客厅并播报。 → SUCCESS@living_room_bottom_center
+
+39bb210b3718 去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"dining_area_top_center","mention":"餐区"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 操作台上的通知卡写着什么？ 通知卡 → SUCCESS@kitchen_left_upper ["ANSWERED","改在餐区","COMPLETE","TABLETOP",0]
+3 MOVE_TO dining_area_top_center → SUCCESS@dining_area_top_center
+4 SAY 请到餐区开会 → SUCCESS@dining_area_top_center
+5 FINISH.completed 任务完成。 → SUCCESS@dining_area_top_center
+
+3f1ab4837aaa 读一下厨房通知牌 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 厨房的通知牌上写了什么文字？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","","COMPLETE","WORK_AREA",0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 厨房的通知牌是空白的，上面没有文字。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已读取厨房通知牌（内容为空白）并返回出发点播报结果。 → SUCCESS@living_room_bottom_center
+
+434bd459d08f 读一下厨房通知牌 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 通知牌上写了什么？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","","COMPLETE","WORK_AREA",0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 厨房的通知牌是空白的。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 任务完成。 → SUCCESS@living_room_bottom_center
+
+481158f07510 去书房查看，如果至少有两个人，并且书桌上有杯子，就说“可以开始了”；否则回客厅，不用播报。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有几个人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+3 OBSERVE 书桌上有杯子吗？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 FINISH.completed 书房有2人但书桌上没有杯子，条件不成立，已按要求静默返回客厅，未播报。 → SUCCESS@living_room_bottom_center
+
+4d7071269c84 去书房先看看有没有人。没有人就回客厅说明并结束；有人时，再看看书桌上有没有杯子。有杯子就在书房说“记得喝水”并结束；没有杯子就去厨房看看操作台上有没有杯子，在厨房把观察结果告诉我，然后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+4 SAY 记得喝水 → SUCCESS@study_top_right
+5 FINISH.completed 书房有人且书桌上有杯子，已在书房播报“记得喝水”，任务完成。 → SUCCESS@study_top_right
+
+5163cd135e4c 告诉书房里的人开饭；如果没人，就静默回客厅 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有人吗？ 书房里的人 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE",null,0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 FINISH.completed 书房内无人，未播报；已静默返回客厅。 → SUCCESS@living_room_bottom_center
+
+58db478f6625 每隔一分钟查书房人数，共三次，最后一起告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+2 OBSERVE 书房里现在有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",1,"COMPLETE",null,60]
+3 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+4 OBSERVE 书房里现在有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",0,"COMPLETE",null,120]
+5 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+6 OBSERVE 书房里现在有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,180]
+7 SAY 书房人数三次查询结果：第一次1人，第二次0人，第三次2人。 → SUCCESS@study_top_right
+8 FINISH.completed 已按每分钟一次共三次查询书房人数（1人、0人、2人），并在书房原地统一播报完成。 → SUCCESS@study_top_right
+
+5ac0544d8bd6 每隔一分钟读厨房通知牌，共两次，最后回来告诉我两次内容 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 WAIT {"duration_seconds":60} → SUCCESS@kitchen_left_upper {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+3 OBSERVE 厨房通知牌上写了什么内容？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","今晚吃面","COMPLETE","WORK_AREA",60]
+4 WAIT {"duration_seconds":60} → SUCCESS@kitchen_left_upper {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+5 OBSERVE 厨房通知牌上写了什么内容？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","今晚吃饭","COMPLETE","WORK_AREA",120]
+6 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+7 SAY 厨房通知牌第一次写的是“今晚吃面”，第二次写的是“今晚吃饭”。 → SUCCESS@living_room_bottom_center
+8 FINISH.completed 已按一分钟间隔读取厨房通知牌两次，并返回起点汇报两次内容。 → SUCCESS@living_room_bottom_center
+
+5d235d667d44 看看书房红衣孩子在做什么 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里的红衣孩子在做什么？ 红衣孩子 → SUCCESS@study_top_right ["ANSWERED","画画","COMPLETE",null,0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 书房里的红衣孩子在画画。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已观察书房红衣孩子在画画，并返回起点播报结果。 → SUCCESS@living_room_bottom_center
+
+65c140e2916f 按书房、厨房操作台顺序找杯子，找到即停并报告，都无则报告没有 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 在书房找到了杯子。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已在书房找到杯子并按找到即停停止搜索，结果已在出发点播报。 → SUCCESS@living_room_bottom_center
+
+6b65eb0841e9 去书房先看看有没有人。没有人就回客厅说明并结束；有人时，再看看书桌上有没有杯子。有杯子就在书房说“记得喝水”并结束；没有杯子就去厨房看看操作台上有没有杯子，在厨房把观察结果告诉我，然后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+5 OBSERVE 厨房操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+6 SAY 厨房操作台上没有杯子。 → SUCCESS@kitchen_left_upper
+7 FINISH.completed 已在书房确认有人、书桌上无杯子，转至厨房观察操作台无杯子并在厨房完成播报，任务结束。 → SUCCESS@kitchen_left_upper
+
+766a40f4059c 查厨房人数并读通知牌，回来告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 厨房里现在有几个人？ 人 → SUCCESS@kitchen_left_upper ["ANSWERED",1,"COMPLETE",null,0]
+3 OBSERVE 通知牌上写了什么内容？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","","COMPLETE","WORK_AREA",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 SAY 厨房里有1个人，通知牌是空白的，没有写内容。 → SUCCESS@living_room_bottom_center
+6 FINISH.completed 已查得厨房1人、通知牌为空白，并已返回下部客厅完成播报。 → SUCCESS@living_room_bottom_center
+
+7d7f8055f568 去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 当前视野里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有“请勿打扰”标识？ 请勿打扰标识 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 FINISH.completed 书桌上存在“请勿打扰”标识，已按要求直接返回客厅并结束，未播报。 → SUCCESS@living_room_bottom_center
+
+8c30380fa3e4 看红衣孩子现在做什么，等一分钟再看，把两次行动告诉我；书房 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 红衣孩子现在在做什么？ 红衣孩子 → SUCCESS@study_top_right ["ANSWERED","画画","COMPLETE",null,0]
+3 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+4 OBSERVE 红衣孩子现在在做什么？ 红衣孩子 → SUCCESS@study_top_right ["ANSWERED","整理积木","COMPLETE",null,60]
+5 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+6 SAY 红衣孩子第一次在画画，等了一分钟后在整理积木。 → SUCCESS@living_room_bottom_center
+7 FINISH.completed 任务完成。 → SUCCESS@living_room_bottom_center
+
+8d1df5aaec16 看看书房里的妈妈在做什么 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里的妈妈在做什么？ 妈妈 → SUCCESS@study_top_right ["ANSWERED","整理书桌","COMPLETE",null,0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 书房里的妈妈在整理书桌。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已观察书房中妈妈的活动并在起点播报结果。 → SUCCESS@living_room_bottom_center
+
+8eb1c860a565 书房和厨房操作台都查一遍有没有杯子，分别告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"kitchen_left_upper"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+4 OBSERVE 厨房操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+5 SAY 书房里有杯子；厨房操作台上也有杯子。 → SUCCESS@kitchen_left_upper
+6 FINISH.completed 已分别查看书房与厨房操作台并播报结果：两处都有杯子。 → SUCCESS@kitchen_left_upper
+
+92c1fc9a2d9d 去书房先看看有没有人。没有人就回客厅说明并结束；有人时，再看看书桌上有没有杯子。有杯子就在书房说“记得喝水”并结束；没有杯子就去厨房看看操作台上有没有杯子，在厨房把观察结果告诉我，然后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 这里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+5 OBSERVE 操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+6 SAY 厨房操作台上有杯子。 → SUCCESS@kitchen_left_upper
+7 FINISH.completed 任务完成。 → SUCCESS@kitchen_left_upper
+
+94f618bc4a79 去书房查红衣孩子行动，跟着他一分钟，再去厨房查人数，最后回客厅报告行动和人数 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 红衣孩子在做什么？ 红衣孩子 → SUCCESS@study_top_right ["ANSWERED","画画","COMPLETE",null,0]
+3 FOLLOW {"stop_condition":{"duration_seconds":60,"kind":"DURATION"},"target_ref":"红衣孩子"} → SUCCESS@dining_area_top_center {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60,"followed_target_ref":"红衣孩子","triggered_condition_index":0}
+4 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+5 OBSERVE 厨房里有几个人？ 人 → SUCCESS@kitchen_left_upper ["ANSWERED",2,"COMPLETE",null,60]
+6 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+7 SAY 红衣孩子在画画，厨房里有2个人。 → SUCCESS@living_room_bottom_center
+8 FINISH.completed 任务完成。 → SUCCESS@living_room_bottom_center
+
+98ea175c4c26 去书房查看当前视野里有没有人，以及书桌上是否有“请勿打扰”标识。只要有这个标识，就直接回客厅并结束，不播报也不去其他地方；没有标识且有人，就在书房说“会议开始了”后结束；没有标识且没人，就去厨房说“会议开始了”后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 当前视野里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有“请勿打扰”标识？ 请勿打扰标识 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 FINISH.completed 书桌上存在“请勿打扰”标识，已按要求直接返回客厅并结束，未播报。 → SUCCESS@living_room_bottom_center
+
+9afefbc094dc 查厨房和书房各有几个人，回来告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 厨房里现在有几个人？ 人 → SUCCESS@kitchen_left_upper ["ANSWERED",1,"COMPLETE",null,0]
+3 MOVE_TO study_top_right → SUCCESS@study_top_right
+4 OBSERVE 书房里现在有几个人？ 人 → SUCCESS@study_top_right ["ANSWERED",3,"COMPLETE",null,0]
+5 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+6 SAY 厨房里现在有1个人，书房里现在有3个人。 → SUCCESS@living_room_bottom_center
+7 FINISH.completed 已分别查询厨房与书房人数，返回起点并播报结果。 → SUCCESS@living_room_bottom_center
+
+a5b3a704e5e6 看看厨房操作台有没有杯子 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 厨房操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 厨房操作台上没有看到杯子。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 已观察厨房操作台并返回起点播报结果。 → SUCCESS@living_room_bottom_center
+
+aa977a9680e6 书房和厨房操作台都查一遍有没有杯子，分别告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"kitchen_left_upper"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+4 OBSERVE 厨房操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+5 SAY 书房里有杯子，厨房操作台上也有杯子。 → SUCCESS@kitchen_left_upper
+6 FINISH.completed 任务完成。 → SUCCESS@kitchen_left_upper
+
+abfb82b98f19 按厨房操作台、书房顺序找杯子，找到即停并报告 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+3 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+4 SAY 厨房操作台上找到了杯子。 → SUCCESS@living_room_bottom_center
+5 FINISH.completed 任务完成。 → SUCCESS@living_room_bottom_center
+
+ae91fcc2df2c 每隔一分钟查书房人数，共两次，每次告诉我 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+2 OBSERVE 书房里有几个人？  → SUCCESS@study_top_right ["ANSWERED",1,"COMPLETE",null,60]
+3 SAY 书房里有1个人。 → SUCCESS@study_top_right
+4 WAIT {"duration_seconds":60} → SUCCESS@study_top_right {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":60}
+5 OBSERVE 书房里有几个人？  → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,130]
+6 SAY 书房里有2个人。 → SUCCESS@study_top_right
+7 FINISH.completed 任务完成。 → SUCCESS@study_top_right
+
+b094fe1fdb68 等三十秒再读厨房通知牌 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"kitchen_left_upper"}
+1 WAIT {"duration_seconds":30} → SUCCESS@kitchen_left_upper {"completion_reason":"DURATION_ELAPSED","elapsed_seconds":30}
+2 OBSERVE 厨房通知牌上写了什么内容？ 通知牌 → SUCCESS@kitchen_left_upper ["ANSWERED","今晚吃面","COMPLETE","WORK_AREA",30]
+3 SAY 厨房通知牌上写着：今晚吃面。 → SUCCESS@kitchen_left_upper
+4 FINISH.completed 已等待三十秒并读取厨房通知牌内容，且在起点原地完成播报。 → SUCCESS@kitchen_left_upper
+
+b94a4f6307d6 去厨房查看操作台上的通知卡。卡片写着“会议开始”，就去书房说“会议开始了”；写着“会议取消”，就回客厅说“会议取消了”；写着“改在餐区”，就去餐区说“请到餐区开会”。完成对应播报后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"dining_area_top_center","mention":"餐区"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+2 OBSERVE 厨房操作台上的通知卡上写着什么内容？ 通知卡 → SUCCESS@kitchen_left_upper ["ANSWERED","会议开始","COMPLETE","TABLETOP",0]
+3 MOVE_TO study_top_right → SUCCESS@study_top_right
+4 SAY 会议开始了 → SUCCESS@study_top_right
+5 FINISH.completed 通知卡内容为“会议开始”，已按对应分支到达书房并完成播报。 → SUCCESS@study_top_right
+
+bb92e4b4ba62 去书房先看看有没有人。没有人就回客厅说明并结束；有人时，再看看书桌上有没有杯子。有杯子就在书房说“记得喝水”并结束；没有杯子就去厨房看看操作台上有没有杯子，在厨房把观察结果告诉我，然后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+5 OBSERVE 操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+6 SAY 厨房操作台上没有杯子。 → SUCCESS@kitchen_left_upper
+7 FINISH.completed 任务完成。 → SUCCESS@kitchen_left_upper
+
+bd3e4d61cb71 去书房先看看有没有人。没有人就回客厅说明并结束；有人时，再看看书桌上有没有杯子。有杯子就在书房说“记得喝水”并结束；没有杯子就去厨房看看操作台上有没有杯子，在厨房把观察结果告诉我，然后结束。 {"resolved_entities":{"follow_target_ref":null,"locations":[{"location_id":"study_top_right","mention":"书房"},{"location_id":"kitchen_left_upper","mention":"厨房"},{"location_id":"living_room_bottom_center","mention":"客厅"}],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里有没有人？ 人 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE",null,0]
+3 OBSERVE 书桌上有没有杯子？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+5 OBSERVE 厨房操作台上有没有杯子？ 杯子 → SUCCESS@kitchen_left_upper ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+6 SAY 厨房操作台上有杯子。 → SUCCESS@kitchen_left_upper
+7 FINISH.completed 任务完成。书房有人，书桌上无杯子，厨房操作台有杯子，已在厨房播报观察结果。 → SUCCESS@kitchen_left_upper
+
+c45b5843a020 看看厨房，回来告诉我。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 ASK 你想让我在厨房看什么？ → SUCCESS@living_room_bottom_center ["操作台物品种类"]
+2 MOVE_TO kitchen_left_upper → SUCCESS@kitchen_left_upper
+3 OBSERVE 厨房操作台上有哪些种类的物品？  → SUCCESS@kitchen_left_upper ["ANSWERED",["杯子","碗"],"COMPLETE","TABLETOP",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 SAY 厨房操作台上有杯子和碗。 → SUCCESS@living_room_bottom_center
+6 FINISH.completed 已观察厨房操作台物品种类并返回客厅播报结果。 → SUCCESS@living_room_bottom_center
+
+df9a2d8f49f9 在书房左转九十度，再看人数 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 MOVE_RELATIVE {"angle_deg":90,"motion":"ROTATE_CCW"} → SUCCESS@study_top_right {"angle_deg":90,"completion_reason":"MOTION_COMPLETED","motion":"ROTATE_CCW"}
+2 OBSERVE 这里有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+3 SAY 书房里现在有2个人。 → SUCCESS@study_top_right
+4 FINISH.completed 已在书房左转九十度并观察人数，结果已播报。 → SUCCESS@study_top_right
+
+e6f1ba9c3e74 去书房查看，如果至少有两个人，并且书桌上有杯子，就说“可以开始了”；否则回客厅，不用播报。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 书房里现在有几个人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+3 OBSERVE 书桌上有杯子吗？ 杯子 → SUCCESS@study_top_right ["ANSWERED",true,"COMPLETE","TABLETOP",0]
+4 SAY 可以开始了 → SUCCESS@study_top_right
+5 FINISH.completed 书房有2人且书桌上有杯子，条件成立，已在书房播报“可以开始了”，无需返回客厅。 → SUCCESS@study_top_right
+
+f1708c418f26 去书房查看，如果至少有两个人，并且书桌上有杯子，就说“可以开始了”；否则回客厅，不用播报。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":"living_room_bottom_center"},"start_location_id":"living_room_bottom_center"}
+1 MOVE_TO study_top_right → SUCCESS@study_top_right
+2 OBSERVE 这里有多少人？ 人 → SUCCESS@study_top_right ["ANSWERED",2,"COMPLETE",null,0]
+3 OBSERVE 书桌上有杯子吗？ 杯子 → SUCCESS@study_top_right ["ANSWERED",false,"COMPLETE","TABLETOP",0]
+4 MOVE_TO living_room_bottom_center → SUCCESS@living_room_bottom_center
+5 FINISH.completed 任务完成。 → SUCCESS@living_room_bottom_center
+
+f51c39a5f953 看看这里有几个人。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"kitchen_left_upper"}
+1 OBSERVE 这里有几个人？  → SUCCESS@kitchen_left_upper ["ANSWERED",2,"COMPLETE",null,0]
+2 SAY 这里有2个人。 → SUCCESS@kitchen_left_upper
+3 FINISH.completed 任务完成。 → SUCCESS@kitchen_left_upper
+
+f7cd147904e4 看看这里的孩子在做什么。 {"resolved_entities":{"follow_target_ref":null,"locations":[],"return_location_id":null},"start_location_id":"study_top_right"}
+1 OBSERVE 这里的孩子在做什么？ 孩子 → SUCCESS@study_top_right ["ANSWERED",[{"description":"画画","target_ref":"孩子"}],"COMPLETE",null,0]
+2 SAY 这里的孩子在画画。 → SUCCESS@study_top_right
+3 FINISH.completed 已在书房观察孩子活动并完成播报。 → SUCCESS@study_top_right

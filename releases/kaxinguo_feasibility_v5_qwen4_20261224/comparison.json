@@ -1,0 +1,676 @@
+{
+  "dataset": "fixed294-scope-exec-r1",
+  "n": 294,
+  "unique_response_ids": 4866,
+  "matched_first_requests": 294,
+  "groups": {
+    "qwen36": {
+      "calls": 1278,
+      "input": 16917846,
+      "output": 84081,
+      "reasoning": 0,
+      "with_reason": 0,
+      "truncated": 0,
+      "full_reasoning_limit": 0,
+      "episodes_with_reasoning": 0,
+      "median_latency": 2.408,
+      "p95_latency": 3.853,
+      "capture_seconds": 297,
+      "counts": {
+        "GOAL_COMPLETED": 124,
+        "SEMANTIC_REVIEW": 67,
+        "MODEL_ERROR": 100,
+        "CORRECT_BLOCKED": 3
+      },
+      "finished": 240,
+      "fingerprints": {
+        "vllm-0.29.0-tp2-ad50d465": 1278
+      },
+      "correct": 127,
+      "supplemental": {
+        "GOAL_COMPLETED": 166,
+        "SEMANTIC_REVIEW": 24,
+        "MODEL_ERROR": 101,
+        "CORRECT_BLOCKED": 3
+      },
+      "reviewed_correct": 169,
+      "review_counts": {
+        "PASS": 42,
+        "FAIL": 1
+      },
+      "segments": {
+        "development": {
+          "n": 152,
+          "correct": 72,
+          "truncated": 0,
+          "reviewed_correct": 86
+        },
+        "heldout": {
+          "n": 94,
+          "correct": 36,
+          "truncated": 0,
+          "reviewed_correct": 47
+        },
+        "regression": {
+          "n": 48,
+          "correct": 19,
+          "truncated": 0,
+          "reviewed_correct": 36
+        },
+        "A": {
+          "n": 82,
+          "correct": 35,
+          "truncated": 0,
+          "reviewed_correct": 36
+        },
+        "B": {
+          "n": 134,
+          "correct": 47,
+          "truncated": 0,
+          "reviewed_correct": 77
+        },
+        "S": {
+          "n": 78,
+          "correct": 45,
+          "truncated": 0,
+          "reviewed_correct": 56
+        }
+      }
+    },
+    "qwen4": {
+      "calls": 1248,
+      "input": 16408309,
+      "output": 82017,
+      "reasoning": 0,
+      "with_reason": 0,
+      "truncated": 1,
+      "full_reasoning_limit": 0,
+      "episodes_with_reasoning": 0,
+      "median_latency": 2.12,
+      "p95_latency": 3.464,
+      "capture_seconds": 261,
+      "counts": {
+        "SEMANTIC_REVIEW": 64,
+        "GOAL_COMPLETED": 135,
+        "MODEL_ERROR": 82,
+        "CORRECT_BLOCKED": 11,
+        "ENVIRONMENT_OR_PARSER": 2
+      },
+      "finished": 260,
+      "fingerprints": {
+        "vllm-0.1.dev26393+gf247de72b-tp2-4acae2c7": 1248
+      },
+      "correct": 146,
+      "supplemental": {
+        "SEMANTIC_REVIEW": 15,
+        "GOAL_COMPLETED": 182,
+        "MODEL_ERROR": 83,
+        "CORRECT_BLOCKED": 12,
+        "ENVIRONMENT_OR_PARSER": 2
+      },
+      "reviewed_correct": 194,
+      "review_counts": {
+        "PASS": 48,
+        "FAIL": 1
+      },
+      "segments": {
+        "development": {
+          "n": 152,
+          "correct": 81,
+          "truncated": 0,
+          "reviewed_correct": 102
+        },
+        "heldout": {
+          "n": 94,
+          "correct": 41,
+          "truncated": 1,
+          "reviewed_correct": 55
+        },
+        "regression": {
+          "n": 48,
+          "correct": 24,
+          "truncated": 0,
+          "reviewed_correct": 37
+        },
+        "A": {
+          "n": 82,
+          "correct": 38,
+          "truncated": 0,
+          "reviewed_correct": 44
+        },
+        "B": {
+          "n": 134,
+          "correct": 57,
+          "truncated": 1,
+          "reviewed_correct": 90
+        },
+        "S": {
+          "n": 78,
+          "correct": 51,
+          "truncated": 0,
+          "reviewed_correct": 60
+        }
+      }
+    },
+    "qwen36_thinking": {
+      "calls": 1093,
+      "input": 14287777,
+      "output": 1186308,
+      "reasoning": 1120168,
+      "with_reason": 1093,
+      "truncated": 65,
+      "full_reasoning_limit": 59,
+      "episodes_with_reasoning": 294,
+      "median_latency": 11.98,
+      "p95_latency": 21.857,
+      "capture_seconds": 1160,
+      "counts": {
+        "GOAL_COMPLETED": 120,
+        "SEMANTIC_REVIEW": 45,
+        "MODEL_ERROR": 124,
+        "CORRECT_BLOCKED": 5
+      },
+      "finished": 203,
+      "fingerprints": {
+        "vllm-0.29.0-tp2-ad50d465": 1093
+      },
+      "correct": 125,
+      "supplemental": {
+        "GOAL_COMPLETED": 150,
+        "SEMANTIC_REVIEW": 15,
+        "MODEL_ERROR": 124,
+        "CORRECT_BLOCKED": 5
+      },
+      "reviewed_correct": 155,
+      "review_counts": {
+        "PASS": 30
+      },
+      "segments": {
+        "development": {
+          "n": 152,
+          "correct": 69,
+          "truncated": 35,
+          "reviewed_correct": 82
+        },
+        "heldout": {
+          "n": 94,
+          "correct": 37,
+          "truncated": 21,
+          "reviewed_correct": 44
+        },
+        "regression": {
+          "n": 48,
+          "correct": 19,
+          "truncated": 9,
+          "reviewed_correct": 29
+        },
+        "A": {
+          "n": 82,
+          "correct": 32,
+          "truncated": 23,
+          "reviewed_correct": 34
+        },
+        "B": {
+          "n": 134,
+          "correct": 45,
+          "truncated": 35,
+          "reviewed_correct": 65
+        },
+        "S": {
+          "n": 78,
+          "correct": 48,
+          "truncated": 7,
+          "reviewed_correct": 56
+        }
+      }
+    },
+    "qwen4_thinking": {
+      "calls": 1247,
+      "input": 16395949,
+      "output": 301463,
+      "reasoning": 217467,
+      "with_reason": 949,
+      "truncated": 15,
+      "full_reasoning_limit": 15,
+      "episodes_with_reasoning": 291,
+      "median_latency": 2.556,
+      "p95_latency": 7.176,
+      "capture_seconds": 363,
+      "counts": {
+        "GOAL_COMPLETED": 136,
+        "MODEL_ERROR": 73,
+        "SEMANTIC_REVIEW": 70,
+        "CORRECT_BLOCKED": 15
+      },
+      "finished": 258,
+      "fingerprints": {
+        "vllm-0.1.dev26393+gf247de72b-tp2-4acae2c7": 1247
+      },
+      "correct": 151,
+      "supplemental": {
+        "GOAL_COMPLETED": 189,
+        "MODEL_ERROR": 73,
+        "CORRECT_BLOCKED": 17,
+        "SEMANTIC_REVIEW": 15
+      },
+      "reviewed_correct": 206,
+      "review_counts": {
+        "PASS": 55
+      },
+      "segments": {
+        "development": {
+          "n": 152,
+          "correct": 85,
+          "truncated": 7,
+          "reviewed_correct": 108
+        },
+        "heldout": {
+          "n": 94,
+          "correct": 42,
+          "truncated": 5,
+          "reviewed_correct": 58
+        },
+        "regression": {
+          "n": 48,
+          "correct": 24,
+          "truncated": 3,
+          "reviewed_correct": 40
+        },
+        "A": {
+          "n": 82,
+          "correct": 45,
+          "truncated": 9,
+          "reviewed_correct": 50
+        },
+        "B": {
+          "n": 134,
+          "correct": 55,
+          "truncated": 6,
+          "reviewed_correct": 95
+        },
+        "S": {
+          "n": 78,
+          "correct": 51,
+          "truncated": 0,
+          "reviewed_correct": 61
+        }
+      }
+    }
+  },
+  "pairs": {
+    "qwen36 → qwen4": {
+      "n": 294,
+      "gains": 40,
+      "losses": 21,
+      "delta": 19,
+      "direct_gains": 29,
+      "direct_losses": 9,
+      "transitions": {
+        "CORRECT_BLOCKED → CORRECT_BLOCKED": 3,
+        "GOAL_COMPLETED → ENVIRONMENT_OR_PARSER": 1,
+        "GOAL_COMPLETED → GOAL_COMPLETED": 103,
+        "GOAL_COMPLETED → MODEL_ERROR": 9,
+        "GOAL_COMPLETED → SEMANTIC_REVIEW": 11,
+        "MODEL_ERROR → CORRECT_BLOCKED": 5,
+        "MODEL_ERROR → ENVIRONMENT_OR_PARSER": 1,
+        "MODEL_ERROR → GOAL_COMPLETED": 24,
+        "MODEL_ERROR → MODEL_ERROR": 53,
+        "MODEL_ERROR → SEMANTIC_REVIEW": 17,
+        "SEMANTIC_REVIEW → CORRECT_BLOCKED": 3,
+        "SEMANTIC_REVIEW → GOAL_COMPLETED": 8,
+        "SEMANTIC_REVIEW → MODEL_ERROR": 20,
+        "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 36
+      },
+      "reviewed": {
+        "n": 294,
+        "gains": 53,
+        "losses": 28,
+        "delta": 25,
+        "direct_gains": 41,
+        "direct_losses": 23,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 3,
+          "GOAL_COMPLETED → ENVIRONMENT_OR_PARSER": 1,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 138,
+          "GOAL_COMPLETED → MODEL_ERROR": 23,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 4,
+          "MODEL_ERROR → CORRECT_BLOCKED": 6,
+          "MODEL_ERROR → ENVIRONMENT_OR_PARSER": 1,
+          "MODEL_ERROR → GOAL_COMPLETED": 35,
+          "MODEL_ERROR → MODEL_ERROR": 54,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 5,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 3,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 9,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 6,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 6
+        }
+      },
+      "uncut_only": {
+        "n": 293,
+        "gains": 40,
+        "losses": 21,
+        "delta": 19,
+        "direct_gains": 29,
+        "direct_losses": 9,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 3,
+          "GOAL_COMPLETED → ENVIRONMENT_OR_PARSER": 1,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 103,
+          "GOAL_COMPLETED → MODEL_ERROR": 9,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 11,
+          "MODEL_ERROR → CORRECT_BLOCKED": 5,
+          "MODEL_ERROR → ENVIRONMENT_OR_PARSER": 1,
+          "MODEL_ERROR → GOAL_COMPLETED": 24,
+          "MODEL_ERROR → MODEL_ERROR": 52,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 17,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 3,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 8,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 20,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 36
+        },
+        "before": 127,
+        "after": 146
+      },
+      "losses_to_limit": [],
+      "gains_from_limit": [],
+      "nonlimit_net": 19
+    },
+    "qwen36_thinking → qwen4_thinking": {
+      "n": 294,
+      "gains": 41,
+      "losses": 15,
+      "delta": 26,
+      "direct_gains": 39,
+      "direct_losses": 4,
+      "transitions": {
+        "CORRECT_BLOCKED → CORRECT_BLOCKED": 5,
+        "GOAL_COMPLETED → GOAL_COMPLETED": 105,
+        "GOAL_COMPLETED → MODEL_ERROR": 4,
+        "GOAL_COMPLETED → SEMANTIC_REVIEW": 11,
+        "MODEL_ERROR → CORRECT_BLOCKED": 10,
+        "MODEL_ERROR → GOAL_COMPLETED": 29,
+        "MODEL_ERROR → MODEL_ERROR": 59,
+        "MODEL_ERROR → SEMANTIC_REVIEW": 26,
+        "SEMANTIC_REVIEW → GOAL_COMPLETED": 2,
+        "SEMANTIC_REVIEW → MODEL_ERROR": 10,
+        "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 33
+      },
+      "reviewed": {
+        "n": 294,
+        "gains": 67,
+        "losses": 16,
+        "delta": 51,
+        "direct_gains": 61,
+        "direct_losses": 12,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 5,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 134,
+          "GOAL_COMPLETED → MODEL_ERROR": 12,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 4,
+          "MODEL_ERROR → CORRECT_BLOCKED": 12,
+          "MODEL_ERROR → GOAL_COMPLETED": 49,
+          "MODEL_ERROR → MODEL_ERROR": 59,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 4,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 6,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 2,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 7
+        }
+      },
+      "uncut_only": {
+        "n": 222,
+        "gains": 12,
+        "losses": 14,
+        "delta": -2,
+        "direct_gains": 10,
+        "direct_losses": 3,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 5,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 105,
+          "GOAL_COMPLETED → MODEL_ERROR": 3,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 11,
+          "MODEL_ERROR → CORRECT_BLOCKED": 1,
+          "MODEL_ERROR → GOAL_COMPLETED": 9,
+          "MODEL_ERROR → MODEL_ERROR": 35,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 9,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 2,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 9,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 33
+        },
+        "before": 124,
+        "after": 122
+      },
+      "losses_to_limit": [
+        "B03-02"
+      ],
+      "gains_from_limit": [
+        "A01-06",
+        "A02-06",
+        "A05-02",
+        "A05-08",
+        "A08-08",
+        "A10-01",
+        "A10-02",
+        "A10-07",
+        "A10-08",
+        "A10-12",
+        "B02-01",
+        "B02-05",
+        "B02-07",
+        "B02-11",
+        "B03-05",
+        "B06-02",
+        "B06-04",
+        "B06-08",
+        "B07-01",
+        "B07-02",
+        "B08-01",
+        "B08-02",
+        "S01-05",
+        "S02-09",
+        "S08-04",
+        "S08-06",
+        "episode_005",
+        "episode_019",
+        "episode_028"
+      ],
+      "nonlimit_net": -2
+    },
+    "qwen36 → qwen36_thinking": {
+      "n": 294,
+      "gains": 29,
+      "losses": 31,
+      "delta": -2,
+      "direct_gains": 25,
+      "direct_losses": 27,
+      "transitions": {
+        "CORRECT_BLOCKED → CORRECT_BLOCKED": 2,
+        "CORRECT_BLOCKED → MODEL_ERROR": 1,
+        "GOAL_COMPLETED → GOAL_COMPLETED": 94,
+        "GOAL_COMPLETED → MODEL_ERROR": 26,
+        "GOAL_COMPLETED → SEMANTIC_REVIEW": 4,
+        "MODEL_ERROR → CORRECT_BLOCKED": 2,
+        "MODEL_ERROR → GOAL_COMPLETED": 23,
+        "MODEL_ERROR → MODEL_ERROR": 64,
+        "MODEL_ERROR → SEMANTIC_REVIEW": 11,
+        "SEMANTIC_REVIEW → CORRECT_BLOCKED": 1,
+        "SEMANTIC_REVIEW → GOAL_COMPLETED": 3,
+        "SEMANTIC_REVIEW → MODEL_ERROR": 33,
+        "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 30
+      },
+      "reviewed": {
+        "n": 294,
+        "gains": 38,
+        "losses": 52,
+        "delta": -14,
+        "direct_gains": 33,
+        "direct_losses": 46,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 2,
+          "CORRECT_BLOCKED → MODEL_ERROR": 1,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 115,
+          "GOAL_COMPLETED → MODEL_ERROR": 45,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 6,
+          "MODEL_ERROR → CORRECT_BLOCKED": 2,
+          "MODEL_ERROR → GOAL_COMPLETED": 31,
+          "MODEL_ERROR → MODEL_ERROR": 65,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 3,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 1,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 4,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 13,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 6
+        }
+      },
+      "uncut_only": {
+        "n": 229,
+        "gains": 29,
+        "losses": 11,
+        "delta": 18,
+        "direct_gains": 25,
+        "direct_losses": 7,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 2,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 94,
+          "GOAL_COMPLETED → MODEL_ERROR": 7,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 4,
+          "MODEL_ERROR → CORRECT_BLOCKED": 2,
+          "MODEL_ERROR → GOAL_COMPLETED": 23,
+          "MODEL_ERROR → MODEL_ERROR": 41,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 11,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 1,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 3,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 11,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 30
+        },
+        "before": 107,
+        "after": 125
+      },
+      "losses_to_limit": [
+        "A01-04",
+        "A02-06",
+        "A05-02",
+        "A05-04",
+        "A08-08",
+        "B02-01",
+        "B02-05",
+        "B02-07",
+        "B06-02",
+        "B06-04",
+        "B08-01",
+        "B08-02",
+        "B11-03",
+        "S01-05",
+        "S02-09",
+        "S08-04",
+        "S08-06",
+        "episode_005",
+        "episode_019",
+        "episode_028"
+      ],
+      "gains_from_limit": [],
+      "nonlimit_net": 18
+    },
+    "qwen4 → qwen4_thinking": {
+      "n": 294,
+      "gains": 22,
+      "losses": 17,
+      "delta": 5,
+      "direct_gains": 12,
+      "direct_losses": 8,
+      "transitions": {
+        "CORRECT_BLOCKED → CORRECT_BLOCKED": 10,
+        "CORRECT_BLOCKED → MODEL_ERROR": 1,
+        "ENVIRONMENT_OR_PARSER → GOAL_COMPLETED": 2,
+        "GOAL_COMPLETED → GOAL_COMPLETED": 119,
+        "GOAL_COMPLETED → MODEL_ERROR": 7,
+        "GOAL_COMPLETED → SEMANTIC_REVIEW": 9,
+        "MODEL_ERROR → CORRECT_BLOCKED": 3,
+        "MODEL_ERROR → GOAL_COMPLETED": 9,
+        "MODEL_ERROR → MODEL_ERROR": 56,
+        "MODEL_ERROR → SEMANTIC_REVIEW": 14,
+        "SEMANTIC_REVIEW → CORRECT_BLOCKED": 2,
+        "SEMANTIC_REVIEW → GOAL_COMPLETED": 6,
+        "SEMANTIC_REVIEW → MODEL_ERROR": 9,
+        "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 47
+      },
+      "reviewed": {
+        "n": 294,
+        "gains": 28,
+        "losses": 16,
+        "delta": 12,
+        "direct_gains": 21,
+        "direct_losses": 11,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 11,
+          "CORRECT_BLOCKED → MODEL_ERROR": 1,
+          "ENVIRONMENT_OR_PARSER → GOAL_COMPLETED": 2,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 167,
+          "GOAL_COMPLETED → MODEL_ERROR": 10,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 5,
+          "MODEL_ERROR → CORRECT_BLOCKED": 5,
+          "MODEL_ERROR → GOAL_COMPLETED": 16,
+          "MODEL_ERROR → MODEL_ERROR": 57,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 5,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 1,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 4,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 5,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 5
+        }
+      },
+      "uncut_only": {
+        "n": 278,
+        "gains": 21,
+        "losses": 14,
+        "delta": 7,
+        "direct_gains": 11,
+        "direct_losses": 5,
+        "transitions": {
+          "CORRECT_BLOCKED → CORRECT_BLOCKED": 10,
+          "ENVIRONMENT_OR_PARSER → GOAL_COMPLETED": 2,
+          "GOAL_COMPLETED → GOAL_COMPLETED": 119,
+          "GOAL_COMPLETED → MODEL_ERROR": 5,
+          "GOAL_COMPLETED → SEMANTIC_REVIEW": 9,
+          "MODEL_ERROR → CORRECT_BLOCKED": 2,
+          "MODEL_ERROR → GOAL_COMPLETED": 9,
+          "MODEL_ERROR → MODEL_ERROR": 48,
+          "MODEL_ERROR → SEMANTIC_REVIEW": 14,
+          "SEMANTIC_REVIEW → CORRECT_BLOCKED": 2,
+          "SEMANTIC_REVIEW → GOAL_COMPLETED": 6,
+          "SEMANTIC_REVIEW → MODEL_ERROR": 5,
+          "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 47
+        },
+        "before": 143,
+        "after": 150
+      },
+      "losses_to_limit": [
+        "A08-02",
+        "B03-02",
+        "B11-03"
+      ],
+      "gains_from_limit": [
+        "B06-08"
+      ],
+      "nonlimit_net": 7
+    }
+  },
+  "baseline_check": {
+    "n": 294,
+    "gains": 9,
+    "losses": 8,
+    "delta": 1,
+    "direct_gains": 7,
+    "direct_losses": 5,
+    "transitions": {
+      "CORRECT_BLOCKED → CORRECT_BLOCKED": 3,
+      "CORRECT_BLOCKED → SEMANTIC_REVIEW": 1,
+      "GOAL_COMPLETED → GOAL_COMPLETED": 115,
+      "GOAL_COMPLETED → MODEL_ERROR": 5,
+      "GOAL_COMPLETED → SEMANTIC_REVIEW": 2,
+      "MODEL_ERROR → GOAL_COMPLETED": 7,
+      "MODEL_ERROR → MODEL_ERROR": 86,
+      "MODEL_ERROR → SEMANTIC_REVIEW": 12,
+      "SEMANTIC_REVIEW → GOAL_COMPLETED": 2,
+      "SEMANTIC_REVIEW → MODEL_ERROR": 9,
+      "SEMANTIC_REVIEW → SEMANTIC_REVIEW": 52
+    }
+  }
+}

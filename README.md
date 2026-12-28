@@ -6,9 +6,22 @@ protocol is `kaxinguo_feasibility_v3`; the dataset is
 `home_branch_planning_dataset_v6`, implementing test-design revision 2.
 中文说明见 [README_zh.md](README_zh.md).
 
-## Latest single-task follow-up package
+## R25 console and model results
 
-The versioned [R25 scope and executor-feedback package](releases/kaxinguo_feasibility_v5_scope_feedback_20261203/README.md) contains the later stage 01/02 implementation and the preserved 2026-12-03 full run. The run records 294/294 cases for `qwen3.6-35b-a3b`; it used the stage 01 snapshot, while stage 02 has separate verification evidence. The package excludes the still-debugging stage 03 manual console.
+| Date | Package | Contents |
+| --- | --- | --- |
+| 2026-12-24 | [Qwen4 vs. Qwen3.6](releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md) | 1,176 episodes across four runs, [workbook](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen4与Qwen3.6_四组对比.xlsx) and [offline replay instructions](releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md) |
+| 2026-12-04 | [Chinese debugging console](releases/kaxinguo_feasibility_v5_console_20261204/README.md) | Stage 03 web and CLI sessions, semantic map, execution feedback, offline scenarios and replay |
+| 2026-12-03 | [Observation scope and executor feedback](releases/kaxinguo_feasibility_v5_scope_feedback_20261203/README.md) | Stage 01 full run on 294 cases and separate stage 02 receipt checks |
+
+All four December 24 runs used the stage 01 snapshot with a 2,048-token output
+limit per step. With thinking off, automatic scoring confirmed **146/294** cases
+for Qwen4 and **127/294** for Qwen3.6. With thinking on, the counts were
+**151/294** and **125/294**. The difference with thinking on was concentrated
+in cases with truncated outputs. Counts include goals achieved and correctly
+blocked outcomes. Supplemental AI reviews are reported separately.
+
+## Root v3 test suite
 
 The fixed blueprint contains **288 core scenarios plus 14 fixed extensions**.
 The core is S80 (simple skills), B128 (80 new branch/long tasks plus the original
