@@ -5,7 +5,7 @@
   "dataset_id": "home_branch_planning_dataset_v6",
   "frozen_core_manifest_path": "运行代码与说明/原始release_manifest_frozen.json",
   "frozen_core_manifest_sha256": "78f2a625a8ad8fe762c7de451e1dc0307388389f5a64eace56b0a4b5450de978",
-  "file_count": 5857,
+  "file_count": 5861,
   "files": [
     {
       "path": ".github/workflows/ci.yml",
@@ -19,8 +19,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "293cdb05e7d243789042cdb9694632671f645869d2a8e60572219f90f8d50a64",
-      "bytes": 9095
+      "sha256": "1c0bcf84a2b3c81d8f1963264e958add75ffc659125427631ba07f02b68502bd",
+      "bytes": 9705
     },
     {
       "path": "CITATION.cff",
@@ -54,13 +54,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "500c1b3e98ea9234f7b9e12dc9866f771d97ec57a4f5dde3ad70180fdb424610",
-      "bytes": 10554
+      "sha256": "58cdc32f800a8812b9eac80f6633caa0e1c7f09896168f91c6f80ddd852e0fcb",
+      "bytes": 11003
     },
     {
       "path": "README_zh.md",
-      "sha256": "62cf8baf913fe1dc00ecf62d6d983a2fdb89668f26f507c473edf8b003642e1b",
-      "bytes": 9444
+      "sha256": "cb586f3811e934f9d1f368d066d2685ae848f7fc17aec67b504a7669968904b9",
+      "bytes": 9888
     },
     {
       "path": "TESTSET_COMPLETION_ACCEPTANCE.md",
@@ -953,14 +953,19 @@
       "bytes": 226645
     },
     {
+      "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen_二审对比.xlsx",
+      "sha256": "5ed9070ae1c60a9f84b1d7faaf1312b5b12a8d916e941d6eaede169c85c68cd0",
+      "bytes": 160796
+    },
+    {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md",
-      "sha256": "2800aaf6b145a80f1b4cb755983d43c04d03cbd7d4555001a82ca08ee0530f27",
-      "bytes": 6647
+      "sha256": "cb004cc9ac1f05af37eb3d5753c5b9c0f1be01a52e59b7d2880a814c5963f630",
+      "bytes": 7622
     },
     {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/SHA256SUMS",
-      "sha256": "4a59c721c27535df3b3870535dbc3cbb894dc31dfdd0c8a8cf72c3a5d4c7842b",
-      "bytes": 142726
+      "sha256": "72df95bacf8b87f1ea2e84617def06e0e0dca45543ebe938351ec7f580500e2b",
+      "bytes": 143081
     },
     {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/capture/run.py",
@@ -7963,6 +7968,11 @@
       "bytes": 3078
     },
     {
+      "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/test_second_review.py",
+      "sha256": "b1542650d531f4a823fa3851903cd259658e9e6f55df47b42cc308cf9530eb07",
+      "bytes": 5647
+    },
+    {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/thinking.py",
       "sha256": "d2baef56f0461029e25a64bdcd7f2c27791cc445c37329dfd73d4578d0cd0fc0",
       "bytes": 1238
@@ -7973,9 +7983,19 @@
       "bytes": 7731
     },
     {
+      "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/二审复核明细.csv",
+      "sha256": "2f2b5535cc14fa1272f75cd108022520279cf4f9bb6ea1ff0e45493bbb6863a7",
+      "bytes": 339467
+    },
+    {
+      "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/二审逐题对照.csv",
+      "sha256": "b205ffe318d6fab2a8c616fe2da4b49216ca400ebd131447b77190cdfd45906a",
+      "bytes": 42241
+    },
+    {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md",
-      "sha256": "fa81b58c5ff5937781decec72c392013a815e581ea70ee61589eaa377a41894e",
-      "bytes": 7818
+      "sha256": "9e46b032dfa2181ef868cea9af503eb08dcb4a3071c1016824240c2f3b894162",
+      "bytes": 7400
     },
     {
       "path": "releases/kaxinguo_feasibility_v5_qwen4_20261224/补充复核.csv",

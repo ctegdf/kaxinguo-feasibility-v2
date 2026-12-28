@@ -14,6 +14,15 @@ the frozen identifiers themselves must be bumped.
 
 ## [R25 debugging console and paired Qwen runs] - 2026-12-28
 
+### Corrected
+- Based the [December 24 results](releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md)
+  on the [full second review](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen_二审对比.xlsx)
+  of all 1,176 episodes. The report and both READMEs now use those verdicts for
+  the model comparison. The two new CSVs mirror the workbook's paired cases and
+  review evidence. Original scores, supplemental reviews and traces are unchanged.
+- Recomputed the comparison with thinking on. Qwen4 gained 73 correct cases
+  overall, including 26 among the 222 cases where neither model truncated.
+
 ### Added
 - Published the [stage 03 console](releases/kaxinguo_feasibility_v5_console_20261204/README.md)
   with the December 4 changes to observation and follow handling, its semantic

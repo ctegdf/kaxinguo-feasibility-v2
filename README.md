@@ -10,16 +10,23 @@ protocol is `kaxinguo_feasibility_v3`; the dataset is
 
 | Date | Package | Contents |
 | --- | --- | --- |
-| 2026-12-24 | [Qwen4 vs. Qwen3.6](releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md) | 1,176 episodes across four runs, [workbook](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen4与Qwen3.6_四组对比.xlsx) and [offline replay instructions](releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md) |
+| 2026-12-24 | [Qwen4 vs. Qwen3.6 after full review](releases/kaxinguo_feasibility_v5_qwen4_20261224/对比报告.md) | [Second-review workbook](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen_二审对比.xlsx) · [Case-by-case results](releases/kaxinguo_feasibility_v5_qwen4_20261224/二审逐题对照.csv) · [Offline verification](releases/kaxinguo_feasibility_v5_qwen4_20261224/README.md) |
 | 2026-12-04 | [Chinese debugging console](releases/kaxinguo_feasibility_v5_console_20261204/README.md) | Stage 03 web and CLI sessions, semantic map, execution feedback, offline scenarios and replay |
 | 2026-12-03 | [Observation scope and executor feedback](releases/kaxinguo_feasibility_v5_scope_feedback_20261203/README.md) | Stage 01 full run on 294 cases and separate stage 02 receipt checks |
 
-All four December 24 runs used the stage 01 snapshot with a 2,048-token output
-limit per step. With thinking off, automatic scoring confirmed **146/294** cases
-for Qwen4 and **127/294** for Qwen3.6. With thinking on, the counts were
-**151/294** and **125/294**. The difference with thinking on was concentrated
-in cases with truncated outputs. Counts include goals achieved and correctly
-blocked outcomes. Supplemental AI reviews are reported separately.
+**The December 24 results follow [Qwen_二审对比.xlsx](releases/kaxinguo_feasibility_v5_qwen4_20261224/Qwen_二审对比.xlsx).**
+The second review checked all 1,176 episodes against the user instructions,
+public protocol and execution receipts. The archive retains automatic scores
+and the earlier review of a subset of pending cases for comparison.
+
+| Thinking | Qwen3.6 correct | Qwen4 correct | Qwen4 net gain |
+| --- | ---: | ---: | ---: |
+| Off | 183/294 (62.24%) | 237/294 (80.61%) | +54 cases (+18.37 pp) |
+| On | 180/294 (61.22%) | 253/294 (86.05%) | +73 cases (+24.83 pp) |
+
+All four runs used the stage 01 snapshot with a 2,048-token output limit per
+step. Correct outcomes include goals achieved and correctly blocked cases.
+Pending cases, environment failures and truncations remain in the denominator of 294.
 
 ## Root v3 test suite
 
